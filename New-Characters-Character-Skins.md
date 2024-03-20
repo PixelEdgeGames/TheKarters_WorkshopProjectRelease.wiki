@@ -10,7 +10,7 @@ In this guide, you'll learn how to add new skins to existing characters or creat
 
 # Blender Project
 
-Before integrating your character model into the project, it needs to be animated for in-game use. We've developed a special [[Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)](Blender Tool) that streamlines this process, automating animation creation and export with a single click.
+Before integrating your character model into the project, it needs to be animated for in-game use. We've developed a special [Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)](Blender Tool) that streamlines this process, automating animation creation and export with a single click.
 
 
 # Unity Project
