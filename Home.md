@@ -32,9 +32,9 @@ Dive into the various types of mods you can create to enhance The Karters 2. Eac
 
 * **[New Tracks:](wiki/Custom-Tracks)** Design and implement custom racing circuits.
 * **[New Characters / Character Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)** Create unique racers and stylish skins to personalize the gameplay.
-* **[New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles):** Design custom karts with unique appearances and attributes.
-* **[New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels):** Craft wheels that change the look and feel of the karts.
-* **[New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers):** Decorate your vehicles with eye-catching stickers.
-* **[New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs):** Enhance the game with custom voice lines and sound effects.
+* **[New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)** Design custom karts with unique appearances and attributes.
+* **[New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)** Craft wheels that change the look and feel of the karts.
+* **[New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)** Decorate your vehicles with eye-catching stickers.
+* **[New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)** Enhance the game with custom voice lines and sound effects.
 
 For detailed guides and tutorials on creating each type of mod, refer to the respective sections above.
