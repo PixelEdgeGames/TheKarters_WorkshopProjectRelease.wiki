@@ -1,5 +1,5 @@
-
-Ensure you are famillar with essentials of the project's structure and tools [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure) 
+Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)_
+***
 
 # Introduction
 
@@ -43,4 +43,5 @@ Import your model and assign skinning
 1. Duplicate '__Ctrl+D - New COLOR' directory using Ctrl+D key
 2. Rename directory
 
-
+***
+Next: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)_
