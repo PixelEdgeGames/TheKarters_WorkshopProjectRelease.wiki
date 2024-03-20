@@ -22,7 +22,7 @@ Setting Up Your Modding Project
 Project Structure, Tools & Publishing
 ---------------------
 * **[Project Structure & Tools](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
-* **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender) Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
+* **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)** Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
 * **[Package Generation & Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
 
 Modding Opportunities
