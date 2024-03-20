@@ -21,7 +21,7 @@ Setting Up Your Modding Project
 
 Project Structure, Tools & Publishing
 ---------------------
-* **[Project Structure & Unity Tools](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
+* **[Unity Tools & Project Structure](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
 * **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)** Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
 * **[Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
 
@@ -30,7 +30,7 @@ Modding Opportunities
 
 Dive into the various types of mods you can create to enhance The Karters 2. Each link below guides you through creating different mod types:
 
-* **[New Tracks:](wiki/Custom-Tracks)** Design and implement custom racing circuits.
+* **[New Tracks](wiki/Custom-Tracks)** Design and implement custom racing circuits.
 * **[New Characters / Character Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)** Create unique racers and stylish skins to personalize the gameplay.
 * **[New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)** Design custom karts with unique appearances and attributes.
 * **[New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)** Craft wheels that change the look and feel of the karts.
