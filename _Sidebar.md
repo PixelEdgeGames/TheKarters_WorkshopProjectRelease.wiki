@@ -7,6 +7,7 @@
 
 **🔨 Tools & Publishing**
 - [⚙️ Project & Tools](wiki/Project)
+- [💃 Blender Tool](wiki/Blender)
 - [📦 Publishing](wiki/Publishing)
 
 **🛠️ Content Modding**
