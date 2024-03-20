@@ -14,7 +14,7 @@ After installation, download the specific Unity version by pasting this link int
 Setting Up Your Modding Project
 -------------------------------
 
-* Download the latest SDK from the [SDK Download Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases).
+* Download the latest SDK from the [Unity SDK Download Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases).
 * Extract the SDK files to a known location on your computer.
 * Open the SDK project in Unity by navigating to the extracted folder and selecting it as an existing project.
 * Familiarize yourself with the provided documentation and example mods to understand the basics of modding for The Karters 2.
