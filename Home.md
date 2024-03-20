@@ -11,7 +11,7 @@ Welcome to the official modding guide for The Karters 2: Turbo Charged. This wik
   * Alternatively, install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) for easier project management. 
 After installation, download the specific Unity version by pasting this link into your web browser: unityhub://2020.3.47f1/5ef4f5b5e2d4
 
-Setting Up Your Modding Project
+Modding SDK
 -------------------------------
 
 * Download the latest SDK from the [Unity SDK Download Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases).
