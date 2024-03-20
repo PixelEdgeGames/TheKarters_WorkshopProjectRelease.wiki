@@ -44,4 +44,4 @@ Import your model and assign skinning
 2. Rename directory
 
 ***
-Next: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
+Next: [New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
