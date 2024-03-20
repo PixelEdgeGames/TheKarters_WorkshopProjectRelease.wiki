@@ -10,9 +10,11 @@
 - [📦 Publishing / Skins](wiki/Publishing)
 
 **🛠️ Modding Opportunities**
-- [🏁 New Tracks](wiki/New-Tracks)
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
 - [🚗 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
 - [🔩 New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)
 - [🖌️ New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)
 - [🔊 New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
+
+
+- [🏁 New Tracks](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
