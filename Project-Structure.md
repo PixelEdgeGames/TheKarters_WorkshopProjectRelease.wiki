@@ -1,3 +1,6 @@
+Prev: [Home](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki)
+***
+
 # Required Software & Unity Project SDK
 
 Ensure you have downloaded the required Unity version and Unity Project SDK. You can read how to do it in the Wiki introduction. [Learn more about required software](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#required-software).
@@ -28,5 +31,5 @@ The **TheKarters_EnviroAssets** contains all game assets from the game that you 
 
 ![Environmental Assets](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e55759df-8ff3-4eea-a701-72cf9ab211c4)
 
-
-##  See Next: [Characters Creation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
+***
+See Next: [Characters Creation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
