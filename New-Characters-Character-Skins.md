@@ -10,10 +10,8 @@ In this guide, you'll learn how to add new skins to existing characters or creat
 
 # Blender Project
 
-Before integrating your character model into the project, it needs to be animated for in-game use. We've developed a special Blender tool that streamlines this process, automating animation creation and export with a single click.
+Before integrating your character model into the project, it needs to be animated for in-game use. We've developed a special [[Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)](Blender Tool) that streamlines this process, automating animation creation and export with a single click.
 
-1. **Download Blender Tool**: Obtain the correct Blender version from the provided link in the releases section.
-2. **Import Model and Assign Skinning**: Utilize Blender to import your model and set up skinning.
 
 # Unity Project
 
@@ -29,7 +27,7 @@ Before integrating your character model into the project, it needs to be animate
 
 ### Initializing Exported Animations
 
-1. **Copy [Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins/_edit#blender-project) to project**: Move the files exported from Blender into the "__PUT_Blender_ANIM_Export_here" directory.
+1. **Copy [Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender) to project**: Move the files exported from Blender into the "__PUT_Blender_ANIM_Export_here" directory.
 2. **Initialize Animations**: Select the 'Workshop Char Anim Config' file within the directory mentioned above and click 'Initialize From Directory' to set up all exported animations.
 
 ![Initializing Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1eba97cd-7a1d-446d-987a-ce047196b70c)
