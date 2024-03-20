@@ -7,7 +7,7 @@
 
 **🔨 Tools & Publishing**
 - [⚙️ Project & Tools](wiki/Project)
-- [📦 Publishing / Skins](wiki/Publishing)
+- [📦 Publishing](wiki/Publishing)
 
 **🛠️ Content Modding**
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
