@@ -5,7 +5,7 @@ Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_W
 In this guide, you'll learn how to add new skins to existing characters or create entirely new ones. Just like in the game, where you choose a Character Type, then a Character Outfit, and finally a Character Outfit Color, this structured approach is mirrored in your modding project.
 
 > **Character Type (e.g., Mia Character)**
->> **Character Outfit (e.g., Mia Pharaoh)**
+>> **Character Outfit (e.g., Mia Pharaoh Outfit)**
 >>> **Character Outfit Color (e.g., Mia Pharaoh - Red)**
 
 # Blender Project
