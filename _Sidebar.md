@@ -11,7 +11,7 @@
 
 **🛠️ Modding Opportunities**
 - [🏁 New Tracks](wiki/New-Tracks)
-- [👤 New Characters / Skins](wiki/New-Characters-Character-Skins)
+- [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
 - [🚗 New Vehicles](wiki/New-Vehicles)
 - [🔩 New Wheels](wiki/New-Wheels)
 - [🖌️ New Stickers](wiki/New-Stickers)
