@@ -19,13 +19,13 @@ Setting Up Your Modding Project
 * Open the SDK project in Unity by navigating to the extracted folder and selecting it as an existing project.
 * Familiarize yourself with the provided documentation and example mods to understand the basics of modding for The Karters 2.
 
-Project Structure, Tools & Publishing
+Modding - Project Structure, Tools & Publishing
 ---------------------
 * **[Unity Tools & Project Structure](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
 * **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)** Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
 * **[Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
 
-Modding Opportunities
+Modding - Content Opportunities
 ---------------------
 
 Dive into the various types of mods you can create to enhance The Karters 2. Each link below guides you through creating different mod types:
