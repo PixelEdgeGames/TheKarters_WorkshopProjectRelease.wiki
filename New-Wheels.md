@@ -22,7 +22,7 @@ In this guide, you'll learn how to add new skins to existing Wheels or create en
 
 ### Creating Color Directories for Wheel
 
-For each Vehicle, you can have multiple color variations.
+For each Wheel, you can have multiple color variations.
 
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Duplicate using Ctrl+D.
 2. **Rename Directory**: Give it an appropriate name.
