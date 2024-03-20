@@ -1,7 +1,7 @@
 [🏠 Home](wiki)
 
 **🚀 Getting Started**
-- [👋 Welcome](wiki/Welcome-to-The-Karters-2-Turbo-Charged-Modding-Wiki)
+- [👋 Welcome](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#getting-started)
 - [💾 Required Software](wiki/Required-Software)
 - [🔧 Setting Up Your Modding Project](wiki/Setting-Up-Your-Modding-Project)
 
