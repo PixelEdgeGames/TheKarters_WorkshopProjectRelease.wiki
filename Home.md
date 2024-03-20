@@ -19,18 +19,21 @@ Setting Up Your Modding Project
 * Open the SDK project in Unity by navigating to the extracted folder and selecting it as an existing project.
 * Familiarize yourself with the provided documentation and example mods to understand the basics of modding for The Karters 2.
 
+Project Structure, Tools & Publishing
+---------------------
+* **[Project Structure & Tools](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
+* **[Package Generation & Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
+
 Modding Opportunities
 ---------------------
 
 Dive into the various types of mods you can create to enhance The Karters 2. Each link below guides you through creating different mod types:
 
-* **[Introduction/Project Structure](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
 * **[New Tracks:](wiki/Custom-Tracks)** Design and implement custom racing circuits.
 * **New Characters / Character Skins:** Create unique racers and stylish skins to personalize the gameplay.
 * **New Vehicles:** Design custom karts with unique appearances and attributes.
 * **New Wheels:** Craft wheels that change the look and feel of the karts.
 * **New Stickers:** Decorate your vehicles with eye-catching stickers.
 * **New Audio Voice Overs Set:** Enhance the game with custom voice lines and sound effects.
-* **[Package Generation & Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
 
 For detailed guides and tutorials on creating each type of mod, refer to the respective sections above.
