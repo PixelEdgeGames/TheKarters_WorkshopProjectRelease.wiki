@@ -1,14 +1,14 @@
-[Home](wiki)
+[🏠 Home](wiki)
 
-**Getting Started**
-- [Welcome](wiki/Welcome-to-The-Karters-2-Turbo-Charged-Modding-Wiki)
-- [Required Software](wiki/Required-Software)
-- [Setting Up Your Modding Project](wiki/Setting-Up-Your-Modding-Project)
+**🚀 Getting Started**
+- [👋 Welcome](wiki/Welcome-to-The-Karters-2-Turbo-Charged-Modding-Wiki)
+- [💾 Required Software](wiki/Required-Software)
+- [🔧 Setting Up Your Modding Project](wiki/Setting-Up-Your-Modding-Project)
 
-**Modding Opportunities**
-- [New Tracks](wiki/New-Tracks)
-- [New Characters / Character Skins](wiki/New-Characters-Character-Skins)
-- [New Vehicles](wiki/New-Vehicles)
-- [New Wheels](wiki/New-Wheels)
-- [New Stickers](wiki/New-Stickers)
-- [New Audio Voice Overs Set](wiki/New-Audio-Voice-Overs-Set)
+**🛠️ Modding Opportunities**
+- [🏁 New Tracks](wiki/New-Tracks)
+- [👤 New Characters / Skins](wiki/New-Characters-Character-Skins)
+- [🚗 New Vehicles](wiki/New-Vehicles)
+- [🔩 New Wheels](wiki/New-Wheels)
+- [🖌️ New Stickers](wiki/New-Stickers)
+- [🔊 New Audio Voice Overs Set](wiki/New-Audio-Voice-Overs-Set)
