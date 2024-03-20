@@ -1,24 +1,37 @@
-# Welcome to the The Karters 2: Turbo Charged Modding Wiki!
+Welcome to The Karters 2: Turbo Charged Modding Wiki!
+======================================================
 
-## Getting Started
-Modding The Karters 2 is an exciting way to extend the gameplay and engage with the community. To get started, you'll need the following software:
+Welcome to the official modding guide for The Karters 2: Turbo Charged. This wiki is designed to help you get started with creating mods, providing you with all the necessary tools and information.
 
-Unity 2020.3.47f1 LTS: 
-[Unity Engine Installator](https://download.unity3d.com/download_unity/b805b124c6b7/UnityDownloadAssistant-2020.3.48f1.exe)
-or
-You can install Unity HUB for quick project browsing and access
-[Unity HUB Download](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe)
-After Unity HUB installation, please download Unity Engine version using this link: unityhub://2020.3.47f1/5ef4f5b5e2d4
+Getting Started
+---------------
 
-* Modding Project Installation
-* [New Tracks](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Tracks)
-* New Characters / Characters Skins
-* New Vehicles
-* New Wheels
-* New  Stickers
-* New Audio Voice Overs Set
+Modding The Karters 2 offers a fantastic way to enhance the game and connect with other players. To dive in, you'll first need to set up your environment:
 
-Download the SDK from the [SDK Download Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/blob/main/URL_TO_SDK_DOWNLOAD).
-Extract the SDK files to a known location on your computer.
-Open the SDK project in Unity by navigating to the extracted folder and opening it as an existing project.
-Read through the provided documentation and example mods to get an idea of how modding works in The Karters 2.
+**Required Software**
+
+* **Unity 2020.3.47f1 LTS**: Essential for mod development.
+  * Download the [Unity Engine Installer](https://download.unity3d.com/download_unity/b805b124c6b7/UnityDownloadAssistant-2020.3.48f1.exe) for a direct setup.
+  * Alternatively, install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) for easier project management. After installation, download the specific Unity version with this link: `unityhub://2020.3.47f1/5ef4f5b5e2d4`.
+
+Setting Up Your Modding Project
+-------------------------------
+
+* Download the SDK from the [SDK Download Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/blob/main/URL_TO_SDK_DOWNLOAD).
+* Extract the SDK files to a known location on your computer.
+* Open the SDK project in Unity by navigating to the extracted folder and selecting it as an existing project.
+* Familiarize yourself with the provided documentation and example mods to understand the basics of modding for The Karters 2.
+
+Modding Opportunities
+---------------------
+
+Dive into the various types of mods you can create to enhance The Karters 2. Each link below guides you through creating different mod types:
+
+* **[New Tracks:](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Tracks)** Design and implement custom racing circuits.
+* **New Characters / Character Skins:** Create unique racers and stylish skins to personalize the gameplay.
+* **New Vehicles:** Design custom karts with unique appearances and attributes.
+* **New Wheels:** Craft wheels that change the look and feel of the karts.
+* **New Stickers:** Decorate your vehicles with eye-catching stickers.
+* **New Audio Voice Overs Set:** Enhance the game with custom voice lines and sound effects.
+
+For detailed guides and tutorials on creating each type of mod, refer to the respective sections above.
