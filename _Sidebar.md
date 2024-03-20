@@ -5,6 +5,10 @@
 - [💾 Required Software](wiki/Required-Software)
 - [🔧 Setting Up Your Modding Project](wiki/Setting-Up-Your-Modding-Project)
 
+**🔨 Tools & Publishing**
+- [⚙️ Project & Tools](wiki/Project)
+- [📦 Publishing / Skins](wiki/Publishing)
+
 **🛠️ Modding Opportunities**
 - [🏁 New Tracks](wiki/New-Tracks)
 - [👤 New Characters / Skins](wiki/New-Characters-Character-Skins)
