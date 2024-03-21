@@ -63,4 +63,4 @@ Before the game release, we will also create a special Track Editing Tool that w
 
 ### Setup your first track!
 ---------------
-Go to the next page to see step by step process how to setup your first race track [Race Track - Setup](wiki/Track-Setup)
+Go to the next page to see step by step process how to setup your first race track [Race Track - Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
