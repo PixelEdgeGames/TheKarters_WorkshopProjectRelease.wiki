@@ -6,9 +6,10 @@
 - [🔧 Setting Up Your Modding Project](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#setting-up-your-modding-project)
 
 **🔨 Tools & Publishing**
-- [⚙️ Project & Tools](wiki/Project)
-- [💃 Blender Tool](wiki/Blender)
-- [📦 Publishing](wiki/Publishing)
+- [⚙️ Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project)
+- [💃 Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
+- [📦 Generate](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
+- [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publishing)
 
 **🛠️ Content Modding**
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
