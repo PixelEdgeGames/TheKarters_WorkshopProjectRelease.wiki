@@ -76,11 +76,13 @@ In this tool you will map the default game skeleton to your custom characters. Y
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4e40b9ec-344c-4bbc-998a-c95dd749024b)
 
-4. Selecting Bones
-  1. Press C to open selection tool. 
-  2. Press and hold Left Mouse button to select multiple bones
-  3. Press ENTER to approve selection
-  4. Rotate camera to verify you selected all bones that you want to transform (sometimes you may miss some hand fingers). Press C to start selecting again.
+4. Selecting Bons - Left Mouse Click 
+5. Selecting Multiple Bones - Hold Shift & Click or Press Left Mouse button
+5. Selecting Multiple Bones - Marking Multiple Bones using C shortcut
+   1. Press C to open selection tool. 
+   2. Press and hold Left Mouse button to select multiple bones
+   3. Press ENTER to approve selection
+   4. Rotate camera to verify you selected all bones that you want to transform (sometimes you may miss some hand fingers). Press C to start selecting again.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a360af57-16b6-4046-bdc2-f64aaae2fb8e)
 
