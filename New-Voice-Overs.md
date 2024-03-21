@@ -24,4 +24,4 @@ New Voice Over Package Setup
 
 
 ***
-Next: [New Tracks](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
+Next: [New Tracks - Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
