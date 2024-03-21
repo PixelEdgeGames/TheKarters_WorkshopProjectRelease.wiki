@@ -6,7 +6,7 @@
 - [🔧 Software & SDK](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#setting-up-your-modding-project)
 
 **🔨 Tools & Publishing**
-- [⚙️ Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project)
+- [⚙️ Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
 - [💃 Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
 - [📦 Generate](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
