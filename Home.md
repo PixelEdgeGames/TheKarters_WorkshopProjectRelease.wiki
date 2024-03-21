@@ -3,6 +3,8 @@ Welcome to The Karters 2: Turbo Charged Modding Wiki!
 
 Welcome to the official modding guide for The Karters 2: Turbo Charged. This wiki is designed to help you get started with creating mods, providing you with all the necessary tools and information.
 
+To make modding incredibly easy, we've developed special tools that streamline the entire process, enabling anyone to create and add new game content in just a few minutes. Read more below and become part of our [Discord](discord.gg/TheKarters) community to share your projects and ask for help!
+
 **Required Software**
 ---------------
 
@@ -23,7 +25,8 @@ Modding - Project Structure, Tools & Publishing
 ---------------------
 * **[Unity Tools & Project Structure](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
 * **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)** Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
-* **[Publishing](wiki/Package-Generation-Publishing)** Discover how to package and share your mods, making them available for players worldwide.
+* **[Mod Building](wiki/Mod-Building)** Learn to set up and create a mod package.
+* **[Publishing](wiki/Package-Generation-Publishing)** Discover how to publish your mods, making them available for players worldwide.
 
 Modding - Content Opportunities
 ---------------------
