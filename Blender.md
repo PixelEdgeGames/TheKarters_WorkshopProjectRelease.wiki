@@ -30,7 +30,7 @@ Copy source Character/Vehicle file inside directory
 
 # Custom Characters - Import
 -----------------
-1. Open .blend file and allow excecution of python scripts in the project (this script is our Tool)
+1. Open .blend file and **`Allow Excecution`** of python scripts in the project (this script is our Tool)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/863b42e4-f890-4dbf-89cf-df9a381ddafc)
 
