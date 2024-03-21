@@ -1,4 +1,4 @@
-Prev: [Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
+Prev: [Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
 ***
 # Introduction
 
