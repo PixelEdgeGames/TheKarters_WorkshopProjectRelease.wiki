@@ -4,6 +4,7 @@ Prev: [New Voice-Overs](https://github.com/PixelEdgeGames/TheKarters_WorkshopPro
 This page explains how to import or create a custom track from 3D models and how to use tools to configure the track to appear in the Main Menu and make it playable in the game. Leaderboards are supported in custom tracks as well, allowing everyone to compete on them just as with the official ones!
 
 ### Creating a Local Environment Assets Directory
+---------------
 You will use this directory to store all the assets you want to use in your custom track. Try to stay organized by creating sub-folders, so it will be easier for you to find target assets and update them if necessary.
 
 1. **Navigate to the Assets directory.**
@@ -13,6 +14,7 @@ You will use this directory to store all the assets you want to use in your cust
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
 
 ### The Karters 2 Original Environment Assets Directory
+---------------
 * In this directory, you will find all the environment assets that we used in our original race tracks. 
 
 * _**These assets used in the scene won't be included in the package build, making the custom tracks' package sizes relatively small because the package doesn't need to include these assets inside.**_
@@ -22,6 +24,7 @@ You will use this directory to store all the assets you want to use in your cust
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
 
 ### Creating a New Track Directory
+---------------
 
 1. **Navigate to the Workshop Content Directory**: Access the Tracks section and locate the '__Ctrl+D - New Track' directory.
 2. **Duplicate the Directory**: Select the directory and duplicate it by pressing Ctrl+D.
@@ -32,6 +35,7 @@ You will use this directory to store all the assets you want to use in your cust
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/54908a6f-cce0-4d71-9bf2-c03ccaca4375)
 
 ### Mod Track Data Object
+---------------
 This is the core object for creating and configuring your track to be playable in The Karters 2! It contains all tools and configurations for each step required by the game.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/412506b0-db67-458e-b3d2-33aaa5fda447)
@@ -53,11 +57,13 @@ This is the core object for creating and configuring your track to be playable i
 Extra Tool: **RoadPointsCreatorTool** - a tool used to easily create navigation points across the whole track.
 
 ### PTK_ModTrackData Track Configuration
+---------------
 Select the PTK_ModTrackData object in the scene and view the settings in the inspector on the right.
    * **Track Is Looped**: Does the track loop, or is it only a long track with the start at the beginning and finish at the end, like a great wall-like environment?
    * **Intro Cam Direction**: By default, the intro camera moves from right to center. This option allows you to flip the direction to Left to Center. Use it if the intro camera is going through borders. Usually, this can happen for the 4th and 8th player start positions (index 3 and 7).
 
 ### Finish Line
+---------------
 Move this object to your target position, orient it so it is facing forward (select the finish line, edit position, ensure you have local space selected, and see if the blue arrow is facing forward).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5013c807-7c07-4dd9-a100-9c40d54bd719)
