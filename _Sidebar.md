@@ -18,4 +18,5 @@
 - [🔊 New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 
 **🛠️ Tracks Modding**
-- [🏁 New Tracks](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
+- [🏁 Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
+- [🖌️ Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
