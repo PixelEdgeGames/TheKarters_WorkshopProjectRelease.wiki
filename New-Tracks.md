@@ -35,8 +35,8 @@ This is the core object for creating and configuring your Track to be playable i
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/412506b0-db67-458e-b3d2-33aaa5fda447)
 
 1. PTK_ModTrackData Track Configuration - Select PTK_ModTrackData object in the scene and change settings in inspector on the right.
-  * Track Is Looped - does the track is looped or it is only a long track with start at the begining and finish at the end like great-wall like environemtn?
-  * Intro Cam Direction - by default intro camera is moving from right to center. This option allows you to flip the direction to Left to Center. Use it if intro camera is going through borders. Usually this can happen for 4th and 8th player start position (index 3 and 7).
+  > Track Is Looped - does the track is looped or it is only a long track with start at the begining and finish at the end like great-wall like environemtn?
+  > Intro Cam Direction - by default intro camera is moving from right to center. This option allows you to flip the direction to Left to Center. Use it if intro camera is going through borders. Usually this can happen for 4th and 8th player start position (index 3 and 7).
 2. Start Positions - 
 3. FinishLineBoundary - This object is used to calculate if player moved through finish line. 
 4. Boostpads - used to place boostpads on track (you can have different boostpads for each lap)
