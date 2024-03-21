@@ -61,6 +61,6 @@ Extra Tool: **RoadPointsCreatorTool** - a tool used to easily create navigation 
 Before the game release, we will also create a special Track Editing Tool that will allow shaping the race track without the requirement to use 3rd party software to build the track. Additionally, environment tools will allow automatically placing road elements like borders, props, and selecting road materials making environment creation very simple. Stay tuned for more news.
 
 
-### Enviroment Creation & Setup
+### See Next: Enviroment Creation & Setup
 ---------------
-Go to the next page to see step by step process how to create gameplay race track [Race Track - Setup](wiki/Race-Track-Setup)
+Go to the next page to see step by step process how to create gameplay race track [Race Track - Setup](wiki/Track-Setup)
