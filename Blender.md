@@ -17,9 +17,11 @@ We created special tool inside Blender designed to simplify the whole process. T
 # Setup
 -----------------
 Blender Tool is in form of single .blend file located in WorkshopProject/BlenderTools
+
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/41f05219-76a6-4254-8e26-52524c3c1023)
 
 Each Character and Vehicle require to have its own directory with .blend tool file (Create new directory and copy .blend tool inside).
+
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/864470b0-1395-4f22-b2fe-f861fc2a59aa)
 
 Copy source Character/Vehicle file inside directory
