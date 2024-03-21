@@ -1,9 +1,11 @@
 Welcome to The Karters 2: Turbo Charged Modding Wiki!
 ======================================================
 
-Welcome to the official modding guide for The Karters 2: Turbo Charged. This wiki is designed to help you get started with creating mods, providing you with all the necessary tools and information.
+This wiki is designed to help you get started with creating mods, providing you with all the necessary tools and information.
 
 To make modding incredibly easy, we've developed special tools that streamline the entire process, enabling anyone to create and add new game content in just a few minutes. Read more below and become part of our [Discord](discord.gg/TheKarters) community to share your projects and ask for help!
+
+[![](https://cdn.cloudflare.steamstatic.com/steam/apps/2269950/extras/JoinDiscord.png?t=1707733404)](discord.gg/TheKarters)
 
 **Required Software**
 ---------------
