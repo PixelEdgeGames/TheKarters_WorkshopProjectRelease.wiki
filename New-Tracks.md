@@ -35,8 +35,8 @@ This is the core object for creating and configuring your Track to be playable i
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/412506b0-db67-458e-b3d2-33aaa5fda447)
 
 1. PTK_ModTrackData Track Configuration - Select PTK_ModTrackData object in the scene and change settings in inspector on the right.
-  > Track Is Looped - does the track is looped or it is only a long track with start at the begining and finish at the end like great-wall like environemtn?
-  > Intro Cam Direction - by default intro camera is moving from right to center. This option allows you to flip the direction to Left to Center. Use it if intro camera is going through borders. Usually this can happen for 4th and 8th player start position (index 3 and 7).
+   * Track Is Looped - does the track is looped or it is only a long track with start at the begining and finish at the end like great-wall like environemtn?
+   * Intro Cam Direction - by default intro camera is moving from right to center. This option allows you to flip the direction to Left to Center. Use it if intro camera is going through borders. Usually this can happen for 4th and 8th player start position (index 3 and 7).
 2. Start Positions - 
 3. FinishLineBoundary - This object is used to calculate if player moved through finish line. 
 4. Boostpads - used to place boostpads on track (you can have different boostpads for each lap)
@@ -44,11 +44,13 @@ This is the core object for creating and configuring your Track to be playable i
 6. Lap Road Blockers - you can place road blockers on shortcut entries for during 1st, 2nd or 3rd lap so players can enter shortcut only after for example 2nd lap
 7. AI Trick Jump Triggers - used to force AI player to jump on this spot to make trick jump. Placed usually in ramps and big slopes.
 8. Ramp End BigFallDown Triggers - These triggers are placed on really long jump to inform the game that character can perform really long trick animation (2-3 seconds). 
-9. Race Track Navigation Points & Tool - 
-10. Respawn Colliders
-11. Gameplay Colliders
-12. Camera & PostProcessing
-13. Minimap 
+9. Race Track Navigation Points - Here you can configure AI race nav paths and points used for calculating race positions.
+10. Respawn Colliders - Inside this object you will place all colliders that will ensure that player stay in boundaries of the track
+11. Gameplay Colliders - Colliders used for gameplay like road track colliders
+12. Camera & PostProcessing - here you can configure camera postprocess effects
+13. Minimap - tools that allow you to generate minimap image and minimap configuration for your track
+
+Extra Tool: RoadPointsCreatorTool - tool used to easily create navigation points across whole track
 
 
 
