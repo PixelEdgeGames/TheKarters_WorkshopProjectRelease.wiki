@@ -1,4 +1,48 @@
 Prev: [New Voice-Overs](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 ***
 
+This page explains how to import or create custom track from 3D models and how to use tools to configure the track to appear in the Main Menu and make the track playable in the game. Leaderboards are supported in custom tracks as well, so everyone can compete on them just like with the official ones! 
+
+### Creating local Environment Assets Directory
+You will use this directory to store all the assets that you want to use in your custom track. Try to stay organized by creating sub-folders so it will be easier for you to find target assets and update them if required.
+
+1. **Navigate to Assets directory**
+2. **Right Mouse Click and select Create New Directory**: 
+3. **Rename Directory**: Rename the created directory with your desired name.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
+
+
+### The Karters 2 original Environment Assets Directory
+In this directory you will find all environment assets that we used in our race tracks. These assets used in the scene won't be included in the package build making the custom tracks package sizes pretty small because package don't need to include these assets inside.
+
+If you want to edit assets/textures please first copy this asset to your Environment directory to ensure it will be included in your track build package. Copy single assets only so the package build size will be as low as possible.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
+
+### Creating a New Track Directory
+
+1. **Navigate to Workshop Content Directory**: Access the Tracks section and locate the '__Ctrl+D - New Track' directory.
+2. **Duplicate Directory**: Select the directory and duplicate it by pressing Ctrl+D.
+3. **Rename Directory**: Rename the duplicated directory with your desired track's name.
+4. **Change Scene Name**: Change track scene name
+5. **Open Scene**
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/54908a6f-cce0-4d71-9bf2-c03ccaca4375)
+
+### Mod Track Data Object
+This is the core object for creating and configuring your Track to be playable in The Karters 2! It contains all tools and configurations for each step required by the game.
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/412506b0-db67-458e-b3d2-33aaa5fda447)
+
+* Track Configuration - Select PTK_ModTrackData object in the scene and change settings in inspector on the right.
+  * Track Is Looped - does the track is looped or it is only a long track with start at the begining and finish at the end like great-wall like environemtn?
+ * Intro Cam Direction - by default intro camera is moving from right to center. This option allows you to flip the direction to Left to Center. Use it if intro camera is going through borders. Usually this can happen for 4th and 8th player start position (index 3 and 7).
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/81dc27cb-bfc4-44a7-be23-0da83c1d8034)
+
+* Start Positions - all
+
+
+# Race Track Editor & Environement Tools
+Before game release we will also create special Track Editing Tool that will allow to shape the race track without requirement to use 3rd party software to build the track. Additionally environment tools will allow to automatically place road elements like borders, props and select road materials making enviroment creation very simple. Stay tuned for more news.
 
