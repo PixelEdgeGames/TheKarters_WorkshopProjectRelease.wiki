@@ -1,6 +1,12 @@
 Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
 ***
 
+# Topics
+-----------------
+* [Installation & Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender/#introduction)
+* [Installation & Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender/Character-Rigging)
+
+
 # Introduction
 -----------------
 Custom characters or vehicles in the game require to have special animation set for all sort of actions. 
@@ -24,7 +30,7 @@ Each Character and Vehicle require to have its own directory with .blend tool fi
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/864470b0-1395-4f22-b2fe-f861fc2a59aa)
 
-Copy source Character/Vehicle file inside directory
+Copy 3D source file for Character/Vehicle file inside directory
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6e48ded7-c06c-4876-81e3-12091a4b46cf)
 
