@@ -1,7 +1,8 @@
 # Custom Characters - Face Animations
 -----------------
 
-This step is optional but will improve the overall feel of the character, because during all animations the face will be animated as well.
+This step is optional but will improve the overall feel of the character, because during all animations the face will be animated as well. It is very easy to do so we encourage you to create at least some face animation poses.
+
 Face animations use the technique called shape keys - what does it mean is that for each predefined pose like Smile, Closed Eyes, Kiss we are not using bones but directly editing the face mesh to get the desired result (for Smile we need to edit lips vertices). 
 
 These are the Face Poses that we will need to define & Shape
