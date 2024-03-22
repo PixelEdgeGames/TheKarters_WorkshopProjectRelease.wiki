@@ -21,6 +21,7 @@ Special track editor tool is planned to be released before game launch, but unti
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2865b25c-de24-4d66-b953-1d23dbfcb05c)
 
 4. Add MeshCollider component to each element that player can drive on (road and other elements placed on road). Terrains contains colliders by default.
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63206932-5610-4b15-b8e2-36b3bd2821c3)
 
 ---------------
 # Environment Setup for the game - Step by step
