@@ -11,7 +11,7 @@
   - [Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
   - Characters
     - [Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
-    - [Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
+    - [Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
 - [📦 Generate](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
 
