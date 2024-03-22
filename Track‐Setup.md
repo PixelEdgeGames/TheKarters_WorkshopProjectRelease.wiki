@@ -20,7 +20,7 @@ Special track editor tool is planned to be released before game launch, but unti
 3. Drag environment to scene view or create new one from scratch. You don't need to have race track mesh, you can race on simple boxes, terrain or anything you want - your imagination is the limit. In near future you will be also able to use custom track editor to shape any track you can think of.
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2865b25c-de24-4d66-b953-1d23dbfcb05c)
 
-4. Setup all required logic for the race track. In the steps below you will learn how to configure everything to make this environment playable in the game
+4. Add MeshCollider component to each element that player can drive on (road and other elements placed on road). Terrains contains colliders by default.
 
 ---------------
 # Environment Setup for the game - Step by step
