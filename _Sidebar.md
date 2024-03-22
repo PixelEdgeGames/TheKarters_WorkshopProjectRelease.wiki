@@ -12,8 +12,9 @@
   - Characters
     - [1. Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
     - [2. Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
-    - [3. Face (Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
-    - [4. Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterAnimations)
+    - [3. Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
+    - [4. Export Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterAnimations)
+    - [5. Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterAnimations)
   - Vehicles
 - [📦 Generate](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
