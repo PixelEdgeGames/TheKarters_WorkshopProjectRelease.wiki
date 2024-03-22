@@ -30,7 +30,7 @@ Special track editor tool is planned to be released before game launch, but unti
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63206932-5610-4b15-b8e2-36b3bd2821c3)
 
 ---------------
-# Environment Setup for the game - Step 1 : Track Layout & Gameplay Testing
+# Environment Setup for the game
 ---------------
 
 ### Start Positions
