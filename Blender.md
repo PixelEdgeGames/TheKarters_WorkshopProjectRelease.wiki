@@ -7,7 +7,7 @@ Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_W
   * Characters
     * [Character - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
     * [Character - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
-    * [Character -  Face Rig](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
+    * [Character - Face (Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
     * [Character -  Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterAnimations)
 
 # Introduction
