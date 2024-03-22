@@ -71,6 +71,8 @@ In this tool you will map the default game skeleton to your custom characters. Y
  * Bones Selection
    * Left Mouse Click - select bone
    * Left Mouse Down and move- select multiple bones
+ * Focus/Orbit Around selected
+   * Press '.' on numeric keyboard
  * View Navigation
    * Click X/Y/Z buttons for front/side/top aligned view. Rig should be aligned from all these sides for best results
 
@@ -89,6 +91,45 @@ In this tool you will map the default game skeleton to your custom characters. Y
 5. Transforming Bones - Press and hold small white circle to move bones
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8af58595-3f8b-43ec-812a-7722b735ab62)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/78ecd238-a445-4ea4-9b63-3ab6f7238441)
+
+6. Hand Main Bone
+Each hand contains Main Hand Bone (visible on screen) - align bone on hand and by clicking and moving bone tip make this bone cover whole hand like in the image below. (first sphere at the begining of the hand and the second sphere at the end, just before fingers)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/569d050d-fd70-45c8-bf41-8804af8e6177)
+
+7. Hand Fingers
+Align bones to match your model. If your model has less fingers than 5 - in that case select one of finger bone set and move it outside of the model so these bones won't be used. In the image below you can see one finger aligned (3 more to set) and one finger moved below the hand so this finger won't be used.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b4a948e-5197-4ba6-b9bf-8694d1a54e30)
+
+8. Rig Extra Bones
+Rig contains some extra bones to animate custom elements like
+* Hat
+* Backpack
+* Long Hair
+* Tail
+If you want to use them - align them on your character. In the example below we are setting backback bone pivot a little higher and also we make sure the length of the bone is correct as well.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d735152c-97b1-44f4-bdf9-9bf3c3e76f62)
+
+8. Symetrize Tool
+Blender has cool feature that allow us to align only one side of the characters (like right arm) and then symetrize the bones on the opposite side so they are going to be aligned in a same way as the selected bones. It is great feature for setting arms and legs.
+
+Select the arm that you want to symetrize to opposite side, then right mouse click and choose option 'Symmetrize'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/67377c7f-b494-432e-8d95-76568ac24c5b)
+
+9. Generate Rig
+When you happy with the setup - press Generate Rig Button
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f1f91a0-0bec-4dfd-afe9-51a7b64e9bdb)
+
+10. View Rig
+Select Original Armature, then select option with character pose on the left and then choose 'Rest Position' to see your rig aligned to your character.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/435f11de-2318-4ce0-b0ff-b91800864d44)
 
 
 ***
