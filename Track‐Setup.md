@@ -30,7 +30,7 @@ Special track editor tool is planned to be released before game launch, but unti
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63206932-5610-4b15-b8e2-36b3bd2821c3)
 
 ---------------
-# Environment Setup for the game - Step by step
+# Environment Setup for the game - Step 1 : Track Layout & Gameplay Testing
 ---------------
 
 ### Start Positions
@@ -57,3 +57,7 @@ First of all you need to decide where the race should start and set start positi
   * Orient it so it is facing forward (select the finish line, edit position, ensure you have local space selected, and see if the blue arrow is facing forward).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5013c807-7c07-4dd9-a100-9c40d54bd719)
+
+### Ground Colliders
+---------------
+
