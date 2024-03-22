@@ -50,6 +50,8 @@ Perform this step for each of the required shape key.
 
 **!! Ensure only one shape key weight is set to 1 so you will only edit one shape key at the time.**
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/28eec823-cd67-4006-b4f7-df027211570e)
+
 # Shape Keys - Copying Drivers to newly created shape keys
 -----------------
 
