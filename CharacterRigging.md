@@ -23,6 +23,7 @@ In this tool you will map the default game skeleton to your custom characters. Y
 
 ------------
 4. Navigation
+
  * Camera Navigation:
    * Middle Mouse Button Push - rotate around object
    * Mouse Scroll - zoom in / zoom out
@@ -56,6 +57,7 @@ In this tool you will map the default game skeleton to your custom characters. Y
 
 ------------
 6. Hand Main Bone
+
 Each hand contains Main Hand Bone (visible on screen) - align bone on hand and by clicking and moving bone tip make this bone cover whole hand like in the image below. (first sphere at the begining of the hand and the second sphere at the end, just before fingers)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/569d050d-fd70-45c8-bf41-8804af8e6177)
@@ -69,6 +71,7 @@ Align bones to match your model. If your model has less fingers than 5 - in that
 
 ------------
 8. Rig Extra Bones
+
 Rig contains some extra bones to animate custom elements like
 * Hat
 * Backpack
