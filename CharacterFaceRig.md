@@ -46,7 +46,9 @@ On top right corner you can change brush size and strength and by Right Mouse Do
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e6bb5509-a718-4243-ac01-d4934597db8f)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/573599b9-376c-44ed-b6f6-8731b0ba66c6)
 
-Perform this step for each of the required shape key.**!! Ensure only one shape key weight is set to 1 so you will only edit one shape key at the time.**
+Perform this step for each of the required shape key.**
+
+!! Ensure only one shape key weight is set to 1 so you will only edit one shape key at the time.**
 
 # Shape Keys - Copying Drivers to newly created shape keys
 -----------------
