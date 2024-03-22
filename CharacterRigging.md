@@ -1,4 +1,4 @@
-# Custom Characters - Edit Rig
+# Custom Characters - Rigging
 -----------------
 Each character has different proportions and sizes. 
 In this tool you will map the default game skeleton to your custom characters. You need to move the head/body/arms/legs bones in correct positions.
