@@ -11,7 +11,7 @@ Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_W
     * [Character - Export Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterAnimations)
     * [Character - Custom Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CustomAnimations)
   * Vehicles
-    * [Vehicle - Rigging] ([ ](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging))
+    * [Vehicle - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
 
 # Introduction
 -----------------
