@@ -4,8 +4,9 @@ Prev: [Project Structure & Tools](https://github.com/PixelEdgeGames/TheKarters_W
 # Topics
 -----------------
 * [Installation & Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender/#introduction)
-  * [Character - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
-  * [Character - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
+  * Characters
+    * [Character - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
+    * [Character - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
 
 
 # Introduction
