@@ -36,7 +36,7 @@ Copy 3D source file for Character/Vehicle file inside directory
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6e48ded7-c06c-4876-81e3-12091a4b46cf)
 
-# Custom Characters - Import
+# Import 3D Model
 -----------------
 1. Open .blend file and **`Allow Excecution`** of python scripts in the project (this script is our Tool)
 
