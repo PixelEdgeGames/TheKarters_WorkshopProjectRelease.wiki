@@ -76,12 +76,17 @@ Select the arm that you want to symetrize to opposite side, then right mouse cli
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/67377c7f-b494-432e-8d95-76568ac24c5b)
 
-9. Generate Rig
+11. Disable Bones
+To get best results we need to disable bones that are not used for character (Hat/Hair/Backpack/Tail). To do that select each bone, go to Bone Properties and Uncheck 'Deform' checkbox. In the example below we are not using Hat, so we are disabling this bone.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/922329cd-1c87-451f-bbeb-cfcdeffc8bb2)
+
+10. Generate Rig
 When you happy with the setup - press Generate Rig Button
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f1f91a0-0bec-4dfd-afe9-51a7b64e9bdb)
 
-10. View Rig
+11. View Rig
 Select Original Armature, then select option with character pose on the left and then choose 'Rest Position' to see your rig aligned to your character.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/435f11de-2318-4ce0-b0ff-b91800864d44)
