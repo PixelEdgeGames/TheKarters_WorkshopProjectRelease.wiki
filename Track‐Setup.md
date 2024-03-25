@@ -58,6 +58,38 @@ First of all you need to decide where the race should start and set start positi
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5013c807-7c07-4dd9-a100-9c40d54bd719)
 
-### Ground Colliders
+### Colliders Types
 ---------------
+
+There are 4 types of behaviours when player is touching or driving on Colliders. 
+* Ground Collider - Player can drive and jump on this type of collider.
+* Wall Collider - Player can't drive on this type of collider. He will slide down if he is driving on wall-collider & player can't jump on wall colliders.
+* Flat Respawn Collider - Used on environment elements outside race track. We don't want to respawn player when player touches the environment element in air, we only want to respawn player when he land outside of the race track. Thats why we are using this type of colliders on big rocks or trees outside race track, so player can still touch them during shortcuts, but can't land on them.
+* Always Respawn Collider - player will be respawned instantly, always just after touching. These types of colliders are usually invisible, placed far outside race track - enabling players to make shortcuts close behind borders but not allowing players to cross to other half of the track. This type of collider is also used on small elements behind borders so player will be respawned upon landing outside the borders.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0b881c90-bed2-4e54-8cae-2fa04ca1e626)
+
+To add collider, please select target object (ensure it has MeshRenderer component) and add Mesh Collider by clicking button 'Add Component' and searching for 'Mesh Collider'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/07ba6248-1700-4fee-8c3c-a0d8037604b4)
+
+Next, select collider type by choosing Layer:
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4a4d779-aa17-42f1-bd4b-c253536649d9)
+
+Repeat this process for each environment object that player can touch.
+
+
+### Extra Colliders
+---------------
+
+You can also create simple shapes that will be used for respawning players if player go too far from track or to fill the spots in the environment to ensure there are no holes in environemnt colliders that player can use to cheat. It is best to create these colliders in correct parents in hierarchy to easily find them in the future. You can right mouse click on the object and create 3D -> Cube
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f92cec6-781d-4c82-b94d-b05a5ab399bf)
+
+After creation, select this model, assign correct material by drag and dropping onto object or assigining it in inspector, choose correct layer and at the end you can disable MeshRenderer so it won't be visible during gameplay. You can in the future for deebuging purposes select all objects inside Hierarchy parent and enable all mesherenderes at once
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/327810e8-ac38-4474-b54c-b98fece65872)
+
+
 
