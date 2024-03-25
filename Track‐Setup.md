@@ -92,4 +92,31 @@ After creation, select this model, assign correct material by drag and dropping 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/327810e8-ac38-4474-b54c-b98fece65872)
 
 
+### Debugging Colliders
+---------------
+
+Colliders are crucial elements for the game and can greatly affect player experience but also possibility for exploting the track.
+It is very important to ensure that there are no places without colliders. Environemnt racetrack should be fully covered by colliders to ensure player won't fall into empty space which will result in falling without respawn.
+
+By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open special tool that will allow you to view meshes that has assigned collider layers to one of the supported layers. It will display only the meshes with one of the collider layers, so If you forgot to add Collider to mesh or set layer you will see a empty gap in the environment.
+
+In the example below, road has collider but we forget to set the layer to 'Ground Collider'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
+
+After activiating debug view we can see that the mesh is missing:
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/82e6274d-d73a-4da6-abc7-160ff9329cfd)
+
+After setting road Layer to Ground Collider, we can see it in debug view now.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4966ef32-b778-440d-b931-1a5f14639e6d)
+
+Once again - this tool is crucial to ensuring the colliders are correctly setuped in the environment. Additionally in the tool you can see the list of objects that has Enviro Layer set to one of the supported layers but missing colliders. You propably forgot to add MeshCollider to this mesh so you have an option to click the object on the list and add MeshCollider. (1)
+
+If you add collider to Extra Colliders parent and forget to set one of the environemnt layer, our tool will also display error message informing you that you forget to set layer on this object. (2)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05e386f4-9217-4618-9199-2bcd9f204f2d)
+
+
 
