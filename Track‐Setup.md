@@ -120,5 +120,8 @@ You can click on displayed element in Window to find the object in the Hierarchy
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05e386f4-9217-4618-9199-2bcd9f204f2d)
 
+After adding MeshCollider to (1) and setting Layer in (2) both error messages dissapeared
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/86a5fe15-2e75-42d6-9478-5d435b4ae56e)
 
 
