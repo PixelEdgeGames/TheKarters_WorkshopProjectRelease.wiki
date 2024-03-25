@@ -15,4 +15,9 @@ You can verify if everything looks as it should by pressing one of below buttons
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/98d37ee6-927e-4587-994a-89e90266d0d4)
 
+# Manual Weights Editing - ADVANCED
+-----------------
 
+If part of the mesh is streatched or some part of the mesh looks like it is attached to not correct bone, manual editing is required to make required improvements. This is advanced technique. If you are not happy with your edits you can always run auto mesh skinning again.
+
+See Manual Skinning here : [Advanced Manual Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
