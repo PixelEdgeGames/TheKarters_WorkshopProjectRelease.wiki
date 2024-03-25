@@ -3,6 +3,7 @@ Prev: [Track-Configuration](https://github.com/PixelEdgeGames/TheKarters_Worksho
 
 ### Track Base Settings
 ---------------
+
 Select the PTK_ModTrackData object in the scene and view the settings in the inspector on the right.
    * **Track Is Looped**: Does the track loop, or is it only a long track with the start at the beginning and finish at the end, like a great wall-like environment?
    * **Intro Cam Direction**: By default, the intro camera moves from right to center. This option allows you to flip the direction to Left to Center. Use it if the intro camera is going through borders. Usually, this can happen for the 4th and 8th player start positions (index 3 and 7).
@@ -11,6 +12,7 @@ Select the PTK_ModTrackData object in the scene and view the settings in the ins
 
 ### Import or Create Track Environment
 ---------------
+
 Special track editor tool is planned to be released before game launch, but until then you need to create the track and environment inside Unity Scene or import complete track directly into the scene if you created it in 3rd party tools like Blender.
 
 1. Lets Start by creating directory where we will store all assets for our track. Import all your assets into this directory.
@@ -35,6 +37,7 @@ Special track editor tool is planned to be released before game launch, but unti
 
 ### Start Positions
 ---------------
+
 First of all you need to decide where the race should start and set start positions for all players. Using simple controls you can tweak distances between start positions, front and back start lines, orient them toward track direction and align them to the ground. Start positions have big impact on gameplay feel so try to set them precise on tack using controls (visible on right side of the screen).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9bc7ef1f-1af3-4b6a-9be1-758260f7c762)
@@ -49,6 +52,7 @@ First of all you need to decide where the race should start and set start positi
 
 ### Finish Line
 ---------------
+
 * Position
   * Move this object to your target position
 * Scale
@@ -125,3 +129,13 @@ After adding MeshCollider to (1) and setting Layer in (2) both error messages di
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/86a5fe15-2e75-42d6-9478-5d435b4ae56e)
 
 
+### Wall Spline Tool
+---------------
+
+To make it easier to create border colliders walls and respawn walls, you can use our simple mesh spline tool to place and create wall using spline
+
+
+### Core Gameplay Testing
+---------------
+
+Setting Start position, Finish Line and proper colliders will allow you to make proper tests and balance gameplay in terms of shortcuts, roads, alternatives and other racing-gameplay related design specifics. When you are happy with the track design you can move to the final step : setting gameplay elements like Item Boxes, AI Road Paths & Alternatives, Road Blockers, Ramps and Boostpads. You can do this anytime, but it is best to have base track shape before putting much time into configuring race track with these elements.
