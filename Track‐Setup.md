@@ -116,6 +116,8 @@ Once again - this tool is crucial to ensuring the colliders are correctly setupe
 
 If you add collider to Extra Colliders parent and forget to set one of the environemnt layer, our tool will also display error message informing you that you forget to set layer on this object. (2)
 
+You can click on displayed element in Window to find the object in the Hierarchy
+
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05e386f4-9217-4618-9199-2bcd9f204f2d)
 
 
