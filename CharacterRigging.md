@@ -49,7 +49,15 @@ In this tool you will map the default game skeleton to your custom characters. Y
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a360af57-16b6-4046-bdc2-f64aaae2fb8e)
 
 ------------
-5. Transforming Bones - Press and hold small white circle to move bones
+5. Transforming Bones
+
+Setting World Space - this way it will be easier to set bones in correct position because we will move them realtive to world space instead of specific bone. Set Bounding Box and Global Space
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8aee7f6-324a-473e-a53c-2ebe85ef0bca)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3c4e9fbe-0a89-439d-85e8-c5bd20b45dd4)
+
+Press and hold small white circle to move bones
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8af58595-3f8b-43ec-812a-7722b735ab62)
 
