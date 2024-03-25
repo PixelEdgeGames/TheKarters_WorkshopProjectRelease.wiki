@@ -53,6 +53,22 @@ Perform this step for each of the required shape key.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/28eec823-cd67-4006-b4f7-df027211570e)
 
+# Shape Keys - Copying all Face Shape Keys from other Skin
+-----------------
+If you created face shape keys for the same character (with exactly the same face) but different outfit - then you don't need to create shape keys again - you can copy them from source object.
+
+Chose File->Import and import character that you want to copy shape keys from (we will delete it afterwards)
+
+Drag source model to 'Source' and Target model to 'Target' and choose Copy Shape Keys button
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/824e7854-f3f7-46ea-b5a4-b7344b769436)
+
+Afterwards you should see copyied shape keys into your character. You can delete the source character now.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/778b3cc1-d228-482e-9d29-0aed6e70d67c)
+
+After copying shape keys to our character we still need to assign drivers to each of the shape key - see the step below.
+
 # Shape Keys - Copying Drivers to newly created shape keys
 -----------------
 
