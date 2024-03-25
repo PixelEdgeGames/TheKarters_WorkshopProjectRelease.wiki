@@ -87,5 +87,11 @@ Now we will copy this driver into our shape key. Select our character and paste 
 
 Repeat this process for each shape key. If you want to edit shape key and change its value after assigning driver you need first to right click on the value and chose 'Remove Driver'.
 
+# Face Animation verify
+-----------------
+Click Trick animation preview to see if the character face is animated (mouth should be open )
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/98d37ee6-927e-4587-994a-89e90266d0d4)
+
 -----------------
 # And that's all - face animations are ready and they will be used in character animation automatically :)
