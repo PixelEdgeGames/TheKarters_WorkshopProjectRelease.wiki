@@ -91,7 +91,7 @@ Repeat this process for each shape key. If you want to edit shape key and change
 -----------------
 Click Trick animation preview to see if the character face is animated (mouth should be open )
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/98d37ee6-927e-4587-994a-89e90266d0d4)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/765b10c5-64b9-4be0-9140-9a8c494f8699)
 
 -----------------
 # And that's all - face animations are ready and they will be used in character animation automatically :)
