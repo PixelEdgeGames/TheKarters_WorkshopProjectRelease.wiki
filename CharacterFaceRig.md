@@ -81,7 +81,7 @@ Select Example Character and use Right Mouse Button on corresponding shape key v
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/27c1de53-cf5d-4ae3-a276-4f05ff9d284f)
 
-Now we will copy this driver into our shape key. Select our character and paste this driver into corresponding shape key value. After pasting this value, our shape key should turn purple.
+Now we will copy this driver into our shape key. Select our character and paste this driver into corresponding shape key value. After pasting this value, our shape key should turn purple. (Right click on VALUE to see an option to copy/paste Driver)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c9e8130f-c173-4c60-bf96-868c128728ef)
 
