@@ -35,3 +35,29 @@ Export Tool should appear. Below you can see example configuration of Mod and in
 
 # Unity - Generated Package
 -----------------
+
+After successfull package generation, Directory Explorer will open with your Mod Directory
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/19e393d6-6ce3-4df0-8a91-fdef4f6e1464)
+
+You can now copy this directory to the game 'Mods' directory (you can find it next to the game .exe path).
+
+You can find game .exe path by selecting game in your Steam Library -> right mouse click->Properties->Installed Files->Browse
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ef4b0d2d-04e9-4cec-940b-134491647b68)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f473bb2-1a1f-409b-948e-8912132b56c8)
+
+It is best to remove previous Mod directory, but during development you should be able to replace it without any issues
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f044ee72-d158-47aa-934b-75022221ddb4)
+
+And that's all - after game launch your mod should be used by the game. You should be able to see your custom characters/vehicles/wheels in Preset Configuration Menu and your Custom Tracks in Tracks Selection screen.
+
+Local mods are loaded only on game launch. Steam mods can be subscribed anytime game is running.
+
+Mods that are inside local Mods directory are detected by in-game Mods Publish tool. Go to next wiki page to see how you can publish your Mod to Steam :)
+
+
+
+
