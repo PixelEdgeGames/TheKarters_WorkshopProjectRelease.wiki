@@ -42,15 +42,15 @@ In this tab you also have an option to edit mod screenshoots and description dir
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0ed474b5-d445-4bb6-81fa-418e82a37468)
 
+
+# Congratulations - your mod is live on Steam Workshop!
+
 After publishing/updating package all steam users should be able to see your mode in browse tab (switch tab/change sort mode for refresh)
+Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/339cb537-4dff-4da0-8d4f-060e4095e1ca)
 
-# Congratulations - your mod is live on Steam Workshop!
 -------------------
-
-Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
-
 
 # Publishing - Console Mods - Playsation / Xbox / Nintendo Switch
 -------------------
@@ -80,9 +80,13 @@ Upload Media files like screenshots or trailer and move to the next page where y
 
 #.zip Unity Project
 ----------------
-Copy your whole project into new location and then remove 'Library' directory and '.vs' and '.git' directories before packaing directory copy to .zip
+Copy your whole project into new location and then remove 'Library' directory and '.vs' and '.git' directories before compressing directory to .zip
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/62775d04-a892-436c-97f1-6f4b18f7bce2)
+
+You can use 7-zip for compressing directory to zip
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/994eb75c-3165-46cc-9e5f-5dad5cd3d62a)
 
 Upload zip file and select 'Source' to upload it to Private(hidden) source category that we can use to build your mod to consoles.
 
