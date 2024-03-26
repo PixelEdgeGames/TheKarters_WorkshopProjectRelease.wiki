@@ -38,7 +38,7 @@ In this tab you also have an option to edit mod screenshoots and description dir
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0ed474b5-d445-4bb6-81fa-418e82a37468)
 
-After publishing/updating package all steam users should be able to see your mode in browse tab.
+After publishing/updating package all steam users should be able to see your mode in browse tab (switch tab/change sort mode for refresh)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/339cb537-4dff-4da0-8d4f-060e4095e1ca)
 
