@@ -1,4 +1,4 @@
-# Generate Mod - Introduction
+# Mod Tool
 -----------------
 
 We created special tool that will allow you to generate Mod Package and set all Mod information required for publication.
@@ -9,14 +9,14 @@ Open Mod Package Exporter via Pixel Tools
 
 Tool should appear, where you can see an option to edit current mod or create new one.
 
-# Generate Mod - New Mod
+# New Mod
 -----------------
 
 Press button to Create new Mod ( You ca create,edit, select and export multiple mods within the same project)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b90f980-7802-4cf0-ac08-6bee49471497)
 
-# Generate Mod - Configuration
+# Mod Configuration
 -----------------
 
 Export Tool should appear. Below you can see example configuration of Mod and informations about each field
@@ -38,8 +38,14 @@ Export Tool should appear. Below you can see example configuration of Mod and in
 13. Mod Password - used to prevent other people from downloading your mod from the Steam and re-uploading this mod again as their own. Password file will be generated inside exported Mods directory. During upload this password file will be used for upload, but it won't be uploaded with the mod content, preventing others from uploading the mod again. If you want to share mod directory locally and keep the password safe, please remove password file from mod directory before sending to other players.
 14. Export & Generate - Fast version will generate only thumbnails for items that are not yet created. Slow version will regenerate all thumbnails for items even if they are currently existing. When you are testing mod you dont want to generate new thumbnails for items each time - thats why fast mode button exist. If you changed model or material then you may want to regenerate thumbnails.
 
+# Generate Mod
+-----------------
 
-# Unity - Generated Package
+When you press  Generate button, Mod package generation will begin. Tool will generate item thumbnails where required and pack all assets into packages along with thumbnail, screens and other elements.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b00e11e8-fd54-4dde-adc6-13be90d2e682)
+
+# Testing/Uploading Mod
 -----------------
 
 After successfull package generation, Directory Explorer will open with your Mod Directory
@@ -60,9 +66,13 @@ It is best to remove previous Mod directory, but during development you should b
 
 And that's all - after game launch your mod should be used by the game. You should be able to see your custom characters/vehicles/wheels in Preset Configuration Menu and your Custom Tracks in Tracks Selection screen.
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d69ee253-055f-4838-9deb-896d8e7b5e4d)
+
 Local mods are loaded only on game launch. Steam mods can be subscribed anytime game is running.
 
-Mods that are inside local Mods directory are detected by in-game Mods Publish tool. Go to next wiki page to see how you can publish your Mod to Steam :)
+Mods that are inside local Mods directory are detected by in-game Mods Publish tool. You can share Mod directory with your friends without uploading it to Steam, make sure you remove password file in shared directory if you don't want to enable uploading this mod by others.
+
+Go to next wiki page to see how you can publish your Mod to Steam :)
 
 
 
