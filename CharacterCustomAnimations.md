@@ -5,7 +5,7 @@ The way that Blender tool works is that we have 2 rigs:
 1 - Main Rig: this is the main rig used to create animations
 2 - Secondary - Puppet Rig: This rig is customized by users for each custom character. This Secondary rig is used to transfer animations from Main Rig into this secondary-user modified rig. 
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/26b51afa-6276-481d-9b21-d5ec9a420f29)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f4ef032a-2560-44ee-a3c3-c87ef4d18d1c)
 
 Thanks to this approach, all animations created for Main Rig, then can be used for all sorts of custom characters. That's why if you want to create new animations, then you should do that using Main Rig.
 
