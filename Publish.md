@@ -78,7 +78,7 @@ Press Add Mod button to add new mod:
 
 Upload Media files like screenshots or trailer and move to the next page where you can upload .zip file containg your project.
 
-#.zip Unity Project
+#.zip Unity Project (copy your project!)
 ----------------
 Copy your whole project into new location and then remove 'Library' directory and '.vs' and '.git' directories before compressing directory to .zip
 
