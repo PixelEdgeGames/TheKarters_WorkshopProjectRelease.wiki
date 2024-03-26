@@ -109,7 +109,7 @@ By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open spe
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
 
 
-# Debugging Colliders - Hide all environment, Show only Enviro Colliders
+# Debugging Colliders - Hide all environment without Colliding LAYER set
 ---------------
 
 Activating the tool by pressing 'View Enviro Colliders' will hide all environment models that have not assigned one of the collider layers (ground collider/ wall collider/ flat respawn/ always respawn). This will allow to detect empty spots in environement that have no colliders or layers are not yet assigned.
@@ -126,14 +126,18 @@ After setting road Layer to Ground Collider, we can see it in debug view now.
 # Debugging Colliders - Extra Colliders Visibility Toggle
 ---------------
 
-For Meshes that have one of the collider Materials assigned, you can easily toggle their visibility in the game using the tool as well. It is helpfull because we dont want to show these meshes to the players - they are used only for colliding purposes. During collidiers verification it is crucial tho to be able to see them - this button will allow you to easily toogle their visibili on and off (colliders will work regardless if they are visible or not)
+If you assigned Colliding Material to the mesh, then you can easily toggle their visibility in the game using the tool as well. 
+
+It is helpfull because these meshes are not visible to the players - they are used only for colliding purposes. 
+This button will allow you to easily toogle their visibiliy on and off so you can be sure that you see all colliding meshes on scene
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c798ad75-c9c7-4e0e-93de-135c508fc53f)
 
 # Debugging Colliders - Missing Colliders /  Missing Layers
 ---------------
 
-Additionally in the tool you can see the list of objects that has missing colliders or missing correct layers. You can easily click on problematic object to find it on hierarchy and fix the one of 2 possible issues:
+Additionally in the tool you can see the list of objects that has missing colliders or missing correct layers. 
+You can easily click on problematic object to find it on hierarchy and fix the one of 2 possible issues:
 
 1. Object that have correct LAYER but are MISSING COLLIDER. You propably forgot to add MeshCollider to this mesh. 
 
