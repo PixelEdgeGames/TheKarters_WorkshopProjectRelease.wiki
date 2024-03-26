@@ -1,4 +1,4 @@
-# Unity - Generate Mod
+# Generate Mod - Introduction
 -----------------
 
 We created special tool that will allow you to generate Mod Package and set all Mod information required for publication.
@@ -9,9 +9,15 @@ Open Mod Package Exporter via Pixel Tools
 
 Tool should appear, where you can see an option to edit current mod or create new one.
 
+# Generate Mod - New Mod
+-----------------
+
 Press button to Create new Mod ( You ca create,edit, select and export multiple mods within the same project)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b90f980-7802-4cf0-ac08-6bee49471497)
+
+# Generate Mod - Configuration
+-----------------
 
 Export Tool should appear. Below you can see example configuration of Mod and informations about each field
 
