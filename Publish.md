@@ -51,11 +51,8 @@ After publishing/updating package all steam users should be able to see your mod
 
 Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
 
--------------------
--------------------
 
-
-# Console Mods - Playsation / Xbox / Nintendo Switch | Mods.io
+# Publishing - Console Mods - Playsation / Xbox / Nintendo Switch
 -------------------
 
 If you want to see your mod avaialable on Consoles then you need to upload your mod source to Mods.io The Karters 2 profile.
