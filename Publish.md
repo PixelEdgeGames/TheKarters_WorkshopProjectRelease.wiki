@@ -6,7 +6,11 @@ You need valid Steam game copy to be able to publish mods to Steam Workshop.
 # Mods Local Directory
 -------------------
 
-You can publish mods that are located in the game local 'Mods' directory. You can access this directory by finidng The Karters 2: Turbo Charged in your library, right mouse click and selecting Properties. Then Installed Files and pressing Browse Button
+You can publish mods that are located in the game local 'Mods' directory.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b41ac98-e04f-41dc-b987-7b0a97453626)
+ 
+You can access this directory by finidng The Karters 2: Turbo Charged in your library, right mouse click and selecting Properties. Then Installed Files and pressing Browse Button
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ebc6f1a0-83b0-477b-a35c-3b5e09c9485f)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/be2d2197-3e94-4d55-96d8-159921fdfb45)
