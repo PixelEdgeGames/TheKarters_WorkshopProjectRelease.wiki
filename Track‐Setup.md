@@ -83,7 +83,6 @@ Next, select collider type by choosing Layer:
 
 Repeat this process for each environment object that player can touch.
 
-
 ### Extra Colliders
 ---------------
 
@@ -91,24 +90,32 @@ You can also create simple shapes that will be used for respawning players if pl
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f92cec6-781d-4c82-b94d-b05a5ab399bf)
 
-After creation, select this model, assign correct material by drag and dropping onto object or assigining it in inspector, choose correct layer and at the end you can disable MeshRenderer so it won't be visible during gameplay. You can in the future for deebuging purposes select all objects inside Hierarchy parent and enable all mesherenderes at once
+After creation, select this model, assign correct material by drag and dropping onto object or assigining it in inspector, choose correct layer and at the end you can disable MeshRenderer so it won't be visible during gameplay. (Using tool in next part, you can easily Show/Hide mesh renderers with collider material assigned)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/327810e8-ac38-4474-b54c-b98fece65872)
 
-
-### Debugging Colliders
+# Debugging Colliders
 ---------------
 
 Colliders are crucial elements for the game and can greatly affect player experience but also possibility for exploting the track.
 It is very important to ensure that there are no places without colliders. Environemnt racetrack should be fully covered by colliders to ensure player won't fall into empty space which will result in falling without respawn.
 
-By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open special tool that will allow you to view meshes that has assigned collider layers to one of the supported layers. It will display only the meshes with one of the collider layers, so If you forgot to add Collider to mesh or set layer you will see a empty gap in the environment.
-
-In the example below, road has collider but we forget to set the layer to 'Ground Collider'
+By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open special tool that will allow you to verify and see colliders in scene:
+* Hide all environment and display only colliders that have Collider Layers set ( you will see empty gaps in environment in places where collider with layer is missing)
+* Toggle extra colliders visibility (meshes that have assigned collider materials) - it will allow you to hide or show meshes used only for colliding purposes
+* Fix meshes that have assigned collider BUT layer is not set to one of the supported Collider layers.
+* Fix meshes that have assigned Layer BUT are missing colliders
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
 
-After activiating debug view we can see that the mesh is missing:
+
+# Debugging Colliders - Hide all environment, Show only Enviro Colliders
+---------------
+
+Activating the tool by pressing 'View Enviro Colliders' will hide all environment models that have not assigned one of the collider layers (ground collider/ wall collider/ flat respawn/ always respawn). This will allow to detect empty spots in environement that have no colliders or layers are not yet assigned.
+
+For example below, road has collider but we forget to set the layer to 'Ground Collider'
+After activiating debug view we can see that the road dissapeared because Layer on road is set to 'Default'and not any of supported Collider Layers:
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/82e6274d-d73a-4da6-abc7-160ff9329cfd)
 
@@ -116,11 +123,23 @@ After setting road Layer to Ground Collider, we can see it in debug view now.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4966ef32-b778-440d-b931-1a5f14639e6d)
 
-Once again - this tool is crucial to ensuring the colliders are correctly setuped in the environment. Additionally in the tool you can see the list of objects that has Enviro Layer set to one of the supported layers but missing colliders. You propably forgot to add MeshCollider to this mesh so you have an option to click the object on the list and add MeshCollider. (1)
+# Debugging Colliders - Extra Colliders Visibility Toggle
+---------------
 
-If you add collider to Extra Colliders parent and forget to set one of the environemnt layer, our tool will also display error message informing you that you forget to set layer on this object. (2)
+For Meshes that have one of the collider Materials assigned, you can easily toggle their visibility in the game using the tool as well. It is helpfull because we dont want to show these meshes to the players - they are used only for colliding purposes. During collidiers verification it is crucial tho to be able to see them - this button will allow you to easily toogle their visibili on and off (colliders will work regardless if they are visible or not)
 
-You can click on displayed element in Window to find the object in the Hierarchy
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c798ad75-c9c7-4e0e-93de-135c508fc53f)
+
+# Debugging Colliders - Missing Colliders /  Missing Layers
+---------------
+
+Additionally in the tool you can see the list of objects that has missing colliders or missing correct layers. You can easily click on problematic object to find it on hierarchy and fix the one of 2 possible issues:
+
+1. Object that have correct LAYER but are MISSING COLLIDER. You propably forgot to add MeshCollider to this mesh. 
+
+2. Objects that have Collider but are MISSING LAYER. You propably forgot to set correct layer
+
+You can click on displayed element in Window to find the object in the Hierarchy 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05e386f4-9217-4618-9199-2bcd9f204f2d)
 
