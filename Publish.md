@@ -51,3 +51,43 @@ After publishing/updating package all steam users should be able to see your mod
 
 Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
 
+
+# Console Mods - Playsation / Xbox / Nintendo Switch | Mods.io
+-------------------
+
+If you want to see your mod avaialable on Consoles then you need to upload your mod source to Mods.io The Karters 2 profile.
+This step is required because our team need to:
+1. Verify that all mods assets are original and not uses any restricted content
+2. We need to build the mod by hand for each target platform
+3. We need to publish mod by hand to ensure the available console mod list will be curated.
+
+Your mod source won't be public and will be used only by our team to package the mod for each of the supported platform.
+We are not guarantee that each mod will be approved for consoles release. Each approved mod will receive email confirmation from us.
+
+Login/Register on mod.io and navigate to the game profile page:
+https://mod.io/g/the-karters-2-turbo1
+
+#Mods.io New Mod
+----------------
+
+Press Add Mod button to add new mod:
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a79a681e-1ca3-4b12-a85d-42918c4b11e6)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/209de11f-3685-4731-9af6-add233aa6b0e)
+
+Upload Media files like screenshots or trailer and move to the next page where you can upload .zip file containg your project.
+
+#.zip Unity Project
+----------------
+Copy your whole project into new location and then remove 'Library' directory and '.vs' and '.git' directories before packaing directory copy to .zip
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/62775d04-a892-436c-97f1-6f4b18f7bce2)
+
+Upload zip file and select 'Source' to upload it to Private(hidden) source category that we can use to build your mod to consoles.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f197ba8c-3b1b-44ef-bd6a-c0e3f742202d)
+
+# Success
+----------------
+Thanks for uploading the mod to have a chance to appear in consoles as well. We can't guarantee that each mod will be published on consoles but feel free to share your mod on our discord and get feedback from players. If your mod will be accepted then you will receive confirmation. We will send confirmation email only to approved mods, even if your mod is not approved right away, update it, send update notes on our discord and we are sure it will appear on Consoles sooner than later :)
