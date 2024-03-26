@@ -31,5 +31,3 @@ The **TheKarters_EnviroAssets** contains all game assets from the game that you 
 
 ![Environmental Assets](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e55759df-8ff3-4eea-a701-72cf9ab211c4)
 
-***
-Next: [Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
