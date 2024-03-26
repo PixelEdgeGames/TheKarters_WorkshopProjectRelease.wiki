@@ -10,6 +10,7 @@ You can publish mods that are located in the game local 'Mods' directory. You ca
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ebc6f1a0-83b0-477b-a35c-3b5e09c9485f)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/be2d2197-3e94-4d55-96d8-159921fdfb45)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/991db635-383c-4d8b-8a52-046292a33805)
 
 During Mod Package generation password file was also created. This password file is used to upload mod and prevent other players to mod-reupload. This password file is not uploaded and it is required to upload mod packages in the future. (that means you can't download other players mods and upload them as your own without having password file).
 
@@ -37,4 +38,10 @@ In this tab you also have an option to edit mod screenshoots and description dir
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0ed474b5-d445-4bb6-81fa-418e82a37468)
 
-After publishing/updating package all steam users should be able to see your mode in browse tab - Congratulations and thank you for supporting the game and The Karters community!!
+After publishing/updating package all steam users should be able to see your mode in browse tab.
+
+# Congratulations!
+-------------------
+
+Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
+
