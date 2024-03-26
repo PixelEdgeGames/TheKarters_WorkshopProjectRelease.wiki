@@ -52,7 +52,7 @@ Congratulations for uploading your first/next mod, and thank you for supporting 
 
 -------------------
 
-# Publishing - Console Mods - Playsation / Xbox / Nintendo Switch
+# Publishing - Console Mods - PlayStation/ Xbox / Nintendo Switch
 -------------------
 
 If you want to see your mod avaialable on Consoles then you need to upload your mod source to Mods.io The Karters 2 profile.
