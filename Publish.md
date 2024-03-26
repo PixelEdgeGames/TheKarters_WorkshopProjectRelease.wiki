@@ -40,6 +40,8 @@ In this tab you also have an option to edit mod screenshoots and description dir
 
 After publishing/updating package all steam users should be able to see your mode in browse tab.
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/339cb537-4dff-4da0-8d4f-060e4095e1ca)
+
 # Congratulations!
 -------------------
 
