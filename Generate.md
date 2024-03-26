@@ -70,6 +70,8 @@ And that's all - after game launch your mod should be used by the game. You shou
 
 Local mods are loaded only on game launch. Steam mods can be subscribed anytime game is running.
 
+Loaded mod can be replaced when game is running (thumbnails won't update but the package is always loaded as fresh that result with possibility of replacing and viewing updated character/vehicle/wheel/sticker model and to reload current custom track)
+
 Mods that are inside local Mods directory are detected by in-game Mods Publish tool. You can share Mod directory with your friends without uploading it to Steam, make sure you remove password file in shared directory if you don't want to enable uploading this mod by others.
 
 Go to next wiki page to see how you can publish your Mod to Steam :)
