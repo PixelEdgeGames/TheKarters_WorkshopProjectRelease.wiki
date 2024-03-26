@@ -12,13 +12,13 @@
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
 
 **💃 Blender Tools**
-    - [Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
-    - [1. Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
-    - [2. Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
-    - [3. Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
-    - [4. Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
-    - [5. Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
-    - [6. Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
+- [Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
+- [1. Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
+- [2. Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
+- [3. Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
+- [4. Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
+- [5. Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
+- [6. Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
 
 **🛠️ Content Modding**
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
