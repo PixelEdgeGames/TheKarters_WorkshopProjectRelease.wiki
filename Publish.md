@@ -31,7 +31,7 @@ Go to 'Publish' tab where you should be able to see your mod.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9856f270-a043-48fb-8d62-e55a2eddca39)
 
-# Publishing 
+# Publishing - Steam Workshop
 -------------------
 
 When you click on mod, the new screen should appear where you can see all your mod details.
@@ -46,10 +46,13 @@ After publishing/updating package all steam users should be able to see your mod
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/339cb537-4dff-4da0-8d4f-060e4095e1ca)
 
-# Congratulations!
+# Congratulations - your mod is live on Steam Workshop!
 -------------------
 
 Congratulations for uploading your first/next mod, and thank you for supporting the game and The Karters community!!
+
+-------------------
+-------------------
 
 
 # Console Mods - Playsation / Xbox / Nintendo Switch | Mods.io
