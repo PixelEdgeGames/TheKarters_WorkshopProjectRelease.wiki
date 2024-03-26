@@ -119,7 +119,7 @@ After activiating debug view we can see that the road dissapeared because Layer 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/82e6274d-d73a-4da6-abc7-160ff9329cfd)
 
-After setting road Layer to Ground Collider, we can see it in debug view now.
+After setting road Layer to Ground Collider, we can see it in debug view now. This way we are sure that player vehicle will be able to drive on road as well.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4966ef32-b778-440d-b931-1a5f14639e6d)
 
