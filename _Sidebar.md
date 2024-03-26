@@ -14,8 +14,8 @@
     - [2. Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
     - [3. Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
     - [4. Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
-    - [5. Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
-    - [6. Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
+    - [5. Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
+    - [6. Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
   - Vehicles
 - [📦 Generate](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
