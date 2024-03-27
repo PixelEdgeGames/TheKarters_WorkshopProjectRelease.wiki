@@ -63,7 +63,7 @@ Drag and drop target suspension prefab into each of the suspension slot for vehi
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/10c60b1e-554a-4fbb-b9d7-43ff2b6b6235)
 
-Select Suspension Setup Parent and click 'Set Suspension Wheels in Wheels Bones Positions' button. This will 
+Select Suspension Setup Parent and click 'Set Suspension Wheels in Wheels Bones Positions' button. This will move suspension wheel points to target wheel bones.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/055cc39a-a437-44e5-bb2d-34175401182c)
 
@@ -71,8 +71,25 @@ Suspension Wheel positions will move to target positions but we need to manually
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0a5579f0-1e97-40f6-9842-7dfa4d2bd123)
 
+Select 'BodyWheellFixedAttach' child object and move it closer to target wheel
+
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8df25f26-da85-4ed1-9737-86abfe2ea876)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8d42f1a6-264c-4b1b-8b34-9c582a7307f6)
 
+Repeat this process for other suspensions
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fae25b6d-c10a-48af-9fee-af855033adc7)
+
+# Saving Gameplay Prefab
+-----------------
+
+If you are happy with your suspension you can save the vehicle gameplay prefab by choosing Vehicle Gameplay Prefab directory and dragging the object on Original Gameplay Prefab 
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3db6297b-5a14-480f-af0e-8d59dc94fc80)
+
+And choose Prefab Variant
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/65778755-f774-49a8-969e-89aab0453883)
+
+Congratulations, you have added suspension system to your vehicle! All color variants will have these suspensions automatically.
