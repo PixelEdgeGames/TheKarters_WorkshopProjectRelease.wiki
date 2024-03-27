@@ -155,7 +155,61 @@ After adding MeshCollider to (1) and setting Layer in (2) both error messages di
 ### Wall Spline Tool
 ---------------
 
-To make it easier to create border colliders walls and respawn walls, you can use our simple mesh spline tool to place and create wall using spline
+The Karters 2 Modding Project will have advanced track creation tool, that will contain all required tools to create epic race track.
+Sometimes you may want to just import and configure custom race track created in external 3D software. 
+
+Ground:
+In this case you will need to add Mesh Colliders to environement and set Ground Collider on ground/race track. If your original mesh will have unreagular shapes or other elements on ground that you want to make more smooth, then we suggest to smooth/edit ground mesh in external software like Blender.
+
+Walls & Respawn Colliders
+Custom environemnts usually have good layout to drive, but may be lacking smooth walls that will make racing and colliding with side of the track smooth. To make it easier to create border colliders and respawn walls, you can use our simple mesh spline tool to quickly create and edit walls.
+
+This tool main purpose is to create race points across the race track for AI navigation points, but we can also use this tool to create wall meshes and edit them.
+
+Drag & Drop Road Points Creator tool on scene
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/07c76162-deae-4285-86c6-db9232d0a3ad)
+
+Select this object on scene and Enable mesh generation
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a543b39c-0ce7-4e6e-80af-4c8d4bc54da3)
+
+To create spline points - click on 'Create/Edit source points'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f0d4f5d-5202-4314-8270-055e72ff0f4a)
+
+Use Right Mouse button down to navigate camera in scene view
+Use Left Mouse Click on scene to create point on raycasted collider. This tool raycast scene to search for collision, so ensure your ground model have MeshCollider assigned.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2d519fa2-1088-430c-a89b-c0ab14e4da28)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/47e7cbf0-4bd9-4296-8aa6-a3c4490bb70d)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b84449ba-bfbf-4047-9e25-0216f6e5badd)
+
+Press Stop Creating Points to finish creating points
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4599b397-bba9-4de6-9b8c-6eb317e28ce1)
+
+When Click-Point-Creation is disabled, you can directly select last point and press CTRL+D to duplicate it and move it on the scene. Points order in Hierarchy determines spline creation order. After duplicating sphere point, move it to target position. Placing points this way you need to ensure the point is placed in correct height because raycasted is disabled during placement by hand. Placing points using 'Create/Edit source points' is suggested mode for placing new points.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7396ec67-86fe-44c3-be7e-312b4e29e329)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/01e69099-2978-415e-b86c-fd2c9f1c86ea)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ec36f8e9-da6d-4272-a5d7-a259b93eb093)
+
+
+Editing Points
+After points placement you can move points to edit their position to match visual environemnt borders. You can also change wall height at currently selected point
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9f3e9188-5736-4044-959f-3fce7705a313)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b081099a-7947-4436-a756-f356cb59d123)
+
+Wall Properties 
+
+You can edit each created point height by clicking it and changing their property or you can set default height for newly created point directly in Main Tool.
+
+Additionaly you need to select if you are creating wall for left side of the track or right side. Player can collider only with one (visible) side of the wall, so creating left wall side we need to set WALL_LEFT to ensure wall mesh will be visible from the road center
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63f96cff-4069-4a54-aa03-c6ec4bb7850d)
 
 
 ### Core Gameplay Testing
