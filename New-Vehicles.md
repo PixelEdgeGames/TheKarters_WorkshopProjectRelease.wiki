@@ -34,13 +34,14 @@ We've developed a special [Blender Tool](https://github.com/PixelEdgeGames/TheKa
 
 Navigate to Vehicle Core directory and drag and drop 'Vehicle Core' prefab on scene
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/19b599a0-f6c1-48d5-ac5e-c4ae60b5f7d1)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/014b20a0-e163-4e62-87e7-db17ab787d14)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c6e51229-285e-4604-9a54-5cd917d154cf)
 
 Rename object on scene with a name for your Vehicle and double click on it to focus editor camera on your vehicle
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0dc08bb3-574e-4043-b5ce-f10e0cfd10e8)
 
-Copy Vehicle exported from Blender tool (it will contain 3D model along with all animations and required bones)
+Copy Vehicle exported from Blender tool into BlenderExported3D directory (.fbx file will contain 3D model along with all animations and required bones) 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/02110054-7624-4ab5-add9-c20d1914bc6c)
 
@@ -48,7 +49,7 @@ Optional: Exported model from Blender doesn't have supension elements and wheels
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b0ff1942-d108-4107-9f6f-70108c8a4ce3)
 
-Drag and drop Vehicle Model into Vehicle object in scene
+Drag and drop Exported Blender 3D Vehicle Model into Vehicle object in scene. It should appear inside scene object like in screen below
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8e028a28-ab69-46ec-94ab-73100f5adb44)
 
@@ -70,7 +71,7 @@ You can set core vehicle properties in inspector as well. Wheels will change the
 After succesfull initialization - drag and drop vehicle into Gameplay Prefab directory and choose 'Prfab Variant' option. 
 This prefab is thhe main vehicle logic prefab that will be used for all vehicle color variations.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e5582515-bbfd-477d-9e27-dbff2e39c7cf)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b22a4c35-701b-444a-bfd0-d36d3961161b)
 
 ### Editing Vehicle Gameplay Prefab
 -----------------
@@ -79,7 +80,7 @@ Vehicle gameplay prefab is the main logic object for all color variants for vehi
 
 Drag and drop gameplay prefab to scene
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7d7e5873-f4b8-4a24-a217-36398eb8dca7)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3ccd6656-24b8-42ff-9454-6c598c34d376)
 
 Right Click->Prefab->Unpack
 
@@ -92,14 +93,14 @@ Now you can edit all vehicle properties and change its suspension or stickers if
 If you want to finish edits and save this prefab again - you need to drag and drop it to gameplay prefab directory to replace old prefab. 
 Select Replace Anyway -> Prefab Variant
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/673b1649-749b-434d-a068-9e9b6d95e6d7)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/af6146e8-c532-4ba9-b801-a75e6c89d0b5)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f2e4b1a3-db51-4e52-b0ad-8e7d5ef8af8b)
 
 ### Creating Initial Color variation
 -----------------
 We need to create first color variant that we will use for any of the future color variants. To do that please drag and drop Gameplay Prefab on scene.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a6e1a038-36e0-4bf7-b951-eb2553f82d8b)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1b186735-cd9f-4c65-8690-dd498e289a23)
 
 Above gameplay prefab will be used to create initial color variant for all our future variants.
 Please drag and drop prefab from scene into '__Ctrl+D - New COLOR' vehicle directory to create initial color variant. Choose 'Prefab Variant' on dialog
@@ -117,7 +118,13 @@ Congratulations - you created initial color variant! You can delete the gameplay
 If you want to create color variant for existing vehicle you simply need to duplicate directory and assign new materials.
 
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Duplicate using Ctrl+D.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/88a6bd3c-92bd-433e-a91f-494031d3a4c2)
+
 2. **Rename Directory**: Give it an appropriate name.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f3f0516e-306f-4709-8dec-0f851790c4c6)
+
 3. Drag and drop vehicle variant to scene
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e7ae2269-73bd-499a-86b2-6c9e52167299)
