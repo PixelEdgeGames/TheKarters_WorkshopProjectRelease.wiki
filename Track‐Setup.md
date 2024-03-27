@@ -135,7 +135,15 @@ Press Stop Creating Points to finish creating points
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4599b397-bba9-4de6-9b8c-6eb317e28ce1)
 
-When Click-Point-Creation is disabled, you can directly select last point and press CTRL+D to duplicate it and move it on the scene. Points order in Hierarchy determines spline creation order. After duplicating sphere point, move it to target position. Placing points this way you need to ensure the point is placed in correct height because raycasted is disabled during placement by hand. Placing points using 'Create/Edit source points' is suggested mode for placing new points.
+Creating Points in Hierarchy
+
+Placing points using 'Create/Edit source points' is suggested mode for placing new points but you may want to create points without raycasting help.
+When Click-Point-Creation is disabled, you can select last point in Hierarchy and press CTRL+D to duplicate it and move it on the scene. 
+(Points order in Hierarchy determines spline creation order)
+
+After duplicating sphere point, move it to target position. 
+
+Placing points this way you need to ensure the point is placed in correct height because raycasted is disabled during placement by hand. 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7396ec67-86fe-44c3-be7e-312b4e29e329)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/01e69099-2978-415e-b86c-fd2c9f1c86ea)
