@@ -12,12 +12,12 @@
 - [🖌️ New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)
 - [🔊 New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 
-**🛠️ Vehicles Modding**
-- [🚗 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
+**🚗 Vehicles Modding**
+- [🚘 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
 - [🧩 Vehicle Suspension](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleSuspension)
 - [🎨 Vehicle Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleStickers)
 
-**🛠️ Tracks Modding**
+**🌍 Tracks Modding**
 - [🏁 NewTrack - Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
 - [🖌️ NewTrack - Enviro Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
 
