@@ -101,9 +101,11 @@ The Karters 2 Modding Project will have advanced track creation tool, that will 
 Sometimes you may want to just import and configure custom race track created in external 3D software. 
 
 Ground:
+
 In this case you will need to add Mesh Colliders to environement and set Ground Collider on ground/race track. If your original mesh will have unreagular shapes or other elements on ground that you want to make more smooth, then we suggest to smooth/edit ground mesh in external software like Blender.
 
 Walls & Respawn Colliders
+
 Custom environemnts usually have good layout to drive, but may be lacking smooth walls that will make racing and colliding with side of the track smooth. To make it easier to create border colliders and respawn walls, you can use our simple mesh spline tool to quickly create and edit walls.
 
 This tool main purpose is to create race points across the race track for AI navigation points, but we can also use this tool to create wall meshes and edit them.
