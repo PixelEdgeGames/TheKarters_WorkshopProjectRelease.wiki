@@ -8,10 +8,14 @@
 **🛠️ Content Modding**
 - [⚙️ Unity Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
-- [🚗 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
 - [🔩 New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)
 - [🖌️ New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)
 - [🔊 New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
+
+**🛠️ Vehicles Modding**
+- [🚗 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
+- [🧩 Vehicle Suspension](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleSuspension)
+- [🎨 Vehicle Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleStickers)
 
 **🛠️ Tracks Modding**
 - [🏁 NewTrack - Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
