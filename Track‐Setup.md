@@ -109,7 +109,7 @@ By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open spe
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
 
 
-# Debugging Colliders - Hide all environment without Colliding LAYER set
+# Debugging Colliders - Display Colliders Only ( hide everything elese)
 ---------------
 
 Activating the tool by pressing 'View Enviro Colliders' will hide all environment models that have not assigned one of the collider layers (ground collider/ wall collider/ flat respawn/ always respawn). This will allow to detect empty spots in environement that have no colliders or layers are not yet assigned.
