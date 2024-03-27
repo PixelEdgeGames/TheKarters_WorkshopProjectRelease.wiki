@@ -161,7 +161,9 @@ You can edit each created point height by clicking it and changing their propert
 
 Additionaly you need to select if you are creating wall for left side of the track or right side. Player can collider only with one (visible) side of the wall, so creating left wall side we need to set WALL_LEFT to ensure wall mesh will be visible from the road center
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63f96cff-4069-4a54-aa03-c6ec4bb7850d)
+Collider Layer : select if mesh collider should be treated as wall/always respawn colliders.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a8ee4a75-b14c-440e-8341-f8da8090c16f)
 
 # Debugging Colliders
 ---------------
