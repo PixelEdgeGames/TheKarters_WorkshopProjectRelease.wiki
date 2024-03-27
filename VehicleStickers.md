@@ -39,7 +39,7 @@ Put sticker meshes in slots numbering in order moving from front to back, so in 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f141f7e6-3257-4847-9bd0-c8feafee0108)
 
-If you have 2 meshes in the same spot, one big and additionall mesh on top of it, please put the one that should be rendered behind as first
+If you have 2 meshes in the same spot, one big and additionall mesh on top of it, please put the one that should be rendered first, before the sticker placed on top of it
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fd1ee2f5-2143-43be-b5c8-31c8ec0febfb)
 
