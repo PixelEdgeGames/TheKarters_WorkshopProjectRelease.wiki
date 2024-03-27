@@ -56,7 +56,7 @@ Delete unused sticker objects
 
 By default sticker meshes are attached to vehicle body. If you have stickers placed on engine, please change attachement type to ENGINE. It is required because engine in the game is transformed to flat surface where game items are mounted, so sticker need to be animated with the engine transformation as well
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9df81fd9-0cc9-40fc-9ffc-bc58c6382c9f)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ef222a30-71ab-42f8-a658-deb7d9fdc8d9)
 
 # Saving Gameplay Prefab
 -----------------
