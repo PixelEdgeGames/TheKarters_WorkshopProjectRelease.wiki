@@ -15,6 +15,8 @@ Ensure you have downloaded the required Unity version and Unity Project SDK. You
 
    Open `WorkshopGenScene` to ensure everything is loaded correctly. This scene is used to generate workshop items like Characters, Vehicles, Wheels, Stickers, etc.
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/04e33d94-aa07-49d5-8a12-4f53085f1db6)
+
    ![WorkshopGenScene Overview](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e1d83178-c90b-447b-939a-36f70c657119.png)
 
 # **Package Exporter Tool**
