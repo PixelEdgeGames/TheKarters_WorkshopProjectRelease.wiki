@@ -84,11 +84,9 @@ Repeat this process for other suspensions
 # Saving Gameplay Prefab
 -----------------
 
-If you are happy with your suspension you can save the vehicle gameplay prefab by choosing Vehicle Gameplay Prefab directory and dragging the object on Original Gameplay Prefab 
+If you are happy with your suspension you can save the vehicle gameplay prefab by choosing Vehicle Gameplay Prefab directory and dragging the object on Original Gameplay Prefab, dialog will appear, please choose -> Replace Anyway -> Prefab Variant
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3db6297b-5a14-480f-af0e-8d59dc94fc80)
-
-And choose Prefab Variant
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/65778755-f774-49a8-969e-89aab0453883)
 
