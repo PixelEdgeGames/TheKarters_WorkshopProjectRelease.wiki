@@ -91,7 +91,7 @@ As you can see the outfit is not placed correctly in frame - lets fix that by ch
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3ab14830-1533-4665-943f-4f94a804c6c6)
 
-Save Scene - that is all. If after package generation your outfit or skins will be positioned badly in icon, please modify the position and size of the object inside 'In Front of Camera Positioner' and regenerate package & thumbnails.
+press Ctrl+ S to Save Scene - that is all. If after package generation your outfit or skins will be positioned badly in icon, please modify the position and size of the object inside 'In Front of Camera Positioner' and regenerate package & thumbnails.
 
 # Creating Initial Color Variant for Outfit
 
