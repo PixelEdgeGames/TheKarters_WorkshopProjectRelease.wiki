@@ -69,6 +69,8 @@ You can Stop Creating Points and improve points location,add new one by ctrl+d o
 
 Always try to place points in the middle of the road path that player can drive. If you have 2 possible sides because something is blocking road - choose one of the side. These points will be used by AI so we need to ensure they will be able to drive on this line without issues. 
 
+In the example below we placed the points in the middle of road but closer to the ramp we choosed to place the points on the middle part of the road next to the ramp on the ramp. This way AI will avoid ramp ( or obstacle)
+
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f7cd7f73-455f-425c-854c-a94948f7caca)
 
 Place points only on Main Road we will work on alternatives later
