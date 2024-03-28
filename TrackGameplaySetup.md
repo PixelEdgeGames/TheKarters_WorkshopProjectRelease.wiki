@@ -137,7 +137,7 @@ Do the same for other segments
 
 Select Nav Points Generator and assign Before Finish Line point and After Finish Line point from Main Road in hierarchy. Ensure you selected and dragged correct points (1st before finish line to before finish line, and 1st after finish line to after finish line)
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6de343b3-369b-4e41-9596-47eb7291f96d)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/285ee8bc-cd79-47c8-b1c2-f09455428589)
 
 In our case before finish line point was number 280 and after finish line was 0. After succesfully assigned points you should see AI road path along with road witdth indicators like in the screen below
 
