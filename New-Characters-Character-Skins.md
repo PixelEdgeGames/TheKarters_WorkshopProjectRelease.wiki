@@ -80,7 +80,7 @@ Delete object from scene - the outfit is ready.
 
 # Outfit Thumbnail Setup
 
-Each Outfit and each character can have different size and shape. In the game Main Menu we are displaying them as icons and that's why we need to ensure they will be placed correctly inside the icon boundaries.
+Each Outfit and each character can have different size and shape. In the game Main Menu we are displaying them as icons and that's why we need to ensure they will be placed correctly inside the icon boundaries. This step is only required for Outfits. 
 
 Please select outfit gameplay prefab and drop it inside 'In Front of Camera Positioner' object (1)
 Switch from Scene View to Game View to see how outfit is placed (2)
