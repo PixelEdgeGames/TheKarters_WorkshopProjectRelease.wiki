@@ -190,15 +190,6 @@ Disable Alternative Path preview if you dont longer need it (so we can see Main 
 
 And that is all - our AIs will be able to drive with you. You will need to test how AI behave and tweak the Path Points in problematic areas like where theere are obstacles on road, but AI should drive really well without any tweaks required :)
 
-
-# Navigation Tracks - Generate Paths
-------------------
-
-Final step is to generate paths - press the generate paths button (you can also press other buttons to ensure everything is initialized)
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/99d1b1a0-4096-4ca9-a258-7cee03490d5f)
-
-
 # Navigation Tracks - Road Width
 ------------------
 
@@ -232,8 +223,14 @@ If AI should avoid obstacle - ensure that the road width is small as well so AI 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bb78ac1f-27b8-45db-bd39-917a36598748)
 
-And that is all - AI should be able to drive on road without any isses. We can move to the final step of configuring gameplay on your race track!
+# Navigation Tracks - Generate Paths
+------------------
 
+Final step is to generate paths - press the generate paths button (you can also press other buttons to ensure everything is initialized)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/99d1b1a0-4096-4ca9-a258-7cee03490d5f)
+
+And that is all - AI should be able to drive on road without any isses. We can move to the final step of configuring gameplay on your race track!
 
 
 # Item Boxes
