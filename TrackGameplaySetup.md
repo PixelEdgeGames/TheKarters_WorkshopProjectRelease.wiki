@@ -223,6 +223,20 @@ If AI should avoid obstacle - ensure that the road width is small as well so AI 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bb78ac1f-27b8-45db-bd39-917a36598748)
 
+# No Respawn Points
+------------------
+
+The game uses road points to determine where player should be respawned if he fall outside the track. To avoid respawning player in air where we don't have race track, we need to set the points where we don't want the player to be respawned on as marked for No Respawn
+
+Select points where player should not be respawned and click on checkbox selected on screen
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05a5888f-b38d-4af3-a764-a6a8e2266617)
+
+After pressing on single point again - the spheres should turn red, indicating the respawn won't be possible on these points
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c0a9d402-ad93-463d-884e-52d014e20e29)
+
+
 # Navigation Tracks - Generate Paths
 ------------------
 
@@ -241,10 +255,6 @@ And that is all - AI should be able to drive on road without any isses. We can m
 
 # Jump Triggers
 ------------------
-
-# No Respawn Points
-------------------
-
 
 # Minimap
 ------------------
