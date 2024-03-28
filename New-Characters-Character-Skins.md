@@ -11,9 +11,7 @@ In this guide, you'll learn how to add new skins to existing characters or creat
 We've developed a special [Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender) that streamlines this process, automating animation creation and export with a single click. Before integrating your character model into the project, it needs to be animated and exported for in-game use.
 
 
-# Unity Project
-
-### Creating a New Character
+# Unity Project - Creating a New Character
 
 1. **Navigate to Workshop Content Directory**: Access the Characters section and locate the '__Ctrl+D - New Character' directory.
 2. **Duplicate Directory**: Select the directory and duplicate it by pressing Ctrl+D.
@@ -51,7 +49,7 @@ You should see Animation fill the Configuration data
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/88805e61-4f83-4af5-9395-009d60652666)
 
-### Creating Outfit Directories
+# Creating Outfit
 
 You can create multiple outfit directories for a single character.
 
@@ -80,7 +78,7 @@ Drag and drop Gameplay Prefab from scene into 'Gameplay Prefab' directory and ch
 
 Delete object from scene - the outfit is ready.
 
-### Creating Initial Color Variant
+# Creating Initial Color Variant for Outfit
 
 Drag and drop Outfit Gameplay Prefab on scene and change its name so it will end with ' - Color Object'
 
@@ -92,7 +90,7 @@ Drag and drop this object into 'CTRL+D - NEW COLOR' directory, and choose 'Prefa
 
 And that is all, delete object from scene.
 
-### Creating Color Variants for Outfits
+# Creating Color Variants for Outfits
 
 
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Duplicate using Ctrl+D.
