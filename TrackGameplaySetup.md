@@ -48,7 +48,7 @@ Change Scene rendering type to 'Shaded Wireframe' this will help us to place poi
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/41fa21c8-5302-4ddf-84b8-37c8c793a2fb)
 
-Press Create/Edit Source Points to start Creating Points
+Press Create/Edit Source Points to start Creating Points (you won't be able to select other objects druing points creation)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3664277d-4952-4bc3-80f2-5d898887ca60)
 
@@ -71,10 +71,14 @@ Always try to place points in the middle of the road path that player can drive.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f7cd7f73-455f-425c-854c-a94948f7caca)
 
-Place points only on Main Road up to finish line. We will work on alternatives later
+Place points only on Main Road we will work on alternatives later
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/98f2f76a-bcd7-4d6a-8879-544ebeed88f3)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7fc12a27-0cbf-43ae-ac10-b14fff2b5539)
+
+For Main Road (looped track) we started just after finish line and we make points up to before finish line:
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/58ca4be9-495e-41a7-bfee-8e1ec6b6423a)
 
 When you finished creting main road - click stop editing button and rename RoadPointTool to RoadPointTool - Main Road or any other name indicating that this is main road.
 
@@ -109,7 +113,11 @@ So for example track we created Single Main Road, and 2 segments
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5a8b62bf-0140-42c4-9d74-0e61f7c40694)
 
-# Navigation Tracks - Using Road Points
+You can disable Shaded Wireframe now, we won't need it anymore - switch back to Shaded
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f09e8f46-1895-48b3-89ed-f57ffe3b8f38)
+
+# Navigation Tracks - Generating Road Points
 ------------------
 
 Now we will construct AI navigation paths using generated road points.
@@ -119,4 +127,101 @@ Select Road Points for Main Road (1) and press Generate Road Path (2) - this wil
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/20899b79-6681-4c46-afb8-77b82ca31ec4)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/697d01de-b717-4493-8fbf-2099cc6096d5)
+
+Do the same for other segments
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a80bd441-7ade-400d-9f14-2759ba07caf9)
+
+# Navigation Tracks - Main Road: Before & After Finish Line Configuration
+------------------
+
+Select Nav Points Generator and assign Before Finish Line point and After Finish Line point from Main Road in hierarchy. Ensure you selected and dragged correct points (1st before finish line to before finish line, and 1st after finish line to after finish line)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6de343b3-369b-4e41-9596-47eb7291f96d)
+
+In our case before finish line point was number 280 and after finish line was 0. After succesfully assigned points you should see AI road path along with road witdth indicators like in the screen below
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/34fb532f-a938-423d-90ac-16b8d511b717)
+
+# Navigation Tracks - Alternative Roads
+------------------
+
+You can create multiple alternative roads for AI. Alternative road will include choosed segments so you can create different routes with different segments. This way AI will be able to drive in other alternative roads as well. You can also specify which road AI should use in which lap in case that any shortcut is unlocked in for example 3rd lap - more on that later.
+
+Select NavPoints Generator and add new Alternative Road by pressing +
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/40ccd535-ecf2-4e2d-ab37-a70b7e1a03ab)
+
+You created the new alternative path. In the screen below you can see that the main road is indicated by white line. Check 'Display Path Preview' to show this alternative path bezier
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7d83f9fa-e334-4009-a953-717a8dbb46e1)
+
+Color will change to Blue and will cover main road because we didn't use any segments yet (so it is the same as our current main road)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/36c4576b-bf83-4fd4-baea-353b8a0ccf64)
+
+Select 'Use Breach' for path to use Segment no1
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/94630ab1-0cb7-45e8-9b18-29883d02463e)
+
+Segment are connected with Main Road. Sometimes the connection is not smooth and will result in bad AI behaviour during Segment Entry or Exit.
+Entry and Exit property values will allow us to fix it. They will tell the path to connect to main road with an offset. In the screen below you can see that the exit of the segment is connected to the point in square - we will tell the path to use further point on segment exit.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c59e0955-60f7-4351-88ca-131b27cfb81e)
+
+In the screen below we configured path exit to use 3 points further along the path (we have an option to use eariel points but in this case we want to connect a little further on main road to fix the connection). This will make the road smooth and possible to drive for AI
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c9b19d27-4043-4abf-b3d2-9759a7882b37)
+
+Disable Alternative Path preview if you dont longer need it (so we can see Main Road / other alternative paths)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3df56a58-b686-4760-9eb3-e20316fc0d4e)
+
+You can create new Alternative path by pressing + icon again and selecting segments (you can use one or multiple segments)
+In the case below we created 2nd alternative road and we decided to de-select 1st segment so our new path will use only 2nd segment
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8f684d11-9b53-402d-88a0-93bfa8c9bda6)
+
+Disable Alternative Path preview if you dont longer need it (so we can see Main Road / other alternative paths)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3df56a58-b686-4760-9eb3-e20316fc0d4e)
+
+And that is all - our AIs will be able to drive with you. You will need to test how AI behave and tweak the Path Points in problematic areas like where theere are obstacles on road, but AI should drive really well without any tweaks required :)
+
+
+# Navigation Tracks - Generate Paths
+------------------
+
+Final step is to generate paths - press the generate paths button (you can also press other buttons to ensure everything is initialized)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/99d1b1a0-4096-4ca9-a258-7cee03490d5f)
+
+
+# Navigation Tracks - Road Width
+------------------
+
+For each of the created road we need to ensure that the points are positioned correctly for AI to drive without issues but also that the Road Width is configured correctly as well. AI races are trying to avoid each other and to drive in most optimal or worse path. They are using road width to determine where they can drive and we need to make sure the width of the road is not higher then the road itself.
+
+Validate Main Road but also Display Bezier for Road Alternatives to see if everything is as it should. In the example below we can see that alternative road 1 has the road points that are too wide - wider then the track.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2f60d6b3-44e9-45be-8dad-1a92336d8d95)
+
+When you select road point then you will see multiple tools to help you edit the track.
+
+You can move the single point by hand but also move multiple points at once by pressing 'Move Points to Left' or Right button. This button will move the point to left or right, but also smoothly move the previous and next buttons as well, ensuring the track shape will remain smooth.
+It is used when you need to tweak the path for AI or edit path so they will avoid obstacles better
+
+Another buttons are used for changing track width - press them to decrease or increase track width. Width of the track point will also affect other points as well.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ce57b1ca-399c-4728-a242-fa2f9c23525b)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8ac773af-f3d4-47f8-ba48-64723fe2e784)
+
+You can see the track width changed smoothly, before segment entrance. Ensure other paths and other part of the tracks have correct width as well.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ac8c2164-39c1-4822-826c-30fe01fbda26)
+
+It is good idea to make track width really small on parts where AI need to be very precise or avoid obstacles. This will help AI to drive without issues on selected path. The track width and how the AI will enter the segment or how it will drive before obstacle are important for AI to drive smoothly and not bump into obstacles :)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bc650511-1613-400a-b938-e3f1114e973e)
+
 
