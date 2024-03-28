@@ -65,9 +65,9 @@ Add textures to your color variant directory and create new material. Assign tex
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/56c326fc-2567-4779-a980-3a661b79b0c7)
 
-After assigning new material, we can save it by replacing the variant in our directory - drag and drop the object back on the prefab in the directory to replace it. If you will see dialog then, Choose Replace and then Prefab Variant
+After assigning new material, we can save it by replacing the variant in our directory - drag and drop the object back on the prefab in the directory to replace it. (ensure you are replacing Color Variant) If you will see dialog then, Choose Replace and then Prefab Variant
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8c4ec26f-73b6-49bf-892a-0d0ab9e0bad0)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/be2edf8a-8e03-4487-8b12-7f931aec286d)
 
 Delete object from scene. Congratulations you created your first wheel color variant. You can create next color variants by repeating steps in this category.
 
