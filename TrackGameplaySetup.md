@@ -226,4 +226,28 @@ It is good idea to make track width really small on parts where AI need to be ve
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bc650511-1613-400a-b938-e3f1114e973e)
 
+If AI should avoid obstacle - ensure that the road width is small as well so AI won't go through obstacle
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b3447eec-01ba-442b-b610-8785a9c5bf7d)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bb78ac1f-27b8-45db-bd39-917a36598748)
+
+And that is all - AI should be able to drive on road without any isses. We can move to the final step of configuring gameplay on your race track!
+
+
+
+# Item Boxes
+------------------
+
+# Road Blockers
+------------------
+
+# Jump Triggers
+------------------
+
+# No Respawn Points
+------------------
+
+
+# Minimap
+------------------
