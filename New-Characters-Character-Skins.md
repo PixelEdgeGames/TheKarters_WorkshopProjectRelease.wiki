@@ -23,12 +23,26 @@ We've developed a special [Blender Tool](https://github.com/PixelEdgeGames/TheKa
 
 ![Character Directory Renaming](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/111d733c-8b88-4d17-b358-46424cae666c)
 
-### Initializing Exported Animations
+# Initializing Exported Animations
+
 
 1. **Copy [Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender) to project**: Move the files exported from Blender into the "__PUT_Blender_ANIM_Export_here" directory.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5100c1bd-b93a-4ecd-a8cd-9540db065766)
+
+In Unity the directory should look like this
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c9fa048f-5a63-4417-aaf8-5db1ce6738aa)
+
 2. **Initialize Animations**: Select the 'Workshop Char Anim Config' file within the directory mentioned above and click 'Initialize From Directory' to set up all exported animations.
 
-![Initializing Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1eba97cd-7a1d-446d-987a-ce047196b70c)
+Info: We don't need to replace animations exported from Blender with each of our character outfit - we need just one exported animation files set per character.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c38ce5ad-6d10-4e9f-9ad8-8ba023b3613c)
+
+You should see Animation fill the Configuration data 
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/88805e61-4f83-4af5-9395-009d60652666)
 
 ### Creating Outfit Directories
 
@@ -36,14 +50,56 @@ You can create multiple outfit directories for a single character.
 
 1. **Duplicate '__Ctrl+D - New OUTFIT' Directory**: Duplicate this directory using Ctrl+D.
 2. **Rename Directory**: Rename it with the desired outfit name, which will categorize the outfit in the Main Menu.
-3. **Place 3D Model**: Insert the 3D model exported from Blender into the '3D Models' directory.
+3. **Place 3D Model**: Insert the 3D model exported from Blender into the '3D Models' directory (copy just .fbx Rigged Model, do not copy animation files, we dont need them).
 
-### Creating Color Directories for Outfits
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8cba5065-420f-427a-81a3-70c147a473a5)
 
-For each outfit, you can have multiple color variations.
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a33f9722-e388-42c2-bf2a-08f9aababf29)
+
+Drag and Drop Character Outfit Core prefab on Scene
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a166f28c-f62d-4724-b5c5-c99da5a023c3)
+
+Drag and Drop your character outfit 3D model inside the Character core and change its name (you should see your 3D model inside with small + icon)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4caa6610-642e-4440-a022-f3c2b004bf72)
+
+Drag and drop Gameplay Prefab from scene into 'Gameplay Prefab' directory and choose 'Prefab Variant'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/25b0099b-1903-4f17-bfe6-7d56170a0709)
+
+Delete object from scene - the outfit is ready.
+
+### Creating Initial Color Variant
+
+Drag and drop Outfit Gameplay Prefab on scene and change its name so it will end with ' - Color Object'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4ed869a6-f6c3-4f71-8edf-24fd2f9a9c81)
+
+Drag and drop this object into 'CTRL+D - NEW COLOR' directory, and choose 'Prefab Variant' - this will create initial color variant for our outfit
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/941247ab-5298-4b52-9ef8-8b718a5895d0)
+
+And that is all, delete object from scene.
+
+### Creating Color Variants for Outfits
+
 
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Duplicate using Ctrl+D.
 2. **Rename Directory**: Give it an appropriate name.
+3. Drag and drop object that is inside newly created directory on scene
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a00f1e14-70fa-4f26-a939-c7e54c5d9ab0)
+
+Put textures inside this color variant directory, create material and assign textures in this material. Then drag and drop this material on your color variant object in scene
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/adc1b15e-a0bb-4303-9fb2-94986aab8e8f)
+
+Drag character from scene and drop it on top of the character outfit color variant object in directory to replace it. Ensure you are replacing correct object inside Color Variant Directory
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f4d94e55-777d-4b2b-8b3b-40e4a2def228)
+
+And that is all - delete the object from scene. You  can create more color variants by repeating the process :)
 
 ***
 Next: [New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
