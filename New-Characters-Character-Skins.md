@@ -78,6 +78,21 @@ Drag and drop Gameplay Prefab from scene into 'Gameplay Prefab' directory and ch
 
 Delete object from scene - the outfit is ready.
 
+# Outfit Thumbnail Setup
+
+Each Outfit and each character can have different size and shape. In the game Main Menu we are displaying them as icons and that's why we need to ensure they will be placed correctly inside the icon boundaries.
+
+Please select outfit gameplay prefab and drop it inside 'In Front of Camera Positioner' object (1)
+Switch from Scene View to Game View to see how outfit is placed (2)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d3085864-58ec-4971-809e-0b5ea4a0033d)
+
+As you can see the outfit is not placed correctly in frame - lets fix that by chaning its position + we can also increase its scale so it will cover the icon better
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3ab14830-1533-4665-943f-4f94a804c6c6)
+
+Save Scene - that is all. If after package generation your outfit or skins will be positioned badly in icon, please modify the position and size of the object inside 'In Front of Camera Positioner' and regenerate package & thumbnails.
+
 # Creating Initial Color Variant for Outfit
 
 Drag and drop Outfit Gameplay Prefab on scene and change its name so it will end with ' - Color Object'
