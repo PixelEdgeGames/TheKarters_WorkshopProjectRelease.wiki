@@ -22,7 +22,7 @@ We've developed a special [Blender Tool](https://github.com/PixelEdgeGames/TheKa
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cdb5b078-6fe0-4162-86cb-35b0a60ab4d1)
 
-# Initializing Exported Animations
+### Initializing Exported Animations
 
 
 1. **Copy [Blender Exported Animation Directories](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)**: 
