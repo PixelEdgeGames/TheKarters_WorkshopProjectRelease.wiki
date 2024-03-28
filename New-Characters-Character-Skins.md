@@ -13,24 +13,31 @@ We've developed a special [Blender Tool](https://github.com/PixelEdgeGames/TheKa
 
 # Unity Project
 
-### Creating a New Character Directory
+### Creating a New Character
 
 1. **Navigate to Workshop Content Directory**: Access the Characters section and locate the '__Ctrl+D - New Character' directory.
 2. **Duplicate Directory**: Select the directory and duplicate it by pressing Ctrl+D.
-3. **Rename Directory**: Rename the duplicated directory with your desired character's name, which will categorize the character/outfit in the Main Menu.
 
 ![Character Directory](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fa7d8e3c-843e-4e4b-8ec0-32ce0e29dbea)
 
-![Character Directory Renaming](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/111d733c-8b88-4d17-b358-46424cae666c)
+3. **Rename Directory**: Rename the duplicated directory with your desired character's name, which will categorize the character/outfit in the Main Menu.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cdb5b078-6fe0-4162-86cb-35b0a60ab4d1)
 
 # Initializing Exported Animations
 
 
-1. **Copy [Blender Exported Files](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender) to project**: Move the files exported from Blender into the "__PUT_Blender_ANIM_Export_here" directory.
+1. **Copy [Blender Exported Animation Directories](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)**: 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5100c1bd-b93a-4ecd-a8cd-9540db065766)
 
-In Unity the directory should look like this
+Copy these directories from Blender Export into the "__PUT_Blender_ANIM_Export_here" directory.
+
+You can Right Mouse Click on this directory and choose 'Show in Explorer' to find the location of the target directory
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c17e5db2-8efd-4796-b3b7-26cfe954ebda)
+
+After you copy the directories, In Unity the directory should look like this
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c9fa048f-5a63-4417-aaf8-5db1ce6738aa)
 
@@ -50,6 +57,9 @@ You can create multiple outfit directories for a single character.
 
 1. **Duplicate '__Ctrl+D - New OUTFIT' Directory**: Duplicate this directory using Ctrl+D.
 2. **Rename Directory**: Rename it with the desired outfit name, which will categorize the outfit in the Main Menu.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3a04d2a6-e5a3-4276-9c77-a64fcbe5225c)
+
 3. **Place 3D Model**: Insert the 3D model exported from Blender into the '3D Models' directory (copy just .fbx Rigged Model, do not copy animation files, we dont need them).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8cba5065-420f-427a-81a3-70c147a473a5)
@@ -97,9 +107,7 @@ Put textures inside this color variant directory, create material and assign tex
 
 Drag character from scene and drop it on top of the character outfit color variant object in directory to replace it. Ensure you are replacing correct object inside Color Variant Directory
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f4d94e55-777d-4b2b-8b3b-40e4a2def228)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cd084458-be6f-4cbf-a30e-fb4912778d14)
 
 And that is all - delete the object from scene. You  can create more color variants by repeating the process :)
 
-***
-Next: [New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
