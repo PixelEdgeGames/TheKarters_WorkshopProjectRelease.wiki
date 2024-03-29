@@ -1,4 +1,5 @@
 # Introduction
+---------
 
 In this guide, you'll learn how to add new skins to existing characters or create entirely new ones. Just like in the game, where you choose a Character Type, then a Character Outfit, and finally a Character Outfit Color, this structured approach is mirrored in your modding project.
 
