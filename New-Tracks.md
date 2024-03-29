@@ -1,6 +1,6 @@
 This page explains how to import or create a custom track from 3D models and how to use tools to configure the track to appear in the Main Menu and make it playable in the game. Leaderboards are supported in custom tracks as well, allowing everyone to compete on them just as with the official ones!
 
-# Creating a New Track
+# Creating a New map
 ---------------
 
 1. **Navigate to the Workshop Content Directory**: Access the Tracks section and locate the '__Ctrl+D - New Track' directory.
