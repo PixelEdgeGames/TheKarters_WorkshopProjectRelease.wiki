@@ -37,10 +37,14 @@ Repeat this process for each environment object that player can touch.
 
 If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh and set its type to Ground Collider. This will allow you to drive on race track it and test gameplay, alternatives, shortcuts, start positions and boostpads.
 
-# Wall & Respawn Colliders
+# Finalize - Wall & Respawn Colliders + Debugging
 ---------------
 
 If you are happy with your track shape and design, you can finalize Colliders configuration for your track by adding walls and respawn colliders, so the whole racing and gameplay experience will be perfect.
+
+Also in the section at the end you can find documentation about Debugging colliders. This is very important to ensure there won't be any holes in environments or any missing colliders that player can use to cheat/skip part of the track.
+
+This process may take some time so it is best to do it after you are happy with the track design, gameplay and ideas :)
 
 ### Extra Colliders
 ---------------
