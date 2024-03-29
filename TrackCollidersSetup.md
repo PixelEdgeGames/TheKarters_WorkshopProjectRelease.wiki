@@ -46,7 +46,7 @@ After creation, select this model, assign correct material by drag and dropping 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/327810e8-ac38-4474-b54c-b98fece65872)
 
-### Wall Mesh Collider Spline Tool
+# Wall Mesh Collider Spline Tool
 ---------------
 
 The Karters 2 Modding Project will have advanced track creation tool, that will contain all required tools to create epic race track.
@@ -56,7 +56,7 @@ Custom environemnts usually have good layout to drive, but may be lacking of smo
 
 This tool main purpose is to create race points across the race track for AI navigation points, but we can also use this tool to create wall meshes and edit them.
 
-Drag & Drop Road Points Creator tool on scene
+### Drag & Drop Road Points Creator tool on scene
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/07c76162-deae-4285-86c6-db9232d0a3ad)
 
@@ -82,7 +82,7 @@ Press Stop Creating Points to finish creating points
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4599b397-bba9-4de6-9b8c-6eb317e28ce1)
 
-Creating Points in Hierarchy
+### Creating Points in Hierarchy (optional)
 
 Placing points using 'Create/Edit source points' is suggested mode for placing new points but you may want to create points without raycasting help.
 When Click-Point-Creation is disabled, you can select last point in Hierarchy and press CTRL+D to duplicate it and move it on the scene. 
@@ -97,12 +97,12 @@ Placing points this way you need to ensure the point is placed in correct height
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ec36f8e9-da6d-4272-a5d7-a259b93eb093)
 
 
-Editing Points
+### Editing Points
 After points placement you can move points to edit their position to match visual environemnt borders. You can also change wall height at currently selected point
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9f3e9188-5736-4044-959f-3fce7705a313)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b081099a-7947-4436-a756-f356cb59d123)
 
-Wall Properties 
+### Wall Properties 
 
 You can edit each created point height by clicking it and changing their property or you can set default height for newly created point directly in Main Tool.
 
