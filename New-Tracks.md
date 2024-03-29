@@ -10,10 +10,9 @@ This page explains how to import or create a custom track from 3D models and how
 
 3. **Rename the Directory**: Rename the duplicated directory with your desired track's name.
 4. **Change Scene Name**: Modify the track scene name.
+5. **Open the Scene**.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fa883cc6-10e6-49b5-bca0-f2722c4def1f)
-
-5. **Open the Scene**.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8fa7936f-a589-49e4-b0c2-af00705dbd4e)
 
