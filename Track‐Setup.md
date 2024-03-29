@@ -1,3 +1,5 @@
+# Environment Setup
+------------
 
 ### Creating a Local Environment Assets Directory
 ---------------
@@ -19,10 +21,8 @@ You will use this directory to store all the assets you want to use in your cust
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
 
-### Import or Create Track Environment
+# Import or Create 3D Track Environment
 ---------------
-
-Special track editor tool is planned to be released before game launch, but until then you need to create the track and environment inside Unity Scene or import complete track directly into the scene if you created it in 3rd party tools like Blender.
 
 1. Lets Start by creating directory where we will store all assets for our track. Import all your assets into this directory.
 
@@ -36,3 +36,6 @@ Special track editor tool is planned to be released before game launch, but unti
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2865b25c-de24-4d66-b953-1d23dbfcb05c)
 
+# The Karters 2 - Track Creation Tool
+---------------
+Before the game release, we will also create a special Track Editing Tool that will allow shaping the race track without the requirement to use 3rd party software to build the track. Additionally, environment tools will allow automatically placing road elements like borders, props, and selecting road materials making environment creation very simple. Stay tuned for more news.
