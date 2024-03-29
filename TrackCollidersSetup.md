@@ -64,6 +64,18 @@ Select this object on scene and Enable mesh generation
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a543b39c-0ce7-4e6e-80af-4c8d4bc54da3)
 
+### Wall Properties 
+
+* Wall Height: You can edit each created point height by clicking it and changing their property or you can set default height for newly created point directly in Main Tool.
+
+* Wall Type (LEFT/RIGHT): you need to select if you are creating wall for left side of the track or right side. Player can collider only with one (visible) side of the wall, so creating left wall side we need to set WALL_LEFT to ensure wall mesh will be visible from the road center
+
+* Collider Type (Layer): select if mesh collider should be treated as wall/always respawn colliders.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a8ee4a75-b14c-440e-8341-f8da8090c16f)
+
+### Start Creating Mesh
+
 To create spline points - click on 'Create/Edit source points'
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f0d4f5d-5202-4314-8270-055e72ff0f4a)
@@ -102,17 +114,6 @@ After points placement you can move points to edit their position to match visua
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9f3e9188-5736-4044-959f-3fce7705a313)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b081099a-7947-4436-a756-f356cb59d123)
 
-### Wall Properties 
-
-You can edit each created point height by clicking it and changing their property or you can set default height for newly created point directly in Main Tool.
-
-Additionaly you need to select if you are creating wall for left side of the track or right side. Player can collider only with one (visible) side of the wall, so creating left wall side we need to set WALL_LEFT to ensure wall mesh will be visible from the road center
-
-Collider Layer : select if mesh collider should be treated as wall/always respawn colliders.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a8ee4a75-b14c-440e-8341-f8da8090c16f)
-
-
 # Custom Environment - Ground Colliders
 ---------------
 
@@ -134,7 +135,7 @@ By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open spe
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
 
 
-# Debugging Colliders - Display Colliders Only ( hide everything elese)
+### Display Colliders Only ( hide everything elese)
 ---------------
 
 Activating the tool by pressing 'View Enviro Colliders' will hide all environment models that have not assigned one of the collider layers (ground collider/ wall collider/ flat respawn/ always respawn). This will allow to detect empty spots in environement that have no colliders or layers are not yet assigned.
@@ -148,7 +149,7 @@ After setting road Layer to Ground Collider, we can see it in debug view now. Th
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4966ef32-b778-440d-b931-1a5f14639e6d)
 
-# Debugging Colliders - Extra Colliders Visibility Toggle
+### Extra Colliders Visibility Toggle
 ---------------
 
 If you assigned Colliding Material to the mesh, then you can easily toggle their visibility in the game using the tool as well. 
@@ -158,7 +159,7 @@ This button will allow you to easily toogle their visibiliy on and off so you ca
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c798ad75-c9c7-4e0e-93de-135c508fc53f)
 
-# Debugging Colliders - Missing Colliders /  Missing Layers
+### Missing Colliders /  Missing Layers Info
 ---------------
 
 Additionally in the tool you can see the list of objects that has missing colliders or missing correct layers. 
