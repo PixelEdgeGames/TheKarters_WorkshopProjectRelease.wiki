@@ -321,6 +321,27 @@ Characters have very long animations during performing trick-jump that will last
 # Road Blockers
 ------------------
 
+### Introduction & Examples
+
+The game is supporting really cool feature to place environment meshes like Gate to block alternative road and remove this obstacle making the alternative possible to drive only after 1st lap. 
+
+This feature adds a lot to the gameplay because player will need to drive using main road only during 1st lap and on 2nd lap he will be able to use alternative road because this road entrance won't be blockedd anymore.
+
+You can design this blocker to be impossible to jump over, or leave a very-very small possibility that players with enough skill will be able to jump over the obstacle in 1st lap even tho it is unlocked in 2nd/3rd lap. 
+
+For example in Molten Mile track we are blocking this shortcut during 1st and 2nd lap (it is unlocked during 3rd lap). In this case it is possible to jump over the blockers with enough speed and skill
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/abe44a06-94ec-4cc2-96ba-87c197358d67)
+
+Another examples
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d4febc6b-20db-4135-8448-dd30040f666a)
+
+In this case the time gain that player will get after jumping obstacle over would be too big, that's why we ensured it won't be possible to jump over this obstacle
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89cd5be6-a539-439a-9eb8-0d4f69bc45be)
+
+### Setting Up Road Blockers
 
 
 # Minimap
