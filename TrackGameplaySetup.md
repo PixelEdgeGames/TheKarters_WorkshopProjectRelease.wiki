@@ -327,7 +327,9 @@ The game is supporting really cool feature to place environment meshes like Gate
 
 This feature adds a lot to the gameplay because player will need to drive using main road only during 1st lap and on 2nd lap he will be able to use alternative road because this road entrance won't be blockedd anymore.
 
-You can design this blocker to be impossible to jump over, or leave a very-very small possibility that players with enough skill will be able to jump over the obstacle in 1st lap even tho it is unlocked in 2nd/3rd lap. 
+You can design this blocker to be impossible to jump over, or leave a very-very small possibility that players with enough skill will be able to jump over the obstacle in 1st lap even tho it is unlocked in 2nd/3rd lap.
+
+Players can use Teleport Dash to jump through the barrier during teleportation, but no additionall setup is required to support that.
 
 For example in Molten Mile track we are blocking this shortcut during 1st and 2nd lap (it is unlocked during 3rd lap). In this case it is possible to jump over the blockers with enough speed and skill
 
@@ -342,6 +344,40 @@ In this case the time gain that player will get after jumping obstacle over woul
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89cd5be6-a539-439a-9eb8-0d4f69bc45be)
 
 ### Setting Up Road Blockers
+
+Setting road blockers is very easy - we just need to place colliders and visual environment in target parent and these object will be disabled in 2nd/3rd/4th+ lap
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ddd53d0e-dc6f-4487-9242-26c85361e972)
+
+If we want to block the road in a way that this blocker will be removed in 2nd lap - we need to create blocker inside 'RoadBlockers Hidden from hud lap nr 2/3' object like in screen below. 
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/14a883be-e7eb-4b72-bd33-f03b197dee63)
+
+Lets Create main colliders that will block the players to go through it. Ensure these colliders don't have any gaps that player can use to go through it.
+In the example below I created 2 big 3D Cubes and stretched them in alternative entrance. When your Gate will have enviro meshes like columns or other elements - add to each of MeshRenderer collider as well (MeshCollider)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d3ebcb96-33f8-4af1-9869-be5b3d6347bb)
+
+We can disable MeshRenderers on our Colliders so they won't block our view
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/db1db96d-c2bd-44a8-9f59-2f6652e8a9c1)
+
+Now lets create our blocker visuals so player will know that he can't drive there right now. Add 'Mesh Collider' component to each visual meshes as well 
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4b6ce5dd-ea73-42d1-8a80-e51f7733c067)
+
+Our road blockers contains now 2 solid Cubes to make sure that player won't be able to find small hole inside blocker environemnt + we have created environemnt to present our blocker (with MeshColliders added as well)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/045f2eb8-85bc-4302-b48a-85908947cc85)
+
+
+### Road Blockers - AI Path Navigation
+
+If the road is blocked by road blocker we need to inform AI that they can't use the segment path if it is blocked.
+
+In the example below 'Segment 2' of road Path is blocked by the road blocker. Select the blocker parent where this blocker is created and in the inspector check that 'Segment 2' is affected and AI won't be able to drive throgh it until this blocker dissapear in 2nd lap
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/eeeef38e-1ede-4ab4-bcfe-d4aed620733a)
 
 
 # Minimap
