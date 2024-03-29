@@ -11,26 +11,19 @@ You will use this directory to store all the assets you want to use in your cust
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
 
+4. Lets create directory where we will store all assets for our track. Import all your assets into this directory.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9490e4a2-8888-463a-8865-0d3d41a2a2c1)
+
 ### The Karters 2 Original Environment Assets Directory
 ---------------
 * In this directory, you will find all the environment assets that we used in our original race tracks. 
 
 * _**These assets used in the scene won't be included in the package build, making the custom tracks' package sizes relatively small because the package doesn't need to include these assets inside.**_
 
-* If you want to edit assets/textures, please first copy this asset to your Environment directory to ensure it will be included in your track build package. Copy single assets only so the package build size will be as low as possible.
+* If you want to edit original assets or textures, please first copy/duplicate (ctrl+d) this asset to your Environment directory to ensure it will be included in your track build package.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
-
-# Import or Create 3D Track Environment
----------------
-
-1. Lets Start by creating directory where we will store all assets for our track. Import all your assets into this directory.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9490e4a2-8888-463a-8865-0d3d41a2a2c1)
-
-2. We can also use all assets from original game. These assets are already integrated in the game so they are not included in Mod package making the custom track mod package waay smaller. If you would like to create custom version of the texture from original game or custom prefab - please first copy this asset into your directory so it will be included in Mod package (and others will be able to see it)
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fd558d74-938c-4400-b475-67031cf42c55)
 
 ### Create your Race Track & Environment
 Drag environment to scene view or create new one from scratch using 3D models and Unity Engine tools. 
