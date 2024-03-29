@@ -7,6 +7,14 @@ Ensure you have downloaded the required Unity version and Unity Project SDK. You
 
 # **Open the Unity Project**
 
+   If you've installed Unity Hub, you can launch it by searching for it in the Start Menu. Once open, open your project by clicking 'Open.' Navigate to the directory where you've downloaded the SDK to select it (as shown in steps 4, 5, 6 in the images).
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e2ee1442-9c94-4a18-bd61-72449408245d)
+
+After you've located the project for the first time, you'll find it conveniently accessible for future sessions directly through Unity Hub.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/47981ee9-f5c0-4d49-b1ad-e22dac67d274)
+
    Upon opening the Unity project, you should see an empty scene without any errors. The directory structure should appear as shown below:
 
    ![Project Directory Structure](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/045f6052-b805-4884-93d6-487c353d57e9.png)
@@ -24,12 +32,3 @@ Ensure you have downloaded the required Unity version and Unity Project SDK. You
    Open the Package Exporter Tool - this tool is used to export all types of Mod packages. You can read more about it in the Publishing Wiki.
 
    ![Package Exporter Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6171e7b9-d9c0-476f-9e87-211ab001be51.png)
-
-# **Workshop Content & Environmental Assets**
-
-The **Workshop Content** directory is utilized for generating mod files. We will put all our mod files inside this directory. More detailed information regarding the contents of this directory can be found on the following wiki pages.
-
-The **TheKarters_EnviroAssets** contains all game assets from the game that you can utilize in your custom tracks. However, you are not restricted to only these assets; you can also import your custom models as well.
-
-![Environmental Assets](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e55759df-8ff3-4eea-a701-72cf9ab211c4)
-
