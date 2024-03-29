@@ -69,7 +69,8 @@ To create spline points - click on 'Create/Edit source points'
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f0d4f5d-5202-4314-8270-055e72ff0f4a)
 
 Use Right Mouse button down to navigate camera in scene view
-Use Left Mouse Click on scene to create point on raycasted collider. This tool raycast scene to search for collision, so ensure your ground model have MeshCollider assigned.
+
+**Use Left Mouse Click on scene to create point** on raycasted collider. This tool raycast scene to search for collision, so ensure your ground model have MeshCollider assigned.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2d519fa2-1088-430c-a89b-c0ab14e4da28)
 
