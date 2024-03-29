@@ -31,21 +31,10 @@ Modding Unity SDK
 
 Modding - Project Structure, Tools & Publishing
 ---------------------
-* **[Unity Tools & Project Structure](wiki/Project-Structure)** Learn the essentials of the project's structure and tools to kickstart your mod development.
-* **[Blender Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)** Tool designed to simplify the process of setting up model rigs and exporting animations required for the game. 
-* **[Generation](wiki/Mod-Building)** Learn to set up and create a mod package.
-* **[Publishing](wiki/Package-Generation-Publishing)** Discover how to publish your mods, making them available for players worldwide.
 
-Modding - Content Opportunities
----------------------
+**Your Starting Line:** To get started, glance over to the sidebar on the right-hand side of this page. It's your gateway to everything you need to kick off your modding adventure. We've carefully organized resources and guides to help you navigate through the process with ease.
 
-Dive into the various types of mods you can create to enhance The Karters 2. Each link below guides you through creating different mod types:
+**Step-by-Step Guides for Everyone:** No matter your experience level, our easy-to-follow tutorials are designed to guide you through creating different types of mods, one step at a time. These tutorials are arranged in a logical order in the sidebar, ensuring a smooth learning experience. We encourage you to explore them in sequence to fully harness your modding potential.
 
-* **[New Tracks](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)** Design and implement custom racing circuits.
-* **[New Characters / Character Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)** Create unique racers and stylish skins to personalize the gameplay.
-* **[New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)** Design custom karts with unique appearances and attributes.
-* **[New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)** Craft wheels that change the look and feel of the karts.
-* **[New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)** Decorate your vehicles with eye-catching stickers.
-* **[New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)** Enhance the game with custom voice lines and sound effects.
+**We Value Your Feedback:** Our community is at the heart of everything we do, and your feedback is crucial. If you encounter any challenges or have ideas on how we can make this guide even better, please let us know. Connect with us on our [Discord](https://discord.gg/TheKarters) and share your thoughts. Your input helps us grow and improve, making the modding world of The Karters 2 even better.
 
-For detailed guides and tutorials on creating each type of mod, refer to the respective sections above.
