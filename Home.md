@@ -32,9 +32,9 @@ Modding Unity SDK
 Modding - Project Structure, Tools & Publishing
 ---------------------
 
-**Your Starting Line:** To get started, glance over to the sidebar on the right-hand side of this page. It's your gateway to everything you need to kick off your modding adventure. We've carefully organized resources and guides to help you navigate through the process with ease.
+* **Your Starting Line:** To get started, glance over to the sidebar on the right-hand side of this page. It's your gateway to everything you need to kick off your modding adventure. We've carefully organized resources and guides to help you navigate through the process with ease.
 
-**Step-by-Step Guides for Everyone:** No matter your experience level, our easy-to-follow tutorials are designed to guide you through creating different types of mods, one step at a time. These tutorials are arranged in a logical order in the sidebar, ensuring a smooth learning experience. We encourage you to explore them in sequence to fully harness your modding potential.
+* **Step-by-Step Guides for Everyone:** No matter your experience level, our easy-to-follow tutorials are designed to guide you through creating different types of mods, one step at a time. These tutorials are arranged in a logical order in the sidebar, ensuring a smooth learning experience. We encourage you to explore them in sequence to fully harness your modding potential.
 
-**We Value Your Feedback:** Our community is at the heart of everything we do, and your feedback is crucial. If you encounter any challenges or have ideas on how we can make this guide even better, please let us know. Connect with us on our [Discord](https://discord.gg/TheKarters) and share your thoughts. Your input helps us grow and improve, making the modding world of The Karters 2 even better.
+* **We Value Your Feedback:** Our community is at the heart of everything we do, and your feedback is crucial. If you encounter any challenges or have ideas on how we can make this guide even better, please let us know. Connect with us on our [Discord](https://discord.gg/TheKarters) and share your thoughts. Your input helps us grow and improve, making the modding world of The Karters 2 even better.
 
