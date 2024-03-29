@@ -21,6 +21,7 @@
 - [🏁 New Map](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
 - [🖌️ Race Track & Environment Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
 - [🖌️ Colliders Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersSetup)
+- [🖌️ Colliders Debug](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
 - [🎮 Gameplay Setup - Core](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
 - [🎮 Gameplay Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
 
