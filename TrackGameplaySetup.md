@@ -250,6 +250,51 @@ And that is all - AI should be able to drive on road without any isses. We can m
 # Item Boxes
 ------------------
 
+For best gameplay experience Item Boxes should be placed in a specific way to avoid giving the players items too often or too rare.
+You should place the item boxes with this suggestions:
+* First Item Boxes should be placed around 500m AFTER the finish line (400-600m are good as well)
+* Next ItmeBoxes should be placed EVERY 1000m from the previous one
+* Last Item Boxes should be placed 1500m BEFORE finish line 
+
+Placing item boxes 1500m before finish line will ensure player will still have a chance to use item, but items won't affect the race result as much as getting and using item just before finish line. So last item boxes should not be placed 1000m after previous one, but 1500m before finish line.
+
+So if the Track length is 5 500, item boxes should be placed:
+1st - 500m, 2nd - 1 500 (+1000), 3rd - 2 500 (+1000), 4th - 4 000 (Finish Line -1500)
+
+To get an idea about distances on track, we can use Road Nav Points generated in previous step. After generation they contain information about distance from finish line:
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9cc1d7ad-b415-4694-b0b8-1517bce390b4)
+
+Lets find the position where 500m of track is. It is good rule of thumb that players will be able to see item boxes from far away, so if the 500m~ distance is just after the corner, please consider placing it a little eariel or further away than 500m so players will be able to see them for some time.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/99d1cdb9-ba6c-400c-8562-b316b6c75283)
+
+Drag & Drop Item Boxes seperator on scene or duplicate existing one using CTRL+D
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2a0c653f-6f50-4084-bf0e-9884f3d33135)
+
+Move the Item Box & Seperator object to target position and align the quad on track and set this parent orientation so it will be perpendicular to race track. 
+
+If there are move item boxes in the seperator line than needed, disable not used item boxes in hierarchy. Disable/Enable starting from the last itemboxes in Hierarchy. Item Boxes will be automatically seperated and aligned in next steps.
+
+In the example below you can see that 2 item boxes are outside of the track (there are too many in the seperator) - select them and disable them
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/86284075-9eb8-4799-a465-2e317b0fb617)
+
+Final Step is to align their height to the race track. Please click on button 'Refresh Item Boxes' Positions to refresh their seperation and raycast ground below them to set their height as well
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/227eee66-08e0-4408-a6d3-29331566f731)
+
+After clicking the button you can see they are not aligned correctly on the ground. It is important to align them on ground after moving them to ensure players will be able to drive through them (and they wont be above or below the track)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/19709177-8f5a-4e87-b5b1-cc6dacd71dc3)
+
+And that is all, Move the next Item Boxes Seperator pack on scene or CTRL+D current one and move them to next position. 
+Of course you can place multiple item box lines in the part of the track (for example on alternative road you will need to place item boxes for players that are driving on my road and another ones for players on alternative road)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f07d1b55-5134-4db3-9128-3ae34c165df4)
+
+
 # Road Blockers
 ------------------
 
