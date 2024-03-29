@@ -1,14 +1,25 @@
 Prev: [Track-Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
 ***
 
-### Track Base Settings
+### Creating a Local Environment Assets Directory
 ---------------
+You will use this directory to store all the assets you want to use in your custom track. Try to stay organized by creating sub-folders, so it will be easier for you to find target assets and update them if necessary.
 
-Select the PTK_ModTrackData object in the scene and view the settings in the inspector on the right.
-   * **Track Is Looped**: Does the track loop, or is it only a long track with the start at the beginning and finish at the end, like a great wall-like environment?
-   * **Intro Cam Direction**: By default, the intro camera moves from right to center. This option allows you to flip the direction to Left to Center. Use it if the intro camera is going through borders. Usually, this can happen for the 4th and 8th player start positions (index 3 and 7).
+1. **Navigate to the Assets directory.**
+2. **Right-click and select Create New Directory.**
+3. **Rename the Directory**: Give it your desired name.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ee611598-8557-4292-85b7-2b86ad38c957)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
+
+### The Karters 2 Original Environment Assets Directory
+---------------
+* In this directory, you will find all the environment assets that we used in our original race tracks. 
+
+* _**These assets used in the scene won't be included in the package build, making the custom tracks' package sizes relatively small because the package doesn't need to include these assets inside.**_
+
+* If you want to edit assets/textures, please first copy this asset to your Environment directory to ensure it will be included in your track build package. Copy single assets only so the package build size will be as low as possible.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
 
 ### Import or Create Track Environment
 ---------------
@@ -34,6 +45,15 @@ Special track editor tool is planned to be released before game launch, but unti
 ---------------
 # Environment Setup for the game
 ---------------
+
+### Track Base Settings
+---------------
+
+Select the PTK_ModTrackData object in the scene and view the settings in the inspector on the right.
+   * **Track Is Looped**: Does the track loop, or is it only a long track with the start at the beginning and finish at the end, like a great wall-like environment?
+   * **Intro Cam Direction**: By default, the intro camera moves from right to center. This option allows you to flip the direction to Left to Center. Use it if the intro camera is going through borders. Usually, this can happen for the 4th and 8th player start positions (index 3 and 7).
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ee611598-8557-4292-85b7-2b86ad38c957)
 
 ### Start Positions
 ---------------
