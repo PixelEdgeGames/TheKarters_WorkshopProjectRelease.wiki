@@ -295,11 +295,33 @@ Of course you can place multiple item box lines in the part of the track (for ex
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f07d1b55-5134-4db3-9128-3ae34c165df4)
 
 
+# Jump Triggers - AI
+------------------
+
+Jump Triggers are used for AI to tell the AI players to perform trick in this very spot. AI alogorithm doesn't try to determine where to perform jump-trick and a lot of times it will succesfully perform trick because of the way they drive, but to make the AI a little better on the track we can ensure they will always perform trick-jump in some track areas to ensure they will gain extra speed from boost landing - just as players.
+
+You can force AI Player to make jump-trick but sometimes you may want to stop AI players from jumping, you can place the trigger for this reason as well.
+
+If you want to force AI jump-trick in specific place, please enable the trigger and move it to target position, orient and scale so when the AI drive through it, he will know to jump-trick. You can place it a little before target jump.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/08e33cae-b071-48dc-97c9-81732153c7ef)
+
+To place more jummp-triggers, duplicate it using CTRL+D
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/17d29a05-a9de-4ef6-9c5f-91b8bd136bfa)
+
+
+# BigFall Down - Very long animation trick triggers
+------------------
+
+Characters have very long animations during performing trick-jump that will last for 2 or even 3 seconds. Character can perform these trick only on spots where he will be in air for really long time to have enough time in air to finish the trick. To make the game know that character can perform this really cool and long trick, we need to let it know by placing special trigger on race track.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/90544cda-ceba-4b47-8ec3-93d7f6b2b771)
+
 # Road Blockers
 ------------------
 
-# Jump Triggers
-------------------
+
 
 # Minimap
 ------------------
