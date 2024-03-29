@@ -1,11 +1,18 @@
 # Colliders
 ---------------
+To allow player to drive on our environment or to respawn player if he fall outside the race track - we need to add and setup colliders for meshes and set correct Layers (collider types).
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2865b25c-de24-4d66-b953-1d23dbfcb05c)
+We don't need to add collider to every mesh.
+For example we are not adding colliders to borders 3D models. we will just place smooth wall-mesh and this mesh will have collider that will ensure the player-collisions are smooth. Another example is that we don't add collider to every small object that is placed on the ground outside of the race track for player to be respawned. Instead we will create single 3D Cube with Collider that will cover this place.
 
-Add MeshCollider component to each element that player can drive on (road and other elements placed on road). Terrains contains colliders by default.
+What is important is that there won't be any wholes and spots without collider covering environment that player can use for cheat or fall under the track - more about that you can read below.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/63206932-5610-4b15-b8e2-36b3bd2821c3)
+### Core - Track Design
+---------------
+
+If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh so you can drive on it and test gameplay. 
+
+When you are happy with the track design you can finalize Collider Setup with borders, walls and respawn colliders.
 
 ### Colliders Types
 ---------------
@@ -39,19 +46,13 @@ After creation, select this model, assign correct material by drag and dropping 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/327810e8-ac38-4474-b54c-b98fece65872)
 
-### Wall/Respawn Mesh Collider Spline Tool
+### Wall Mesh Collider Spline Tool
 ---------------
 
 The Karters 2 Modding Project will have advanced track creation tool, that will contain all required tools to create epic race track.
 Sometimes you may want to just import and configure custom race track created in external 3D software. 
 
-Ground:
-
-In this case you will need to add Mesh Colliders to environement and set Ground Collider on ground/race track. If your original mesh will have unreagular shapes or other elements on ground that you want to make more smooth, then we suggest to smooth/edit ground mesh in external software like Blender.
-
-Walls & Respawn Colliders
-
-Custom environemnts usually have good layout to drive, but may be lacking smooth walls that will make racing and colliding with side of the track smooth. To make it easier to create border colliders and respawn walls, you can use our simple mesh spline tool to quickly create and edit walls.
+Custom environemnts usually have good layout to drive, but may be lacking of smooth walls that will make racing and colliding with side of the track smooth. To make it easier to create border colliders and respawn walls, you can use our simple mesh spline tool to quickly create and edit walls.
 
 This tool main purpose is to create race points across the race track for AI navigation points, but we can also use this tool to create wall meshes and edit them.
 
@@ -109,6 +110,13 @@ Additionaly you need to select if you are creating wall for left side of the tra
 Collider Layer : select if mesh collider should be treated as wall/always respawn colliders.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a8ee4a75-b14c-440e-8341-f8da8090c16f)
+
+
+# Custom Environment - Ground Colliders
+---------------
+
+You will need to add Mesh Colliders to environement and set Ground Collider on ground/race track so player can drive on it. Unfortunately ground may not be always smooth and have elements that will make driving on it unpredioctable, or player will jump on non-intended bumpers that the road has.
+ If your original mesh will have unreagular shapes or other elements on ground that you want to make more smooth, we suggest to smooth/edit ground mesh in external software like Blender. We will show how you can do that soon.
 
 # Debugging Colliders
 ---------------
