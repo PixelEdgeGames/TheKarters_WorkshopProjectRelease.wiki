@@ -4,7 +4,7 @@
 - [👋 Welcome](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#welcome-to-the-karters-2-turbo-charged-modding-wiki)
 - [💾 Required Software](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#required-software)
 - [🔧 Modding Unity SDK](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#modding-unity-sdk)
-- [⚙️ Unity Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
+- [⚙️ Unity SDK Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
 
 **🛠️ Content Modding**
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
