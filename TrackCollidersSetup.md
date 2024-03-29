@@ -10,7 +10,7 @@ What is important is that there won't be any wholes and spots without collider c
 ### Core - Track Design
 ---------------
 
-If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh so you can drive on it and test gameplay. 
+If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh and set its type. This will allow you to drive race track it and test gameplay. 
 
 When you are happy with the track design you can finalize Collider Setup with borders, walls and respawn colliders.
 
@@ -25,7 +25,10 @@ There are 4 types of behaviours when player is touching or driving on Colliders.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0b881c90-bed2-4e54-8cae-2fa04ca1e626)
 
-To add collider, please select target object (ensure it has MeshRenderer component) and add Mesh Collider by clicking button 'Add Component' and searching for 'Mesh Collider'
+### Adding Colliders to MeshRenderers
+---------------
+
+To add collider, please select target object (ensure it has MeshRenderer component) and add Mesh Collider by clicking button 'Add Component' and searching for 'Mesh Collider'. In the example below we will add MeshCollider and set its type for our racetrack road.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/07ba6248-1700-4fee-8c3c-a0d8037604b4)
 
