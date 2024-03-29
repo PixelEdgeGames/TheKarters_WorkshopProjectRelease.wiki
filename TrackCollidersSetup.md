@@ -38,6 +38,11 @@ Next, select collider type by choosing Layer:
 
 Repeat this process for each environment object that player can touch.
 
+# Wall & Respawn Colliders
+---------------
+
+If you are happy with your track shape and design, you can finalize Colliders configuration for your track by adding walls and respawn colliders, so the whole racing and gameplay experience will be perfect.
+
 ### Extra Colliders
 ---------------
 
