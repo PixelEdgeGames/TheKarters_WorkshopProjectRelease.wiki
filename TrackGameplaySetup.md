@@ -382,3 +382,52 @@ In the example below 'Segment 2' of road Path is blocked by the road blocker. Se
 
 # Minimap
 ------------------
+
+This is the final step of the track creation - we need to generate minimap for our race track!
+
+The process is really simple - in hierarchy you will find MinimapRoadRender object and inside that object you will find '__Put 3D Models HERE' : as name suggest we will drag and drop our road models inside that object so minimap will have them
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7ff9cad7-7313-4255-9ea6-a5fd036f538e)
+
+Duplicate your road model and drag and drop your model inside '__PUT 3D Models HERE' parent . 
+It is important that you don't change the road position from the original that is currently in environment, so our minimap will render the road excatly where the road in environment is currently.
+
+Notice that the scene view will change and only this road from minimap will be rendered. 
+When you select any other object other than minimap or its child, then scene view will return to normal
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f6463d68-4ab6-4f09-a7ca-004afc13cadc)
+
+Drag and drop minimap road material on the track to assign default color for our road on minimap. If your minimap have alternative roads and meshes are seperated, then you can drag and drop 'Shortcut Color' material on alternative road to improve clarity on minimap. You can also use any other color or texture on roaad if you want.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8e71d17d-2822-4fba-83b5-8e9d97751d0e)
+
+### Changing Position and Size of Minimap
+
+We need to align our camera so it will cover the whole race track - Minimap Road Render Base and use tools selected in inspector to change minimap size and move its position so it will cover the whole race track. (you can press and hold on X/Y position and drag the mouse to move it smoothly)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b8423ed9-220b-489d-84f8-0ea4a058f5af)
+
+As you can see in the example below, the road is inside minimap square after changing parameters in inspector
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/bf28cb7f-3284-4e40-a30f-d9bbe9b770af)
+
+
+### Generating Minimap
+
+Press 'Render Minimap' button in the inspector to generate minimap. Open Directory dialog will appear - by default your scene directory will be selected and it is suggested to save it there - choose that directory.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4e8f4013-c351-4c7a-a0f2-d8f071669d66)
+
+After a few seconds you should see dialog information that minimap generation was sucessfull and you should see rendered minimap in Game View as well (small box)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0ab6ba04-3ce9-4265-b089-8d8b6ebaf1ca)
+
+Press Ctrl + S or File->Save to save scene. Minimap is ready!
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e236387b-a51a-4ab2-9d77-1a4be28d8f24)
+
+You can find your minimap PNG file by Clicking on MinimapInfo object or by navigating to scene folder directly. Minimap image has rendered finish line inside & it is taking into account layered road meshes with correct borders rendereing. You can edit minimap further in 2D software if you want to, but do not change minimap position or aligenement inside.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/db44b03f-fdc0-4817-b15a-47c472e60ee8)
+
+
