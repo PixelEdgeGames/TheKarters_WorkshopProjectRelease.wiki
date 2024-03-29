@@ -1,5 +1,3 @@
-Prev: [Track-Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
-***
 
 ### Creating a Local Environment Assets Directory
 ---------------
