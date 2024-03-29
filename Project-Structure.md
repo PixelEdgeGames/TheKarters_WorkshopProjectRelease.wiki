@@ -3,7 +3,7 @@ Prev: [Home](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease
 
 # Required Software & Unity Project SDK
 
-Ensure you have downloaded the required Unity version and Unity Project SDK. You can read how to do it in the Wiki introduction. [Learn more about required software](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#required-software).
+Ensure you have downloaded the required Unity version and Unity Project SDK. You can read how to do it in the Wiki introduction. [Unity Software & The Karters 2 Unity SDK](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki#required-software).
 
 # **Open the Unity Project**
 
