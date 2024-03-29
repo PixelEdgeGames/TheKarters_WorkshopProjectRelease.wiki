@@ -20,6 +20,7 @@
 **🌍 Tracks Modding**
 - [🏁 New Race Track](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
 - [🖌️ Environment Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
+- [🖌️ Colliders Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersSetup)
 - [🎮 Gameplay Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
 
 **🔨 Publishing**
