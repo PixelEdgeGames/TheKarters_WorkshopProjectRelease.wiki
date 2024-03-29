@@ -131,3 +131,7 @@ After points placement you can move points to edit their position to match visua
 You will need to add Mesh Colliders to environement and set Ground Collider on ground/race track so player can drive on it. Unfortunately ground may not be always smooth and have elements that will make driving on it unpredioctable, or player will jump on non-intended bumpers that the road has.
  If your original mesh will have unreagular shapes or other elements on ground that you want to make more smooth, we suggest to smooth/edit ground mesh in external software like Blender. We will show how you can do that soon.
 
+# Debugging Colliders
+
+It is very important to validate all the colliders in environment so we wil ensure that there are no holes or missing colliders.
+Please check [Colliders Debugging Subpage](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
