@@ -28,7 +28,7 @@ You will use this directory to store all the assets you want to use in your cust
 ### Create your Race Track & Environment
 Drag environment to scene view or create new one from scratch using 3D models and Unity Engine tools. 
 
-You can race on anything that has 3D mesh and collider- your imagination is the limit. In near future you will be also able to use custom track editor to shape any track you can think of.
+You can race on anything that has 3D mesh and collider- your imagination is the limit. In near future you will be also able to use custom track editor to shape any track you can think of. This tool will also streamline environement creation as well.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2865b25c-de24-4d66-b953-1d23dbfcb05c)
 
