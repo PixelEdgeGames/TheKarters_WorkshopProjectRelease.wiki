@@ -7,13 +7,6 @@ For example we are not adding colliders to borders 3D models. we will just place
 
 What is important is that there won't be any wholes and spots without collider covering environment that player can use for cheat or fall under the track - more about that you can read below.
 
-### Core - Track Design
----------------
-
-If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh and set its type. This will allow you to drive race track it and test gameplay. 
-
-When you are happy with the track design you can finalize Collider Setup with borders, walls and respawn colliders.
-
 ### Colliders Types
 ---------------
 
@@ -37,6 +30,12 @@ Next, select collider type by choosing Layer:
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4a4d779-aa17-42f1-bd4b-c253536649d9)
 
 Repeat this process for each environment object that player can touch.
+
+
+### Core - Track Colliders
+---------------
+
+If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh and set its type to Ground Collider. This will allow you to drive on race track it and test gameplay, alternatives, shortcuts, start positions and boostpads.
 
 # Wall & Respawn Colliders
 ---------------
