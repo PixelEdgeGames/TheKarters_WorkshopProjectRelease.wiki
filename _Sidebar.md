@@ -18,13 +18,13 @@
 - [🎨 Vehicle Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleStickers)
 
 **🌍 Tracks Modding**
-- [🏁 New Map](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
-- [🖌️ Environment Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
-- [🖌️ Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersSetup)
-- [🖌️ Debugging Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
-- [🎮 Gameplay Setup - Core](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
-- [🎮 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
-- [🎮 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
+- [🛤️ New Map](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
+- [🌄 Environment Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
+- [🚧 Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersSetup)
+- [🔍 Debugging Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
+- [🕹️ Gameplay Setup - Core](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
+- [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
+- [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
