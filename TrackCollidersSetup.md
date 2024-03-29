@@ -32,7 +32,7 @@ Next, select collider type by choosing Layer:
 Repeat this process for each environment object that player can touch.
 
 
-### Core - Track Colliders
+# Core - Track Colliders
 ---------------
 
 If you want just to create and test your race track you will need to at least add MeshColliders to your race track mesh and set its type to Ground Collider. This will allow you to drive on race track it and test gameplay, alternatives, shortcuts, start positions and boostpads.
