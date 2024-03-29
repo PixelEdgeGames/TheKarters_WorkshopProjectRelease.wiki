@@ -1,29 +1,6 @@
-Prev: [New Voice-Overs](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
-***
-
 This page explains how to import or create a custom track from 3D models and how to use tools to configure the track to appear in the Main Menu and make it playable in the game. Leaderboards are supported in custom tracks as well, allowing everyone to compete on them just as with the official ones!
 
-### Creating a Local Environment Assets Directory
----------------
-You will use this directory to store all the assets you want to use in your custom track. Try to stay organized by creating sub-folders, so it will be easier for you to find target assets and update them if necessary.
-
-1. **Navigate to the Assets directory.**
-2. **Right-click and select Create New Directory.**
-3. **Rename the Directory**: Give it your desired name.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
-
-### The Karters 2 Original Environment Assets Directory
----------------
-* In this directory, you will find all the environment assets that we used in our original race tracks. 
-
-* _**These assets used in the scene won't be included in the package build, making the custom tracks' package sizes relatively small because the package doesn't need to include these assets inside.**_
-
-* If you want to edit assets/textures, please first copy this asset to your Environment directory to ensure it will be included in your track build package. Copy single assets only so the package build size will be as low as possible.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
-
-### Creating a New Track Directory
+### Creating a New Track
 ---------------
 
 1. **Navigate to the Workshop Content Directory**: Access the Tracks section and locate the '__Ctrl+D - New Track' directory.
@@ -55,6 +32,26 @@ This is the core object for creating and configuring your track to be playable i
 13. **Minimap**: Tools that allow you to generate a minimap image and minimap configuration for your track.
 
 Extra Tool: **RoadPointsCreatorTool** - a tool used to easily create navigation points across the whole track.
+
+### Creating a Local Environment Assets Directory
+---------------
+You will use this directory to store all the assets you want to use in your custom track. Try to stay organized by creating sub-folders, so it will be easier for you to find target assets and update them if necessary.
+
+1. **Navigate to the Assets directory.**
+2. **Right-click and select Create New Directory.**
+3. **Rename the Directory**: Give it your desired name.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6d1c576c-4c64-42de-90bb-0330e015244a)
+
+### The Karters 2 Original Environment Assets Directory
+---------------
+* In this directory, you will find all the environment assets that we used in our original race tracks. 
+
+* _**These assets used in the scene won't be included in the package build, making the custom tracks' package sizes relatively small because the package doesn't need to include these assets inside.**_
+
+* If you want to edit assets/textures, please first copy this asset to your Environment directory to ensure it will be included in your track build package. Copy single assets only so the package build size will be as low as possible.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
 
 ### Race Track Editor & Environment Tools
 ---------------
