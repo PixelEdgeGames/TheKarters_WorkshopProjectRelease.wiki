@@ -356,7 +356,7 @@ If we want to block the road in a way that this blocker will be removed in 2nd l
 Lets Create main colliders that will block the players to go through it. Ensure these colliders don't have any gaps that player can use to go through it.
 In the example below I created 2 big 3D Cubes and stretched them in alternative entrance. When your Gate will have enviro meshes like columns or other elements - add to each of MeshRenderer collider as well (MeshCollider)
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d3ebcb96-33f8-4af1-9869-be5b3d6347bb)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5718fba2-95a7-422a-865e-436e0d3ce1fb)
 
 We can disable MeshRenderers on our Colliders so they won't block our view
 
