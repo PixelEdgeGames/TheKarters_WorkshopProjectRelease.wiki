@@ -26,6 +26,8 @@ You will use this directory to store all the assets you want to use in your cust
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/89ee37ae-6793-4005-b929-a94356f46880)
 
 ### Create your Race Track & Environment
+-------------------
+
 Drag environment to scene view or create new one from scratch using 3D models and Unity Engine tools. 
 (Like create your race track using Terrain tool and by placing 3d models by hand in the scene)
 
@@ -35,4 +37,5 @@ You can race on anything that has 3D mesh and collider- your imagination is the 
 
 # The Karters 2 - Track Creation Tool
 ---------------
+
 Before the game release, we will also create a special Track Editing Tool that will allow shaping the race track without the requirement to use 3rd party software to build the track. Additionally, environment tools will allow automatically placing road elements like borders, props, and selecting road materials making environment creation very simple. Stay tuned for more news.
