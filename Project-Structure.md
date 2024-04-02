@@ -33,6 +33,6 @@ After you've located the project for the first time, you'll find it conveniently
 
 # **Package Exporter Tool**
 
-   Open the Package Exporter Tool - this tool is used to export all types of Mod packages. You can read more about it in the Publishing Wiki.
+   Open the Package Exporter Tool - this tool is used to export all types of Mod packages. You can read more about it in the [Publishing Wiki Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish).
 
    ![Package Exporter Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6171e7b9-d9c0-476f-9e87-211ab001be51.png)
