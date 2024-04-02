@@ -1,56 +1,52 @@
 # Debugging Colliders
 ---------------
 
-Colliders are crucial elements for the game and can greatly affect player experience but also possibility for exploting the track.
-It is very important to ensure that there are no places without colliders. Environemnt racetrack should be fully covered by colliders to ensure player won't fall into empty space which will result in falling without respawn.
+Colliders are very important for the game. They can change how players experience the game and also affect the chances of exploiting the track. It's crucial to make sure there are no areas without colliders. The race track environment should be completely covered by colliders so players don't fall into empty spaces and keep falling without being respawned.
 
-By going to PixelTools->EnviroTools->Enviro Colliders Preview , you can open special tool that will allow you to verify and see colliders in scene:
-* Hide all environment and display only colliders that have Collider Layers set ( you will see empty gaps in environment in places where collider with layer is missing)
-* Toggle extra colliders visibility (meshes that have assigned collider materials) - it will allow you to hide or show meshes used only for colliding purposes
-* Fix meshes that have assigned collider BUT layer is not set to one of the supported Collider layers.
-* Fix meshes that have assigned Layer BUT are missing colliders
+By using PixelTools->EnviroTools->Enviro Colliders Preview, you can access a special tool to check and see colliders in the scene:
+* Hide all the environment and only show colliders with Collider Layers set (you will notice empty spaces in the environment where a collider with a layer is missing).
+* Switch the visibility of extra colliders (meshes with collider materials assigned) on or off - this lets you hide or show meshes meant only for collision.
+* Fix meshes with a collider assigned BUT without one of the Collider layers set.
+* Fix meshes with a Layer assigned BUT missing colliders.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f8dda1b1-be0f-4c82-b4d8-88742e66d9c2)
 
 
-### Display Colliders Only ( hide everything elese)
+### Display Only Colliders (hide everything else)
 ---------------
 
-Activating the tool by pressing 'View Enviro Colliders' will hide all environment models that have not assigned one of the collider layers (ground collider/ wall collider/ flat respawn/ always respawn). This will allow to detect empty spots in environement that have no colliders or layers are not yet assigned.
+Using the 'View Enviro Colliders' tool hides all environmental models not assigned a collider layer (ground collider/wall collider/flat respawn/always respawn). This helps find places in the environment without colliders or not yet assigned layers.
 
-For example below, road has collider but we forget to set the layer to 'Ground Collider'
-After activiating debug view we can see that the road dissapeared because Layer on road is set to 'Default'and not any of supported Collider Layers:
+For example, the road below has a collider, but we forgot to set its layer to 'Ground Collider'. After activating the debug view, we see that the road disappears because its Layer is set to 'Default' and not one of the Collider Layers:
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/82e6274d-d73a-4da6-abc7-160ff9329cfd)
 
-After setting road Layer to Ground Collider, we can see it in debug view now. This way we are sure that player vehicle will be able to drive on road as well.
+After changing the road Layer to Ground Collider, it's visible in the debug view. Now we know vehicles can drive on the road.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/4966ef32-b778-440d-b931-1a5f14639e6d)
 
-### Extra Colliders Visibility Toggle
+### Toggle Extra Colliders Visibility
 ---------------
 
-If you assigned Colliding Material to the mesh, then you can easily toggle their visibility in the game using the tool as well. 
+If you've assigned Colliding Material to a mesh, you can also easily switch their visibility in the game with the tool. 
 
-It is helpfull because these meshes are not visible to the players - they are used only for colliding purposes. 
-This button will allow you to easily toogle their visibiliy on and off so you can be sure that you see all colliding meshes on scene
+This is useful because these meshes aren't seen by players - they're only for collisions. This button lets you quickly turn their visibility on and off, ensuring you see all collision meshes in the scene.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c798ad75-c9c7-4e0e-93de-135c508fc53f)
 
-### Missing Colliders /  Missing Layers Info
+### Missing Colliders / Missing Layers Info
 ---------------
 
-Additionally in the tool you can see the list of objects that has missing colliders or missing correct layers. 
-You can easily click on problematic object to find it on hierarchy and fix the one of 2 possible issues:
+The tool also shows a list of objects missing colliders or the right layers. You can quickly click on a problematic object to locate it in the hierarchy and solve one of two issues:
 
-1. Object that have correct LAYER but are MISSING COLLIDER. You propably forgot to add MeshCollider to this mesh. 
+1. Objects with the correct LAYER but MISSING COLLIDER. You likely forgot to add a MeshCollider to this mesh. 
 
-2. Objects that have Collider but are MISSING LAYER. You propably forgot to set correct layer
+2. Objects with a Collider but MISSING LAYER. You likely forgot to set the correct layer.
 
-You can click on displayed element in Window to find the object in the Hierarchy 
+Click on the element shown in the Window to find the object in the Hierarchy.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/05e386f4-9217-4618-9199-2bcd9f204f2d)
 
-After adding MeshCollider to (1) and setting Layer in (2) both error messages dissapeared
+After adding a MeshCollider to (1) and setting the Layer in (2), both error messages disappear.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/86a5fe15-2e75-42d6-9478-5d435b4ae56e)
