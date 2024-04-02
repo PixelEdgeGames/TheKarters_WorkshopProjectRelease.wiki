@@ -77,7 +77,7 @@ Drag and drop Gameplay Prefab from scene into 'Gameplay Prefab' directory and ch
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/25b0099b-1903-4f17-bfe6-7d56170a0709)
 
-Delete object from scene - the outfit is ready.
+Finally, remove the object from the scene - your outfit is now ready.
 
 # Outfit Thumbnail Setup
 
