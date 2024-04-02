@@ -49,4 +49,6 @@ Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modi
 ——
 Youtube video:![](https://youtu.be/znLbgRpqHHE?si=12Hu7Lcs6P8qO3jb)
 
+[![Video](https://img.youtube.com/vi/znLbgRpqHHE/maxresdefault.jpg)](https://www.youtube.com/watch?v=znLbgRpqHHE)
+
 [Yt](https://youtu.be/znLbgRpqHHE?si=12Hu7Lcs6P8qO3jb)
