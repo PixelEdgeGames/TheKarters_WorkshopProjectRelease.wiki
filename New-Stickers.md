@@ -22,9 +22,9 @@ In this guide, you'll learn how to add Stickers to existing ones or create entir
 
 ### Creating Sticker & Variants
 
-Sticker textures are straightforward to implement. Simply place your square texture inside the directory, and it's set. The parent sticker directory will group all sticker color variations inside.
+Sticker textures are straightforward to implement. Simply place your square texture inside the directory, and it's set. The parent sticker directory will group all sticker color variations inside Main Menu.
 
-Sticker properties such as color and size can be edited directly in the game, so sticker textures should serve more as sticker variations than sticker colors. For instance, you might have a sticker group called Graffiti, with color variations featuring different graffiti types, though you can also create simple color variations.
+Sticker properties such as color and size can be edited directly in the game, so sticker textures should serve more as sticker variations than sticker colors. For instance, you might have a sticker group called Graffiti, with color variations featuring different graffiti types/patterns, though you can also create simple color variations.
 
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Use Ctrl+D for duplication.
 2. **Rename Directory**: Assign an appropriate name.
