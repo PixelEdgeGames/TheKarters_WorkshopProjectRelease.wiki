@@ -10,7 +10,7 @@ Mods located in the game's local 'Mods' directory can be published.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b41ac98-e04f-41dc-b987-7b0a97453626)
  
-Access this directory by finding The Karters 2: Turbo Charged in your library, right-clicking, selecting Properties, then Installed Files, and finally pressing the Browse Button.
+Access this directory by finding The Karters 2: Turbo Charged in your library, right-clicking, selecting Properties, then Installed Files, and finally pressing the Browse Button. Copy Generated Mod directory into Steam game Mods directory
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ebc6f1a0-83b0-477b-a35c-3b5e09c9485f)
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/be2d2197-3e94-4d55-96d8-159921fdfb45)
