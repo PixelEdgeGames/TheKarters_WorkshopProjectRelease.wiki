@@ -72,6 +72,6 @@ Local mods are loaded at game launch. Steam mods can be subscribed to while the 
 
 Loaded mods can be replaced while the game is running. Although thumbnails won't refresh, the game will reload the package upon selecting new content item. This means you can update and see changes to your character, vehicle, wheel, or sticker models, and even reload the current custom track without restarting the game.
 
-Mods in the local Mods directory are identified by the in-game Mods Publish tool. You can share the Mod directory with friends without uploading it to Steam. If sharing, remove the password file from the directory to prevent others from uploading the mod.
+Mods in the local Mods directory are detected by the in-game Mods Publish Tab in Main-Menu/Mods. You can share the Mod directory with friends without uploading it to Steam. If sharing, remove the password file from the directory to prevent others from uploading the mod.
 
 Proceed to the next wiki page for instructions on how to publish your Mod to Steam :)
