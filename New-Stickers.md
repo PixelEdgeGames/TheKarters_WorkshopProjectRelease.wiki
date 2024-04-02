@@ -3,7 +3,7 @@ Prev: [New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectR
 
 # Introduction
 
-In this guide, you'll learn how to add Stickers to existing ones or create entirely new Stickers. The structured approach mirrors the game, where you choose a Sticker Type and then a Sticker Color Type for your modding project.
+In this guide, you'll learn how to add Stickers to existing ones or create entirely new Stickers. The structured approach mirrors the game, where you choose a Sticker Type and then a Sticker Color Type.
 
 > **Sticker Type (e.g., Base Sticker)**
 >> **Sticker Color (e.g., Base Sticker - Color Red)**
