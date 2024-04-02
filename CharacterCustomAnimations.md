@@ -1,20 +1,20 @@
 # Custom Animations - Main Rig & Puppet Rig
 -----------------
 
-The way that Blender tool works is that we have 2 rigs:
-1 - Main Rig: this is the main rig used to create animations
-2 - Secondary - Puppet Rig: This rig is customized by users for each custom character. This Secondary rig is used to transfer animations from Main Rig into this secondary-user modified rig. 
+The operation of the Blender tool involves two distinct rigs:
+1. Main Rig: This is the primary rig employed for crafting animations.
+2. Secondary - Puppet Rig: Customized by users for individual custom characters, this Secondary rig facilitates the transfer of animations from the Main Rig to the user-modified rig.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/f4ef032a-2560-44ee-a3c3-c87ef4d18d1c)
 
-Thanks to this approach, all animations created for Main Rig, then can be used for all sorts of custom characters. That's why if you want to create new animations, then you should do that using Main Rig.
+This methodology allows for animations crafted for the Main Rig to be adaptable across various custom characters. Consequently, to generate new animations, you should utilize the Main Rig.
 
 # Custom Animations - Blender
 -----------------
 
-Creating animations is outside of this documentation scope, but you can find many resources how to create animations in Youtube and Web. Current Main Rig contains multiple Inverse Kinematic setups that you can use to create new amazing animations.
+The process of creating animations falls outside the scope of this document. However, numerous resources on how to produce animations are available on YouTube and the Web. The current Main Rig includes several Inverse Kinematic setups, enabling the creation of exceptional new animations.
 
 # Custom Animations - Unity
 -----------------
 
-In Unity Engine you can select which one of the exported animations you would use in your character. You can replace default animations with your new ones and generate package.
+Within the Unity Engine, it's possible to select from the exported animations for use with your characters (New animations can replace the default ones)
