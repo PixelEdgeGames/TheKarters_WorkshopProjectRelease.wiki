@@ -42,11 +42,11 @@ After you copy the directories, In Unity the directory should look like this
 
 2. **Initialize Animations**: Select the 'Workshop Char Anim Config' file within the directory mentioned above and click 'Initialize From Directory' to set up all exported animations.
 
-Info: We don't need to replace animations exported from Blender with each of our character outfit - we need just one exported animation files set per character.
+Note: You only need one set of exported animation files per character, not for each character outfit.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c38ce5ad-6d10-4e9f-9ad8-8ba023b3613c)
 
-You should see Animation fill the Configuration data 
+You should see Animation Clips initialized in the Configuration data 
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/88805e61-4f83-4af5-9395-009d60652666)
 
@@ -81,7 +81,7 @@ Delete object from scene - the outfit is ready.
 
 # Outfit Thumbnail Setup
 
-Each Outfit and each character can have different size and shape. In the game Main Menu we are displaying them as icons and that's why we need to ensure they will be placed correctly inside the icon boundaries. This step is only required for Outfits. 
+Since each outfit and character may vary in size and shape, and they are displayed as icons in the game's Main Menu, it's crucial to ensure they fit correctly within the icon boundaries. This step is necessary only for outfits. 
 
 Please select outfit gameplay prefab and drop it inside 'In Front of Camera Positioner' object (1)
 Switch from Scene View to Game View to see how outfit is placed (2)
@@ -92,7 +92,7 @@ As you can see the outfit is not placed correctly in frame - lets fix that by ch
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3ab14830-1533-4665-943f-4f94a804c6c6)
 
-press Ctrl+ S to Save Scene - that is all. If after package generation your outfit or skins will be positioned badly in icon, please modify the position and size of the object inside 'In Front of Camera Positioner' and regenerate package & thumbnails.
+press Ctrl+ S to Save Scene - that is all. If the outfit or skins icons appear misaligned after package generation, adjust the object's position and size within the 'In Front of Camera Positioner' and regenerate the package and thumbnails.
 
 # Creating Initial Color Variant for Outfit
 
@@ -108,14 +108,13 @@ And that is all, delete object from scene.
 
 # Creating Color Variants for Outfits
 
-
 1. **Duplicate '__Ctrl+D - New COLOR' Directory**: Duplicate using Ctrl+D.
 2. **Rename Directory**: Give it an appropriate name.
 3. Drag and drop object that is inside newly created directory on scene
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a00f1e14-70fa-4f26-a939-c7e54c5d9ab0)
 
-Put textures inside this color variant directory, create material and assign textures in this material. Then drag and drop this material on your color variant object in scene
+Include textures in this color variant directory, create a material, and use these textures on the material. Then drag and drop this material on your color variant object in scene
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/adc1b15e-a0bb-4303-9fb2-94986aab8e8f)
 
@@ -123,5 +122,5 @@ Drag character from scene and drop it on top of the character outfit color varia
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cd084458-be6f-4cbf-a30e-fb4912778d14)
 
-And that is all - delete the object from scene. You  can create more color variants by repeating the process :)
+Finally, remove the object from the scene. Repeat this process to create additional color variants as desired.
 
