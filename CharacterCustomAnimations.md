@@ -17,4 +17,4 @@ The process of creating animations falls outside the scope of this document. How
 # Custom Animations - Unity
 -----------------
 
-Within the Unity Engine, it's possible to select from the exported animations for use with your characters (New animations can replace the default ones)
+Within the Unity Engine, it's possible to select which exported animations are used with your characters (New animations will then replace the default ones)
