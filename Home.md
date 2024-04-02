@@ -44,3 +44,12 @@ Modding - Project Structure, Tools & Publishing
 This initial version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
 
 Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
+
+#Test
+——
+Youtube video: https://youtu.be/znLbgRpqHHE?si=12Hu7Lcs6P8qO3jb
+
+Image: 
+![IMG_4144](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/880b94ae-473f-4085-a004-f257c55c82cc)
+
+
