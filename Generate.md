@@ -43,7 +43,7 @@ The Export Tool interface will appear, showing an example of Mod configuration a
 
 Clicking the Generate button starts the Mod package generation. The tool will create item thumbnails where required and package all assets, including thumbnails, screens, and other elements.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b00e11e8-fd54-4dde-adc6 -13be90d2e682)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b00e11e8-fd54-4dde-adc6-13be90d2e682)
 
 # Testing/Uploading Mod
 -----------------
