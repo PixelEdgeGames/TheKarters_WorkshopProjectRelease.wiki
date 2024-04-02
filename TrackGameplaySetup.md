@@ -1,96 +1,96 @@
 # Introduction
 ------------------
 
-On this page you will learn how to set boosters, item boxes, AI navigation points and more. The process is really easy so lets jump in
+On this page, you will learn how to configure boosters, item boxes, AI navigation points, and more. The process is straightforward, so let's dive in.
 
 ### Mod Track Data Object
 ---------------
-This is the core object for creating and configuring your track to be playable in The Karters 2! It contains all tools and configurations for each step required by the game.
+This object is pivotal for creating and setting up your track to be playable in The Karters 2! It encompasses all necessary tools and configurations for each step required by the game.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cf36f3b3-e797-47dd-98b7-7616a4ad26a8)
 
-1. **PTK_ModTrackData Track Configuration (Parent)**: Contains the PTK_ModTrackData script with track configuration settings like Loop Mode, etc.
-2. **FinishLineBoundary**: This object is used to calculate if the player moved through the finish line.
-3. **Start Positions**: Used to place start positions for the players before the race.
-4. **Boostpads**: Used to place boost pads on the track (you can have different boost pads for each lap).
-5. **ItemBoxes**: Used to place item boxes on the track.
-6. **Lap Road Blockers**: You can place road blockers on shortcut entries for during the 1st, 2nd, or 3rd lap so players can enter the shortcut only after, for example, the 2nd lap.
-7. **AI Trick Jump Triggers**: Used to force AI players to jump on this spot to make a trick jump. Placed usually on ramps and big slopes.
-8. **Human Jump LONG time in Air Triggers**: These triggers are placed on really long jumps to inform the game that a character can perform a really long trick animation (2-3 seconds).
-9. **Race Track Navigation Points**: Here you can configure AI race nav paths and points used for calculating race positions.
-10. **Respawn Colliders**: Inside this object, you will place all colliders that will ensure that players stay within the boundaries of the track.
-11. **Camera & PostProcessing**: Here you can configure camera post-process effects.
-12. **Minimap**: Tools that allow you to generate a minimap image and minimap configuration for your track.
-13. **Extra Colliders**: Parent object for additional colliders that are not part of the environment (like cubes with disabled MeshRenderer so we can't see them. Having them inside one parent makes them easier to find).
+1. **PTK_ModTrackData Track Configuration (Parent)**: Houses the PTK_ModTrackData script, encompassing track configuration settings such as Loop Mode, etc.
+2. **FinishLineBoundary**: Utilized to ascertain if the player has crossed the finish line.
+3. **Start Positions**: Used to assign start positions for players before the commencement of the race.
+4. **Boostpads**: Used for placing boost pads on the track (distinct boost pads can be set for each lap).
+5. **ItemBoxes**: Used for placing item boxes on the track.
+6. **Lap Road Blockers**: Enables the placement of road blockers at shortcut entrances during the 1st, 2nd, or 3rd lap, allowing players to access shortcuts only after a specific lap, for example, after the 2nd lap.
+7. **AI Trick Jump Triggers**: Forces AI players to perform a trick jump at this location. Typically placed on ramps and significant slopes.
+8. **Human Jump LONG time in Air Triggers**: Positioned on exceptionally long jumps to notify the game that a character can execute a prolonged trick animation (2-3 seconds).
+9. **Race Track Navigation Points**: This is where you can set up AI race navigation paths and points for calculating race positions.
+10. **Respawn Colliders**: This object contains all colliders designed to ensure players remain within the track's boundaries.
+11. **Camera & PostProcessing**: Here, you can adjust camera post-process effects.
+12. **Minimap**: Provides tools for generating a minimap image and configuring the minimap for your track.
+13. **Extra Colliders**: A parent object for additional colliders not part of the environment (like invisible cubes), organized for easy location.
 
-Extra Tool: **RoadPointsCreatorTool** - a tool used to easily create navigation points across the whole track.
+Extra Tool: **RoadPointsCreatorTool** - A tool for easily creating navigation points across the entire track.
 
 ### Track Base Settings
 ---------------
 
-Select the PTK_ModTrackData object in the scene and view the settings in the inspector on the right.
-   * **Track Is Looped**: Does the track loop, or is it only a long track with the start at the beginning and finish at the end, like a great wall-like environment?
-   * **Intro Cam Direction**: By default, the intro camera moves from right to center. This option allows you to flip the direction to Left to Center. Use it if the intro camera is going through borders. Usually, this can happen for the 4th and 8th player start positions (index 3 and 7).
+Select the PTK_ModTrackData object in the scene to access settings in the inspector on the right.
+   * **Track Is Looped**: Determines whether the track loops or if it is a long track with the start at the beginning and the finish at the end, akin to a vast wall-like environment.
+   * **Intro Cam Direction**: The default movement of the intro camera is from right to center. This setting allows you to reverse the direction to Left to Center, useful if the intro camera intersects with borders, often occurring for the 4th and 8th player start positions (index 3 and 7).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ee611598-8557-4292-85b7-2b86ad38c957)
 
 ### Start Positions
 ---------------
 
-First of all you need to decide where the race should start and set start positions for all players. Using simple controls you can tweak distances between start positions, front and back start lines, orient them toward track direction and align them to the ground. Start positions have big impact on gameplay feel so try to set them precise on tack using controls (visible on right side of the screen).
+Initially, you need to decide the race's starting point and establish start positions for all players. With simple controls, you can modify the distances between start positions, the front and back start lines, orient them towards the track direction, and align them with the ground. The placement of start positions significantly affects the gameplay experience, so it's crucial to position them accurately on the track using the controls displayed on the right side of the screen.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9bc7ef1f-1af3-4b6a-9be1-758260f7c762)
 
-1. Parent Position & Orientation - First of all select parent Start Positions object and move it to target position. Purple lines are presenting origin (with forward and right direction) so please transform the parent object to align it to the choosed track position;
-2. Turn Direction - Choose if first turn that players need to perform is TURN LEFT or TURN RIGHT . This will determine start positions layout.
-3. Look At Distance X/Z - each start position is oriented towards this point (big vertical cube visible in screen). Try to place it in the middle of the track using X control slider. Start position orientation is used to orient player before start towards best direction to drive.
-4. Row Elements Seperation - You can change start positions seperation in single row. In right and forward direction, making the space between players bigger or smaller.
-5. Front / Back Distance - you can select how far 2nd row of start positions will be behind front players. This seperation is good so players will be better distributed at the first seconds of the race start
-6. Auto ALign Ground - each start position is automatically placed on ground (3D model need to have Collider (box,sphere) or MeshCollider inside) - this is required so players won't levitate before race start. Ground align will be performed every frame as long as checkbox is selected. Ground raycast is performed from StartPositions origin (purple lines origin) - ensure there is collider under the origin for elements to be placed correctly.
-7. Placing start positions by hand - if you want to place start positions by hand you can disable script using checkbox below Transform. You need then manually press button to align start positions to ground every time you change start positions.
+1. Parent Position & Orientation - Initially, select the parent Start Positions object and move it to the desired position. The purple lines represent the origin (with forward and right direction); therefore, adjust the parent object to align with the selected track position.
+2. Turn Direction - Decide whether the first turn for players is to TURN LEFT or TURN RIGHT. This choice will influence the layout of the start positions.
+3. Look At Distance X/Z - Each start position faces a point (a large vertical cube visible on the screen). Aim to position it at the center of the track using the X control slider. The orientation of the start position prepares players to face the optimal driving direction at the start.
+4. Row Elements Separation - Adjust the separation of start positions within a single row, to the right or forward, to increase or decrease the space between players.
+5. Front / Back Distance - Determine how far behind the front players the second row of start positions will be. This separation helps distribute players more effectively at the race's start.
+6. Auto Align Ground - Each start position is automatically placed on the ground (3D models require a Collider (box, sphere) or MeshCollider) to prevent players from levitating before the race starts. Ground alignment is conducted every frame as long as the checkbox is selected. A ground raycast originates from the StartPositions origin (purple lines origin); ensure a collider is positioned under the origin for correct element placement.
+7. Manually Placing Start Positions - If you prefer to place start positions manually, you can disable the script by unchecking the checkbox below Transform. Then, manually press the button to align start positions to the ground each time their positions are adjusted.
 
 ### Finish Line
 ---------------
 
 * Position
-  * Move this object to your target position
+  * Relocate this object to the desired position.
 * Scale
-  * Set the size of the finish line by chaning its scale. Lap will be counted only if player pass through visible box so ensure the finish line is a little below the race track and sides of finish line are wide enough to cover track width.
+  * Determine the finish line's size by adjusting its scale. A lap is only counted if a player passes through the visible box, so ensure the finish line is slightly below the race track and that its sides are sufficiently wide to span the track's width.
 * Orientation
-  * Orient it so it is facing forward (select the finish line, edit position, ensure you have local space selected, and see if the blue arrow is facing forward).
+  * Align it so that it faces forward (select the finish line, edit its position, ensure local space is selected, and confirm the blue arrow points forward).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5013c807-7c07-4dd9-a100-9c40d54bd719)
 
 # Boostpads
 ------------------
 
-Unique feature of the game is that for each lap there are different set of boostpads. Thanks to this idea each lap (especially in Time-Trial races) are a little different because player need to change its path to get the boost located in different position, and not drive exactly the same each lap.
+A unique feature of the game is that each lap has a different set of boostpads. This design ensures that each lap (especially in Time-Trial races) varies slightly as players must alter their path to acquire the boost located in a different position, avoiding repetition each lap.
 
-In main Mod Track object you can find BoostPads parent with example boost-pad item and parent objects for 1st, 2nd and 3rd lap + option to have some boostpads visible all the time (like when you want to have boostpads on big ramp)
+In the main Mod Track object, you'll find the BoostPads parent with an example boost-pad item and parent objects for the 1st, 2nd, and 3rd lap, plus an option to keep some boostpads visible at all times (such as on a large ramp).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6f8bdf3a-c9bf-4465-ae36-9ec30a80ad71)
 
-Select the example boostpad and press 'Ctrl+Shift+F' to move this item to current camera location. You can also select boostpad and go to GameObject->Align With View. This will move the booster item to the current location making it easier to move it in scene from there.
+Select the example boostpad and press 'Ctrl+Shift+F' to move this item to the current camera location. Alternatively, select the boostpad and navigate to GameObject->Align With View to move the booster item to your current location, simplifying its repositioning in the scene.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/25c02581-bb9e-4a0a-969e-e82fb0aa5cb2)
 
-Select object and press W - to show moving tool , press E to show orientation tool . You can also switch modes in top left editor corner. Using these tools move and orient Boostpad to target location
+Select the object and press W to display the moving tool, or press E to show the orientation tool. These tools, accessible in the top left editor corner, assist in moving and orienting the Boostpad to the intended location.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c1462109-319c-4ca6-ac7e-a1d09831238f)
 
-Align the boostpad to ground collider using Align To Ground button in Inspecor. This tool with orientation and translation tool will help you to place boostpad in exact spot, just above the ground.
+Align the boostpad to the ground collider using the Align To Ground button in the Inspector. This, combined with the orientation and translation tools, aids in precisely placing the boostpad just above the ground.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a428266f-5439-4045-a6d5-2678d3c02af9)
 
-Press Ctrl+D to create new boostpad or drag and drop it from project to target Lap nr
+Press Ctrl+D to create a new boostpad or drag and drop it from the project to the target Lap number.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/793d0b33-1597-4462-a3ea-3152b223f084)
 
-Move it to different Lap if you want to. You can then place the boostpad in target location with help of transforming tools and Align To Ground button
+You can move it to a different Lap if desired. Then, with the help of transforming tools and the Align To Ground button, place the boostpad in the intended location.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/125b058a-0afc-4404-bbed-e51c1388981c)
 
 ### Core Gameplay Testing
 ---------------
 
-Setting Start position, Finish Line and proper colliders will allow you to make proper tests and balance gameplay in terms of shortcuts, roads, alternatives and other racing-gameplay related design specifics. When you are happy with the track design you can move to the final step : setting gameplay elements like Item Boxes, AI Road Paths & Alternatives, Road Blockers, Ramps and Boostpads. You can do this anytime, but it is best to have base track shape before putting much time into configuring race track with these elements.
+Setting the Start position, Finish Line, and proper colliders enables proper testing and gameplay balancing in terms of shortcuts, roads, alternatives, and other race-gameplay-related design aspects. Once satisfied with the track design, proceed to the final step: setting gameplay elements like Item Boxes, AI Road Paths & Alternatives, Road Blockers, Ramps, and Boostpads. While this can be done at any time, it's best to finalize the base track shape before extensively configuring the race track with these elements.
