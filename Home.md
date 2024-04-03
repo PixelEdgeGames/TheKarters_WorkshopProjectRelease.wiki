@@ -47,14 +47,6 @@ Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modi
 
 #Test
 ——
-Youtube video:![](https://youtu.be/znLbgRpqHHE?si=12Hu7Lcs6P8qO3jb)
 
-[![Video](https://img.youtube.com/vi/znLbgRpqHHE/maxresdefault.jpg)](https://www.youtube.com/watch?v=znLbgRpqHHE)
+https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e99cd223-6214-4d20-8cfe-21a077c7c108
 
-[Yt](https://youtu.be/znLbgRpqHHE?si=12Hu7Lcs6P8qO3jb)
-
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/MUQfKFzIOeU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
