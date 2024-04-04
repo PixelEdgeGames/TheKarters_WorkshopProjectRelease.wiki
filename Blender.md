@@ -54,4 +54,8 @@ Place the 3D source file for the character or vehicle inside the directory.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c65d2e42-d8b7-40b3-ac51-2ae46fd13b6e)
 
+3. Drag your 3D model outside Hierarchy.
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b1311da3-696d-4a5e-8cf3-a19ef637f415)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d96c7af1-2b4a-4fe7-8102-a0c9e13f9989)
