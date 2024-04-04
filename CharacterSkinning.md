@@ -14,6 +14,8 @@ To verify if everything appears as it should, press one of the buttons below - t
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/29dac3d4-26c7-4e89-aee6-00e7f346be19)
 
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6910b928-6a8f-43ff-9510-8edc9ac3bc7e)
+
 # Manual Weights Editing - ADVANCED
 -----------------
 
