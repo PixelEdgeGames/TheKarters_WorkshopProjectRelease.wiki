@@ -5,11 +5,11 @@ If a part of the mesh is stretched or if some part of the mesh appears to be inc
 
 Select Rest Pose - Standing, so we can easily identify the target bone and the part of the mesh that requires improvement.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e2a79672-c901-4e8c-bf26-73f63bff2a33)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/931d336b-b4ba-423d-949d-9a590368bf4f)
 
-Select the model and press the "Start Skinning" button.
+Select the model and press the "Toggle Manual Mode" button.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e7d26d9a-cca6-44e2-a410-52d46defd4bf)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/04592f9a-4933-4f85-8a7d-c233bedb08e1)
 
 You should enter Weight Painting Mode.
 
