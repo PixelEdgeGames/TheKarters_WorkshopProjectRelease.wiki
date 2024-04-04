@@ -5,7 +5,7 @@ This step is responsible for specifying which bone will affect which part of you
 
 To execute automatic skinning, select your model and press the Run Auto Skinning button. (If model has 2 models head & Body, please select both using ctrl+ left click)
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/74422295-1301-4044-8057-d0e1be3b341f)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e55dd2c5-effa-4eb1-82ac-4a5f14252be5)
 
 # Testing Skinning Quality
 -----------------
