@@ -12,7 +12,7 @@ To execute automatic skinning, select your model and press the Run Auto Skinning
 
 To verify if everything appears as it should, press one of the buttons below - the character will showcase one of the frames from this animation, allowing you to confirm that all character parts are correctly animated.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/98d37ee6-927e-4587-994a-89e90266d0d4)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/29dac3d4-26c7-4e89-aee6-00e7f346be19)
 
 # Manual Weights Editing - ADVANCED
 -----------------
