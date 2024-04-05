@@ -47,7 +47,8 @@ Right Click and choose rename. Use name VO_YourName format. The same name will b
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d98c1aad-9bb2-487a-a550-b935aac8ba04)
 
-We created object with a name 'VO_MyCustomVO_Char_2345' . Please use very unique name so it won't conflict with other VO Mods ( VO package is choosen and loaded by exactly this name, so make it unique)
+We created object with a name 'VO_MyCustomVO_Char_2345' . 
+### Please use very unique name so it won't conflict with other VO Mods ( VO package is choosen and loaded by exactly this name, so make it unique)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/66e008f3-c786-47b0-b948-de36484af5d2)
 
