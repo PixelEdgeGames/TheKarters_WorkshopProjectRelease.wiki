@@ -79,6 +79,7 @@ The rig includes extra bones for animating custom elements such as:
 * Backpack
 * Long Hair
 * Tail
+
 Align these on your character if you intend to use them. Below, we adjust the backpack bone pivot slightly higher and ensure the bone's length is correct.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d735152c-97b1-44f4-bdf9-9bf3c3e76f62)
