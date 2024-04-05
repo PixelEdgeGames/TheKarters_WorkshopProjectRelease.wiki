@@ -33,11 +33,14 @@ Ensure you have selected Layouts->Designer
 
 New Voice Over Type - Creation
 -------------------------------
+Single Wwise Project can have multiple VO types, but for each VO type you need to go through this procedure (so each type is unique in WWise project)
 
 To create new voice over type, we need to Create and set 3 elements:
 1. Voice Over Audio Container for our new 
 2. Voice Over Play Event
 3. Voice Over Sound Bank package
+
+---
 
 Inside Project Explorer, please select 'Audio' and navigate to '_EmptyDuplicateMe' object. Select it and press Ctrl+C and then Ctrl+V to make a copy
 
@@ -118,6 +121,94 @@ Drag and drop your Audio Package into the window. Path to Audio Package should a
 Switch Back to SoundBanks Tab - everything is set for adding SFX files and generating your VO package!
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/83eb2174-0a3f-4b6e-9011-13c464904159)
- 
+
+Select Project->Save to save your project
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/413bd516-ba94-410d-9a53-9c5386519bad)
+
 Adding New Voice Over SFX
 -------------------------------
+
+Navigate to Audio Tab and select your VO Audio Package. Press + to expand and browse Audio Types categories.
+In project you can find example character with example VO SFX for each category to give you an idea about required SFX for each category
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1b6e3974-29d4-46e0-86d3-154d57dbecc7)
+
+Now we will drag our SFX .wav files into the project. You can store your .wav files in any directory in disk, but good practice is to create directory inside our WWise project directory where we will store our .wav SFX files
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1ac81120-afbf-49c7-8769-2033ca409af6)
+
+Lets Create directory for our VO type and copy our .wav files inside
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6c4e2b83-c407-4f1c-b8ec-e5fa8f95f916)
+
+Now lets switch back to WWise Project editor and then make our directory visible on top of editor
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3b59479d-5deb-455e-a0f4-47858208406b)
+
+Lets Drag and drop our .wav file into target SFX category. You can drag multiple .wav files at once
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/0cb9dc0c-6774-47ba-95ae-3878957abbcd)
+
+New window will appear - Press 'Import' button
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/59f75676-49d7-4147-8029-80da0edc09ce)
+
+After succesfull import you will see your file inside
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d27095f3-0069-42e8-84bd-87e6ba909e44)
+
+You can select SFX category or single SFX file and play it inside editor as well
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/8ad5278c-9fac-4f7c-9b22-6f84855711d7)
+
+Repeat this process for each of your .wav files and for each of SFX categories.
+
+Select Project->Save to save your project
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/413bd516-ba94-410d-9a53-9c5386519bad)
+
+Voice Over Categories
+-------------------------------
+
+Voice Over Categories are pretty self explainatory for common events. 
+
+In terms of items we have common SFX for catching items but also there are custom SFX Catching, Use/Fire for each Item Type to increase immersion.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3bdb67fd-3d5a-4779-9b0c-af6b416f82e3)
+
+Generating SoundBank Package for the game
+-------------------------------
+
+Navigate to SoundBanks tab and ensure you have platform selected to Windows
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d02ed4f7-1118-4a5e-94a5-7886378577e6)
+
+Right Click on 'SoundBanks' parent and select 'Generate for current platform'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6ff0ffb9-aab6-4c21-aba0-08ab697439e9)
+
+---
+
+### By Default your WWise Project license is not registered and it is limited to only 200 .wav files in single project. You can upgrade your license for free to INDIE and remove this limit 
+
+https://www.audiokinetic.com/en/wwise/pricing/
+
+---
+
+After succesfull generation you will see a dialog box with an information that generation was complted. Ensure that there are no errors in console log and close this dialog box.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/5e62d2bb-2389-4d75-8ae7-e69c8c2a1ea2)
+
+Now you can right click on your SoundBank and Open Containing Folder to copy your VO package to Mod Directory
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b16661b8-b9f5-4b17-a94e-71fa209f52cd)
+
+Copy all files that contain your VO Package name 
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e99f476c-59a0-414d-8cf7-2c3e877bde18)
+
+Paste these files to Mod Directory inside workshop project 'Mods_VO' 
+Mods_VO is inside WorkshopProject/Mods_VO next to Mods directory where Content Mods are generated
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
