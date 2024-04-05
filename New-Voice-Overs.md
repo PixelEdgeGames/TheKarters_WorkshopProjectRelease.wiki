@@ -55,7 +55,8 @@ Right-click and choose rename. Use the naming format `VO_YourName`. This same na
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d98c1aad-9bb2-487a-a550-b935aac8ba04)
 
-We have named our object '**VO_MyCustomVO_Char_2345**'. 
+We have named our object '**VO_MyCustomVO_Char_2345**' and we will use the same name for PlayEvent and SoundBank
+
 ### Ensure you choose a very unique name to prevent conflicts with other VO Mods (the VO package is chosen and loaded by exactly this name, so it must be unique).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/66e008f3-c786-47b0-b948-de36484af5d2)
