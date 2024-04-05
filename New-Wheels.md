@@ -1,5 +1,3 @@
-Prev: [New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/wiki)
-***
 
 # Introduction
 
@@ -69,5 +67,3 @@ After assigning the new material, save it by replacing the variant in our direct
 
 Delete the object from the scene. Congratulations, you've created your first wheel color variant. Repeat the steps in this category to create additional color variants.
 
-***
-Next: [New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)
