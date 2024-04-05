@@ -1,5 +1,3 @@
-Prev: [New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)
-***
 
 # Introduction
 
