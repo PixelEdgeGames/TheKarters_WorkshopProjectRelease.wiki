@@ -31,7 +31,7 @@ Ensure you have selected Layouts->Designer
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9c642d38-bfef-4ce6-8f55-763f7d7f30ef)
 
 
-New Voice Over Type - Creation
+New Voice Over Package - Creation
 -------------------------------
 Single Wwise Project can have multiple VO types, but for each VO type you need to go through this procedure (so each type is unique in WWise project)
 
@@ -79,7 +79,7 @@ Rename it to the same name used previously (for this example our name is 'VO_MyC
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/52342bf6-cd96-4880-80a1-1537a48d4b5c)
 
-New Voice Over Type - Setup
+New Voice Over Package - Setup
 -------------------------------
 
 Now we need to assign references to our newly created objects.
@@ -206,9 +206,9 @@ Now you can right click on your SoundBank and Open Containing Folder to copy you
 
 Copy all files that contain your VO Package name 
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e99f476c-59a0-414d-8cf7-2c3e877bde18)
-
-Paste these files to Mod Directory inside workshop project 'Mods_VO' 
-Mods_VO is inside WorkshopProject/Mods_VO next to Mods directory where Content Mods are generated
-
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
+
+Create Directory inside WorkshopProject/Mods_VO with your VO package name 'VO_MyCustomVO_Char_2345'
+(Mods_VO is inside WorkshopProject/Mods_VO next to Mods directory)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cebef143-9a18-4592-9324-0f1e1e3d469e)
