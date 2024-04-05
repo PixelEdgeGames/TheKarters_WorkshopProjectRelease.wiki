@@ -12,8 +12,6 @@ To make modding incredibly easy, we've developed special tools that streamline t
 
 This initial (0.4) version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
 
-We recommend against using this version for your projects just yet. Starting from the forthcoming <strong>version 0.5</strong>, which will be released in conjunction with our game's closed beta tests in the upcoming weeks, you will be encouraged to fully utilize these tools. This will also mark an exciting phase where you'll be able to test your creations directly within the game environment. 
-
 Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
 
 **Required Software**
