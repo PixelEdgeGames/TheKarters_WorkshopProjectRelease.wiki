@@ -19,9 +19,104 @@ Download & Open Voice Over WWise Project
 * Download Project from Releases:
 * Open Project
 
-New Voice Over Package Setup
+WWise Project
 -------------------------------
 
+The WWise Project is located in WorkshopProject/WWiseProject. Double Click on it and WWise project should launch
 
-***
-Next: [New Tracks - Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c72b3caa-e8b8-4fdc-829a-a644c9bf4d88)
+
+Ensure you have selected Layouts->Designer
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9c642d38-bfef-4ce6-8f55-763f7d7f30ef)
+
+
+New Voice Over Type - Creation
+-------------------------------
+
+To create new voice over type, we need to Create and set 3 elements:
+1. Voice Over Audio Container for our new 
+2. Voice Over Play Event
+3. Voice Over Sound Bank package
+
+Inside Project Explorer, please select 'Audio' and navigate to '_EmptyDuplicateMe' object. Select it and press Ctrl+C and then Ctrl+V to make a copy
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/af6e33e6-f86a-43d3-86f7-2d252b9b7f3c)
+
+Right Click and choose rename. Use name VO_YourName format. The same name will be used for other 2 types of elements that we will create below.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d98c1aad-9bb2-487a-a550-b935aac8ba04)
+
+We created object with a name 'VO_MyCustomVO_Char_2345' . Please use very unique name so it won't conflict with other VO Mods ( VO package is choosen and loaded by exactly this name, so make it unique)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/66e008f3-c786-47b0-b948-de36484af5d2)
+
+---
+
+Lets switch tab to 'Event's and find '_VO_Event_DuplicateMe'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/04021aa5-778f-47d3-a232-adb8a534c47d)
+
+Select it and press Ctrl+C and Ctrl+V to make a copy. Then right click on this copy and chose 'Rename'.
+
+Rename it to the same name used previously (for this example our name is 'VO_MyCustomVO_Char_2345')
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cfcdc18b-e44a-4849-9f18-19f34ee1888f)
+
+---
+
+Lets switch tab to SoundBanks and vind '_SoundBankDuplicateMe'
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/45f6d4f9-0b9b-447b-8e48-3ac66f1868af)
+
+Select it and press Ctrl+C and Ctrl+V to make a copy. Then right click on this copy and chose 'Rename'.
+
+Rename it to the same name used previously (for this example our name is 'VO_MyCustomVO_Char_2345')
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/52342bf6-cd96-4880-80a1-1537a48d4b5c)
+
+New Voice Over Type - Setup
+-------------------------------
+
+Now we need to assign references to our newly created objects.
+
+First switch tab to 'Events', then double click on created event so 'Event Property Editor' will open on right
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/355db32b-9d57-4a6a-be58-37de04d5c95f)
+
+Right Click on empty space and select New Action -> Browse Object
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/df360933-6e6e-4571-90ec-7905af3e3430)
+
+Navigate to VO Audio Container with your name, select it and press OK
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/7465acf6-8574-4cef-bdd2-1cc3ee1cb1ef)
+
+Selected Container should appear in list
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3c6e5432-0505-4d23-b5ab-97fa063c62fc)
+
+---
+
+Now switch tab to 'SoundBanks' , select your Sound Bank and double click on it
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c6f1dc37-da4c-44b1-962b-75dc6c05240b)
+
+SoundBank editor window should appear
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b6ec21de-a005-4f85-8903-68bdbbf2d83b)
+
+Switch to Audio Tab
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9852ff99-496c-4a7d-b559-90b36c32c7c9)
+
+Drag and drop your Audio Package into the window. Path to Audio Package should appear in window
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3fae8502-b10f-4840-9b88-273cff880217)
+
+Switch Back to SoundBanks Tab - everything is set for adding SFX files and generating your VO package!
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/83eb2174-0a3f-4b6e-9011-13c464904159)
+ 
+Adding New Voice Over SFX
+-------------------------------
