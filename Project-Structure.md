@@ -1,5 +1,3 @@
-Prev: [Home](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki)
-***
 
 # Required Software & Unity Project SDK
 
