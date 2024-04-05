@@ -42,6 +42,6 @@ Modding - Project Structure, Tools & Publishing
 # SDK Version - Preview Release
 -----------
 
-This initial (0.4) version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
+This initial (0.8) version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
 
 Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
