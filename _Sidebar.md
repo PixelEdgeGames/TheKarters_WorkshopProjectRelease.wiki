@@ -37,5 +37,5 @@
 - [4. Hero - Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
 - [5. Hero - Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
 - [6. Hero - Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
-
+---
 - [Vehicle (coming soon)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/BlenderVehicleTool)
