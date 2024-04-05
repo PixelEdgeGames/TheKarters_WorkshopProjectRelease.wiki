@@ -13,7 +13,13 @@ This guide will show you how to replace existing Voice Over (VO) packages or cre
 # WWise Project
 -------------------------------
 
-The WWise Project is located within `WorkshopProject/VO_Tool_WWiseProject`. Double-click on it, and the WWise project should launch.
+The WWise Project is located within `WorkshopProject/VO_Tool_WWiseProject/TheKarters_WwiseProject vX.X`. 
+
+(There is also a "Mia VO Example Project." Please do not use this project; the directory is only for previewing Mia Character Voice Overs.)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cd9205b8-4f73-4dae-960e-30dbeb7b4ecc)
+
+Double-click on `TheKarters_WwiseProject vX.X`, and the WWise project should launch.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c72b3caa-e8b8-4fdc-829a-a644c9bf4d88)
 
