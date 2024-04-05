@@ -59,7 +59,7 @@ We created object with a name 'VO_MyCustomVO_Char_2345' .
 
 Lets switch tab to 'Event's and find '_VO_Event_DuplicateMe'
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/04021aa5-778f-47d3-a232-adb8a534c47d)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a23a3086-5375-4cc0-b9b7-f07a509f68ac)
 
 Select it and press Ctrl+C and Ctrl+V to make a copy. Then right click on this copy and chose 'Rename'.
 
@@ -209,6 +209,7 @@ Copy all files that contain your VO Package name
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
 
 Create Directory inside WorkshopProject/Mods_VO with your VO package name 'VO_MyCustomVO_Char_2345'
-(Mods_VO is inside WorkshopProject/Mods_VO next to Mods directory)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cebef143-9a18-4592-9324-0f1e1e3d469e)
+
+Ant that is all - your VO mod package will be detected by game and ready to publish :)
