@@ -49,7 +49,7 @@ Right Click and choose rename. Use name VO_YourName format. The same name will b
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d98c1aad-9bb2-487a-a550-b935aac8ba04)
 
-We created object with a name 'VO_MyCustomVO_Char_2345' . 
+We created object with a name '**VO_MyCustomVO_Char_2345**' . 
 ### Please use very unique name so it won't conflict with other VO Mods ( VO package is choosen and loaded by exactly this name, so make it unique)
 
 This name is also used in CharacterConfig to choose VO Package to load and play for character VO.
@@ -64,7 +64,7 @@ Lets switch tab to 'Event's and find '_VO_Event_DuplicateMe'
 
 Select it and press Ctrl+C and Ctrl+V to make a copy. Then right click on this copy and chose 'Rename'.
 
-Rename it to the same name used previously (for this example our name is 'VO_MyCustomVO_Char_2345')
+Rename it to the same name used previously (for this example our name is '**VO_MyCustomVO_Char_2345**')
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cfcdc18b-e44a-4849-9f18-19f34ee1888f)
 
@@ -76,7 +76,7 @@ Lets switch tab to SoundBanks and vind '_SoundBankDuplicateMe'
 
 Select it and press Ctrl+C and Ctrl+V to make a copy. Then right click on this copy and chose 'Rename'.
 
-Rename it to the same name used previously (for this example our name is 'VO_MyCustomVO_Char_2345')
+Rename it to the same name used previously (for this example our name is '**VO_MyCustomVO_Char_2345**')
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/52342bf6-cd96-4880-80a1-1537a48d4b5c)
 
@@ -209,7 +209,7 @@ Copy all files that contain your VO Package name
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
 
-Create Directory inside WorkshopProject/Mods_VO with your VO package name 'VO_MyCustomVO_Char_2345'
+Create Directory inside WorkshopProject/Mods_VO with your VO package name '**VO_MyCustomVO_Char_2345**'
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cebef143-9a18-4592-9324-0f1e1e3d469e)
 
