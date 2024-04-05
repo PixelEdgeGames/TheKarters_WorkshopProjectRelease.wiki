@@ -7,13 +7,6 @@ To make modding incredibly easy, we've developed special tools that streamline t
 
 [![](https://cdn.cloudflare.steamstatic.com/steam/apps/2269950/extras/JoinDiscord.png?t=1707733404)](https://discord.gg/TheKarters)
 
-# SDK Version - Preview Release
------------
-
-This initial (0.4) version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
-
-Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
-
 **Required Software**
 ---------------
 
@@ -44,3 +37,11 @@ Modding - Project Structure, Tools & Publishing
 * **Step-by-Step Guides for Everyone:** No matter your experience level, our easy-to-follow tutorials are designed to guide you through creating different types of mods, one step at a time. These tutorials are arranged in a logical order in the sidebar, ensuring a smooth learning experience. We encourage you to explore them in sequence to fully harness your modding potential.
 
 * **We Value Your Feedback:** Our community is at the heart of everything we do, and your feedback is crucial. If you encounter any challenges or have ideas on how we can make this guide even better, please let us know. Connect with us on our [Discord](https://discord.gg/TheKarters) and share your thoughts. Your input helps us grow and improve, making the modding world of The Karters 2 even better.
+
+
+# SDK Version - Preview Release
+-----------
+
+This initial (0.4) version is designed to introduce you to our documentation and tools, helping you become familiar with what’s to come!
+
+Please Note: Please note, as we enhance the SDK towards the v1.0 milestone, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
