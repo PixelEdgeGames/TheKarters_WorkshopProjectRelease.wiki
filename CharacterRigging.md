@@ -94,21 +94,14 @@ Select the arm to mirror, right-click, and choose 'Symmetrize'.
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/67377c7f-b494-432e-8d95-76568ac24c5b)
 
 ------------
-12. Disabling Bones
-
-For optimal results, deactivate bones that are not used (Hat/Hair/Backpack/Tail/Finger). To do this, select each bone, navigate to Bone Properties, and uncheck the 'Deform' option. Below, we disable the Hat bone as it is not in use.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/922329cd-1c87-451f-bbeb-cfcdeffc8bb2)
-
-------------
-13. Generate Rig
+12. Generate Rig
 
 Once satisfied with the setup, click the Generate Rig Button.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1f1f91a0-0bec-4dfd-afe9-51a7b64e9bdb)
 
 ------------
-14. View Rig
+13. View Rig
 
 Choose the Original Armature, select the character pose option on the left, and then select 'Rest Position' to view your rig aligned with your character.
 
