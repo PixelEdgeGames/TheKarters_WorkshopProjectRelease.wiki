@@ -32,7 +32,7 @@ The Blender Tool is provided as a single .blend file located in [Unity Tools SDK
 
 Each character and vehicle must have its own directory containing the .blend tool file (create a new directory and copy the .blend tool inside).
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/864470b0 -1395-4f22-b2fe-f861fc2a59aa)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/864470b0-1395-4f22-b2fe-f861fc2a59aa)
 
 Place the 3D source file for the character or vehicle inside the directory.
 
