@@ -21,12 +21,12 @@ A specialized tool within Blender has been developed to streamline this entire p
 * **Blender 3.5.1** is essential for animating characters and vehicles:
   * Visit the [Blender Download Site](https://download.blender.org/release/Blender3.5/) and select blender-3.5.1-windows-x64.msi.
   * Alternatively, directly download the installer [Blender 3.5.1 Installer](https://download.blender.org/release/Blender3.5/blender-3.5.1-windows-x64.msi).
-* The **TK2 Blender Character Tool** is necessary for rigging and animation exports:
-  * Download the latest version from the [Hero Tool Releases Page](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases/tag/Blender-heroTool).
 
 # Setup
 -----------------
-The Blender Tool is provided as a single .blend file located in WorkshopProject/BlenderTools.
+The **TK2 Blender Character Tool** is necessary for rigging and animation exports.
+
+The Blender Tool is provided as a single .blend file located in [Unity Tools SDK](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases) WorkshopProject/BlenderTools.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/41f05219-76a6-4254-8e26-52524c3c1023)
 
