@@ -46,6 +46,12 @@ Animation Clips should now be initialized in the Configuration data.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/88805e61-4f83-4af5-9395-009d60652666)
 
+# Character Settings
+
+Inside Character Directory you can find settings object that allow you to set character name and other properties
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cb4159d7-c209-452a-8e20-053ef9905f68)
+
 # Creating Outfit
 
 You can create multiple outfit directories for a single character.
