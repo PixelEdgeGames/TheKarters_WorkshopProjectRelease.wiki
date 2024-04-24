@@ -48,7 +48,8 @@ Animation Clips should now be initialized in the Configuration data.
 
 # Character Settings
 
-Inside Character Directory you can find settings object that allow you to set character name and other properties
+In the Character Directory, you will find a settings object that allows you to set the character name and other properties. 
+Please specify the Character Name. There is no need to alter the other properties; you may leave them at their default values.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cb4159d7-c209-452a-8e20-053ef9905f68)
 
