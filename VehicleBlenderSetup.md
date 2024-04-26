@@ -40,3 +40,5 @@ Place the 3D source file for the vehicle inside the directory.
 3. Import your 3D model.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c65d2e42-d8b7-40b3-ac51-2ae46fd13b6e)
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fb872fad-a406-42a2-bff5-f4f055323e1f)
