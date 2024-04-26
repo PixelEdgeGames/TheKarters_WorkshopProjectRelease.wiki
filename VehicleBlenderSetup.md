@@ -41,4 +41,7 @@ Place the 3D source file for the vehicle inside the directory.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c65d2e42-d8b7-40b3-ac51-2ae46fd13b6e)
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/fb872fad-a406-42a2-bff5-f4f055323e1f)
+If model is rotated - you can fix it using rotation tools on the right
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ea2ba4cb-188f-4b1a-8ae8-c6d2797dbc26)
+
