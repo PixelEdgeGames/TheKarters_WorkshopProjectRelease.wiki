@@ -45,3 +45,17 @@ If model is rotated - you can fix it using rotation tools on the right
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ea2ba4cb-188f-4b1a-8ae8-c6d2797dbc26)
 
+# Model Alignment
+
+In the project there is reference model that contains reference position of wheel and platform where the items are going to be mounted.
+To align vehicle we need to focus on reference wheel - we will align it to our 3D model.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/310a5cde-c020-4c99-86cb-69b531b66af8)
+
+We need to move Reference Armature to correctly Align it with out vehicle to match the reference wheel with our vehicle wheel.
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d82daf33-8cbf-4b77-aefc-876d9a94cc3b)
+
+Select Armature on the right panel and move its position (using green arrow) to align the reference wheel with our model
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a5777f92-450d-4e76-82e8-f02db8c40810)
