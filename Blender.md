@@ -8,12 +8,10 @@
     * [Character - Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
     * [Character - Export Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
     * [Character - Custom Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
-  * Vehicles
-    * [Vehicle - Rigging (coming soon)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
 
 # Introduction
 -----------------
-To incorporate custom characters or vehicles into the game, they must be equipped with a specific set of animations for various actions. 
+To incorporate custom characters into the game, they must be equipped with a specific set of animations for various actions. 
 A specialized tool within Blender has been developed to streamline this entire process. It encompasses all necessary animations for characters and vehicles, facilitating the setup of your model's rig and the retargeting of animations. Additionally, this tool simplifies the export of all animations required by the game.
 
 # Requirements
