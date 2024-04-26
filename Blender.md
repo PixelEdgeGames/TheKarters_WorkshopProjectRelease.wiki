@@ -40,7 +40,7 @@ Place the 3D source file for the character inside the directory.
 -----------------
 1. Open the .blend file and **`Allow Execution`** of Python scripts in the project (this script is our tool).
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/863b42e4-f890-4dbf-89cf-df9a381ddafc)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1d5551e8-e823-45e4-83bd-34338cc4435a)
 
 2. Ensure the tool panel is visible on the right side of the screen.
 
