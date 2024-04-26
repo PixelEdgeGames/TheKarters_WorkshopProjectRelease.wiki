@@ -26,13 +26,13 @@ The **TK2 Blender Character Tool** is necessary for rigging and animation export
 
 The Blender Tool is provided as a single .blend file located in [Unity Tools SDK](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases) WorkshopProject/BlenderTools.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/41f05219-76a6-4254-8e26-52524c3c1023)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b756b377-d2b0-4288-9240-92ad4a47551c)
 
-Each character and vehicle must have its own directory containing the .blend tool file (create a new directory and copy the .blend tool inside).
+Each character must have its own directory containing the .blend tool file (create a new directory and copy the .blend tool inside).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/864470b0-1395-4f22-b2fe-f861fc2a59aa)
 
-Place the 3D source file for the character or vehicle inside the directory.
+Place the 3D source file for the character inside the directory.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/6e48ded7-c06c-4876-81e3-12091a4b46cf)
 
