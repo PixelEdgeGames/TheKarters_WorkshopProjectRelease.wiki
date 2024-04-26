@@ -49,12 +49,12 @@ You can also change the vehicle size using Scale parameters as well.
 
 # Model Alignment
 
-In the project there is reference model that contains reference position of wheel and platform where the items are going to be mounted.
+In the project there is reference model that contains reference position of steering wheel and mounting platform where the items are going to be mounted.
 
-We need to move Reference Armature to correctly Align it with out vehicle to match the reference wheel with our vehicle wheel.
+We need to move Reference Armature to correctly Align it with out vehicle to match the reference steering wheel with our vehicle steering wheel.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d82daf33-8cbf-4b77-aefc-876d9a94cc3b)
 
-Select Armature on the right panel and move its position (using green arrow) to align the reference wheel with our model
+Select Armature on the right panel and move its position (using green arrow) to align the reference steering wheel with our model
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a5777f92-450d-4e76-82e8-f02db8c40810)
