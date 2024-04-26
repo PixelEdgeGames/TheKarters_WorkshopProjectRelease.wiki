@@ -58,3 +58,5 @@ We need to move Reference Armature to correctly Align it with out vehicle to mat
 Select Armature on the right panel and move its position (using green arrow) to align the reference steering wheel with our model
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a5777f92-450d-4e76-82e8-f02db8c40810)
+
+Now you can proceed to next steps :)
