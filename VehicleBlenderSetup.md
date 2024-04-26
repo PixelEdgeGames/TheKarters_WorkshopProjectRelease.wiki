@@ -48,9 +48,6 @@ If model is rotated - you can fix it using rotation tools on the right
 # Model Alignment
 
 In the project there is reference model that contains reference position of wheel and platform where the items are going to be mounted.
-To align vehicle we need to focus on reference wheel - we will align it to our 3D model.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/310a5cde-c020-4c99-86cb-69b531b66af8)
 
 We need to move Reference Armature to correctly Align it with out vehicle to match the reference wheel with our vehicle wheel.
 
