@@ -30,11 +30,14 @@
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
 
 **💃 Blender Tools - Hero**
-- [Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
+- [0. Hero - Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
 - [1. Hero - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
 - [2. Hero - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
 - [3. Hero - Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
 - [4. Hero - Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
 - [5. Hero - Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
 - [6. Hero - Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
-- [🚗 Vehicle (coming soon)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
+
+**🚗 Blender Tools - Vehicle**
+- [0. Vehicle - Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleBlenderSetup)
+- [1. Vehicle - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
