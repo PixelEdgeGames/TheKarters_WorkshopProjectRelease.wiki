@@ -57,6 +57,6 @@ You will need to move your static mesh to align it correctly with Armature refer
 
 Select the your static mesh in the right panel and adjust its position (using the green arrow) to align with the reference steering wheel .
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/81284048-cd6b-4d6e-89c4-5e9f806125f3)
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/58c1c40f-2f20-4e10-bcc8-0c3b6f54b948)
 
 Now you can proceed to the next steps :)
