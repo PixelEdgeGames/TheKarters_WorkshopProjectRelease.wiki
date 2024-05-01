@@ -41,4 +41,5 @@
 **🚗 Blender Tools - Vehicle**
 - [0. Vehicle - Import, Scale, Steering Wheel](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleBlenderSetup)
 - [1. Vehicle - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
-- [2. Vehicle - Remove Suspension & Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRemoveSuspensionAndMesh)
+- [2. Vehicle - Engine & Platform Anim](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/EngineSkinning)
+- [3. Vehicle - Remove Suspension & Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRemoveSuspensionAndMesh)
