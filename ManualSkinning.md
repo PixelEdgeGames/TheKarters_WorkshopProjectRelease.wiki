@@ -1,6 +1,6 @@
 # Manual Weights Editing - ADVANCED
 -----------------
-
+ 
 If a part of the mesh is stretched or if some part of the mesh appears to be incorrectly attached to a bone, manual editing is required to make the necessary improvements. This is an advanced technique. If you are not satisfied with your edits, you can always revert to auto mesh skinning.
 
 Select Rest Pose - Standing, so we can easily identify the target bone and the part of the mesh that requires improvement.
