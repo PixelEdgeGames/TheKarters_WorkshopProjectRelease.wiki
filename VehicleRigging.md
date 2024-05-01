@@ -79,3 +79,17 @@ You can press Ctrl+C followed by Ctrl+Shift+V to automatically configure the sec
 After setting up the bones, press the 'Generate Rig' button to complete the rig.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a0acb5d2-bc7a-4164-b28a-cabe67ba6bd2)
+
+# Run Auto Skinning
+
+Select your vehicle model and press Auto Skin
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/e2eb27e5-9a0c-4cca-8fcb-41609a16850c)
+
+Success message should appear at the bottom
+
+![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/27e96f5b-ab6f-44c8-bea7-36c5daf3ff2a)
+
+Congratulations! This step is complete!
+
+
