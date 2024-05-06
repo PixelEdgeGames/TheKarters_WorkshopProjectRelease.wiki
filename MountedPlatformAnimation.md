@@ -101,11 +101,11 @@ Press Copy Driver.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/10fdd6b0-c8d1-4c1c-875a-a9114e033623)
 
-Select your vehicle again and right-click on the shape key that you just created (gray color).
+Select your vehicle again and right-click on the shape key VALUE that you just created (gray color).
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/1211f571-e50f-420d-a59c-198fc9402819)
 
-Then select 'Paste Driver'.
+Then select 'Paste Driver'. (right click on Value to see an option to paste driver)
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/a338fa40-aa04-446a-a873-6343161794ce)
 
