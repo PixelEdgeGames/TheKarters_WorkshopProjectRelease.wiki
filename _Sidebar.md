@@ -43,4 +43,4 @@
 - [1. Vehicle - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
 - [2. Vehicle - Engine, Platform, Steer Wheel](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/EngineAndSteerWheelSkinning)
 - [3. Vehicle - Mounted Platform Animation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/MountedPlatformAnimation)
-- [4. Vehicle - Remove Suspension & Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRemoveSuspensionAndMesh)
+- [4. Vehicle - Exporting](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleBlenderExporting)
