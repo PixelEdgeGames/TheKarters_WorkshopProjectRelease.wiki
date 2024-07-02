@@ -66,19 +66,19 @@ The first window, labeled "Manage accessories", allows you to easily enable or d
 ![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/cef9e068-1684-4d93-8ac9-d0c757575812)
 
 Next are „Limb settings”. They allow you to adjust the settings of the basic rig to the needs of your character. Currently available settings are:
-* Fingers - allows you to set the number of fingers on your character's hands, from 0 to 5.
-* Arms - if your character doesn’t have hands directly connected to the body, e.g. only hands levitating in the air, select the "Hands only" setting to turn off unnecessary bones.
-* Legs - similarly to hands, by selecting the "Feet only" option you can set your character's legs in such a way that the feet are not directly connected to the body. You can also turn off the legs completely.
-* Head - similarly to the previous ones, the "Neck disabled" option allows you to set the head to the levitating limb mode.
-
-After selecting the settings that suit you, use the "Apply" button to confirm them. This will cause the rig visible in the 3D view to update to the selected settings.
+* **Fingers** - allows you to set the number of fingers on your character's hands, from 0 to 5.
+* **Arms** - if your character doesn’t have hands directly connected to the body, e.g. only hands levitating in the air, select the "Hands only" setting to turn off unnecessary bones.
+* **Legs** - similarly to hands, by selecting the "Feet only" option you can set your character's legs in such a way that the feet are not directly connected to the body. You can also turn off the legs completely.
+* **Head** - same as previous ones, the "Neck disabled" option allows you to set the head to the levitating limb mode.
 
 ![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/4ca46482-c28a-4240-9488-f1369335061b)
 
 If you have enabled your character's hair in the accessories window, you will see additional „Hair settings”. These settings will help you quickly adjust your hair bones settings to match your character's hairstyle. There are 3 different categories available:
-* Bangs - for bangs settings
-* Sides - allow you to turn the hair on the sides of your character's head on or off
-* Back - there are presets for long hair, ponytails and twintails to choose from. You can also turn them off completely.
+* **Bangs** - for bangs settings
+* **Sides** - allow you to turn the hair on the sides of your character's head on or off
+* **Back** - there are presets for long hair, ponytails and twintails to choose from. You can also turn them off completely.
+
+After selecting the settings that suit you, use the "Apply" button to confirm them. This will cause the rig visible in the 3D view to update to the selected settings.
 
 ------------
 ### 5. Hands and fingers
