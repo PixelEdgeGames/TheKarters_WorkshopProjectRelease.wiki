@@ -47,16 +47,3 @@ Adjust the vehicle size using the Scale parameters as well.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/ea2ba4cb-188f-4b1a-8ae8-c6d2797dbc26)
 
-# Model Alignment
------------------
-The project includes a reference model that shows the positions of the steering wheel and mounting platform for items.
-
-You will need to move your static mesh to align it correctly with Armature reference model. You need to match your vehicle steering wheel to the reference model steering wheel.
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/d82daf33-8cbf-4b77-aefc-876d9a94cc3b)
-
-Select the your static mesh in the right panel and adjust its position (using the green arrow) to align with the reference steering wheel .
-
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/58c1c40f-2f20-4e10-bcc8-0c3b6f54b948)
-
-Now you can proceed to the next steps :)
