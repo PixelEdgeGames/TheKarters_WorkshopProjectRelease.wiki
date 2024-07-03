@@ -14,6 +14,58 @@ In the reference model, you can see the reference platform. We need to ensure th
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/2b37b715-6117-40db-9e70-d02bd0bdde25)
 
+***
+
+# Automatic Method
+
+If you are not very familiar with Blender, or simply don't want to spend the extra time creating Back Platform animations, there is an automatic solution available in the Kart Tool.
+Depending on which back platform transformation mode you selected in the Rig Editing step, the automatic method will produce a different result. Currently, there are 2 modes available.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/42625141-e626-431f-b98e-8efa0497fc32)
+
+In both cases, however, using the automatic tool looks the same.
+
+### Marking the Back Platform
+
+The first step is to mark which part of your model is going to be transformed into an item platform. To do this, select your model and go to manual skinning mode.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/c4eaf18e-d3ee-4d73-af13-d18cabd0024f)
+
+From the list of available bones, select "BackPlatform", then select the appropriate part of your model.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/c50c23a8-3730-437d-9251-8293c3625147)
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/8ebe89f5-6d85-49c5-b871-a032b1877d22)
+
+In this example the entire engine and spoiler are selected. These elements will later be transformed into an item platform.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/15eae075-f186-4885-b24a-8cc8897e2b39)
+
+Once you're satisfied with your selection, select "Apply" from the right panel. Make sure the bone selected from the list is "BackPlatform".
+If you see your selection highlighted in red, everything was done correctly. Now you can exit skinning mode.
+
+Now, select your model again and from the right panel select `Auto Back Transform`.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/af814678-b0ff-41e7-879d-935bca944e7c)
+
+If everything was done correctly, you will see following message.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/56c91051-5921-4a4a-bea6-2a84fdb396ca)
+
+Congratulations, you have successfully generated a transforming item platform for your kart!
+
+If you want to see what your platform will look like, you can do so by going to the "Animation" tab at the top of the screen.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/30bfdbec-2b34-43e0-87ca-bc8b557051b0)
+
+Select your Armature, then choose the "back_transform_ON" animation from the list at the bottom.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/95a4d5e1-4d17-44b2-93b3-b8fca67df5ee)
+
+Now you can preview your animation to check if the automatic effect looks good enough for you. If you want, you can enable `ReferenceModel` in the outliner and see that the automatically generated transformation flattens the selected element of your kart exactly to the level defined by the `ReferenceModel`.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/96f6c6e0-ad51-4849-9bbe-89a5b743939b)
+
+
 # Engine Rotation
 
 The first method to transform the back of the vehicle involves rotating the engine so that the flipped model forms a flat platform. This solution provides the best feel because it gives the impression that the vehicle has a mechanism for transforming into a mounting platform. Unfortunately, not every vehicle can support this method. In such cases, please resort to the second solution.
@@ -114,3 +166,5 @@ Your shape key should turn purple as well.
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b7e7a122-0f11-4fc0-a617-c6e470603749)
 
 That's all. Now we can move to the last step - removing unused wheels and suspension meshes and actually exporting our vehicle with all animations!
+
+***
