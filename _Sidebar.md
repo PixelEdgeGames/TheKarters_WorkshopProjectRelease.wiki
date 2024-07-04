@@ -29,18 +29,18 @@
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
 - [🚀 Publish](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Publish)
 
-**💃 Blender Tools - Hero**
-- [0. Hero - Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
-- [1. Hero - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
-- [2. Hero - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
-- [3. Hero - Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
-- [4. Hero - Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
-- [5. Hero - Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
-- [6. Hero - Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
+**💃 Blender Tools - Character**
+- [0. Character - Setup & Configuration](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Blender)
+- [1. Character - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterRigging)
+- [2. Character - Skinning](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterSkinning)
+- [3. Character - Face](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterFaceRig)
+- [4. Character - Export](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterExportAnimations)
+- [5. Character - Manual Skinning (Optional-Advanced)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/ManualSkinning)
+- [6. Character - Custom Animations(Optional)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/CharacterCustomAnimations)
 
 **🚗 Blender Tools - Vehicle**
 - [0. Vehicle - Import, Scale, Steering Wheel](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleBlenderSetup)
 - [1. Vehicle - Rigging](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleRigging)
-- [2. Vehicle - Engine, Platform, Steer Wheel](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/EngineAndSteerWheelSkinning)
+- [2. Vehicle - Engine, Seat, Steering Wheel](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/EngineAndSteerWheelSkinning)
 - [3. Vehicle - Mounted Platform Animation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/MountedPlatformAnimation)
 - [4. Vehicle - Exporting](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/VehicleBlenderExporting)
