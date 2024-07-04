@@ -70,7 +70,29 @@ Now you can preview your animation to check if the automatic effect looks good e
 
 The first method to transform the back of the vehicle involves rotating the engine so that the flipped model forms a flat platform. This solution provides the best feel because it gives the impression that the vehicle has a mechanism for transforming into a mounting platform. Unfortunately, not every vehicle can support this method. In such cases, please resort to the second solution.
 
-(WIP - Add information on how to support engine rotation)
+However, if your kart meets the appropriate requirements, you can try preparing a rotation-based platform animation for it. The whole process is very simple and actually consists of only 2 stages.
+
+## Setting up Rotation bone in Edit Rig mode
+
+The first thing you need to do is set the `BackPlatform` bone (it has the shape of two arrows) in such a place that after rotating it, your platform will be in the right place. If you don't know where your pivot point should be, don't worry - you can always go back to Edit Rig mode and correct the position of this bone until you achieve good result.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/259fe7e9-5792-4db7-8006-714e082ccfcc)
+
+When the bone responsible for rotation is in the right place, it's time to mark the appropriate part of the model in the manual weight painting mode. With your model selected, go to `Manueal Skin` mode from the panel on the right.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/59536ccf-c3ee-4555-953f-f27959f31bb5)
+
+Just like when creating an automatic deformation, select the appropriate part of your model and then select the BackPlatform bone from the list. Then press the Apply button to mark your selection as the back item platform.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/7d224ef2-a20b-45c8-8b99-46e3754bbe34)
+
+After this step, your platform will now be animated and should rotate in the appropriate animations. If you want to make sure your rotation point has been placed in the correct location, you can check this by enabling a `ReferenceModel` in the outliner. After transformation, your platform should approximately match the platform level of the example model.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/ce588cd5-132b-4556-9467-25f3dcb90d85)
+
+If you find it difficult to find the right rotation point, you can try using an automatic tool. `AutoBackTransform` will set the appropriate rotation point for you, as long as your platform has a flat enough surface.
+
+![obraz](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/79153211/56f76ad9-0fc0-4f74-888f-cfd5c246fabc)
 
 # Engine ShapeKey Transformation
 
