@@ -24,6 +24,7 @@
 - [🕹️ Gameplay Setup - Core](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
 - [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
+- [✅ Gameplay Setup - Checkpoints](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
