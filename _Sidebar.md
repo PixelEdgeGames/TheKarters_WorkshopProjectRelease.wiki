@@ -9,7 +9,6 @@
 - [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
 - [🔩 New Wheels](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Wheels)
 - [🖌️ New Stickers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Stickers)
-- [🔊 New Audio Voice Overs Set](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 
 **🚗 Vehicles Modding**
 - [🚘 New Vehicles](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Vehicles)
@@ -25,6 +24,7 @@
 - [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 - [✅ Gameplay Setup - Checkpoints](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
+- [🔊 Custom Music](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
