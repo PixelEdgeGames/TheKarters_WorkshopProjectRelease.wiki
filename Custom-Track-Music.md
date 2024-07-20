@@ -10,8 +10,10 @@ The game utilizes an external software known as WWise for audio implementation. 
   * 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4960123-5eb3-43ab-a4b7-82265bf05efd)
 
-# WWise Project - Custom Music
+# WWise Project - One WWise Project - One Custom Music!
 -------------------------------
+
+**For each custom music please use a new copy of the WWise project.**
 
 The WWise Project is located in Releases: https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases 
 
@@ -23,6 +25,78 @@ Make sure you have selected Layouts->Designer.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9c642d38-bfef-4ce6-8f55-763f7d7f30ef)
 
-# New Music Soundbank setup
+# Music Import
 -------------------------------
+
+Select Custom Map Music in Audio Category. We will place our Custom Music files inside one of its child objects.
+
+![image](https://github.com/user-attachments/assets/92903c62-1a6b-4bed-9c30-cef68cbaebf0)
+
+There are 3 categories for custom music:
+- Intro : short (not-looped) music that is played before running looped music
+- Loop : long (looped) music that will play in loop.
+- Outro : this short (not-looped) music will play after the race
+
+Drag and drop music file on target object
+
+![image](https://github.com/user-attachments/assets/292b5fc6-261f-4c70-b142-da5396167dc8)
+
+Click 'Import' on import dialog
+
+![image](https://github.com/user-attachments/assets/f8d6c678-e3fa-48cd-b034-070f766f2092)
+
+You should see your music like below
+
+![image](https://github.com/user-attachments/assets/0bcee9f7-d001-45d8-a14b-c99334810a73)
+
+# Set Music Exit Cue
+-------------------------------
+
+After importing music file we need to set Exit Cue marker. This will set when the music should loop/end or move to the next one.
+Click on category and look for red line that we will drag to the end of our music file.
+
+![image](https://github.com/user-attachments/assets/3db67653-4319-46e3-be4b-e64b6a0da367)
+
+Move the exit cue to the end of file graph
+
+![image](https://github.com/user-attachments/assets/cd095c0d-1052-4ec3-a4e7-76c56a86ed73)
+
+If you have Intro and Outro music, please ensure to set Exit Cue on these categories as well.
+
+# Multiple Loop Alternatives ( not required)
+
+Click on 'LoopMusicInside' parent object and press CTRL+C and Ctrl+V to make a copy. You can delete the copied music file and import new one
+
+![image](https://github.com/user-attachments/assets/351bbac5-b378-441c-82a0-8f88c759afb3)
+
+Select 'Intro' and drag and drop the loop variations into menu tab visible below. You can set the same weight for each loop or different one if you want other music to player more often.
+
+![image](https://github.com/user-attachments/assets/d7752ebb-03b7-4700-909e-3d33a0803cb6)
+
+Ensure you will set Exit Cue on each copied loop track.
+
+# Sound Bank Rename
+
+Move to SoundBank tab, select CustomMusicSB sound bank, right click on it and rename to give it unique name. Unique name is very important to ensure your sounbank file won't collide with other custom music soundbanks.
+
+![image](https://github.com/user-attachments/assets/9358c503-7fd2-454d-ae68-98e7cbfb459b)
+
+![image](https://github.com/user-attachments/assets/56a86790-1c39-46d2-a2a3-e219cd4fbe94)
+
+# SoundBank Generate 
+
+Please right click on soundbank and chose Generate SoundBank for Current Platform
+
+![image](https://github.com/user-attachments/assets/9893e41a-7ae1-4eab-badc-f3798eb15fa3)
+
+You should not see any errors
+
+![image](https://github.com/user-attachments/assets/31d779bb-f07d-43a4-a7df-321dbb00e7c0)
+
+Right Click on soundbank and choose open containing folder -> soundbank .bnk to see and copy generated soundbank files (.bnk, .json, .txt)
+
+![image](https://github.com/user-attachments/assets/db912b9c-fb9e-45a2-b7bb-5b7be3fe292b)
+
+![image](https://github.com/user-attachments/assets/4af1f212-a662-489b-9f4e-82c869ecee81)
+
 
