@@ -64,6 +64,7 @@ Move the exit cue to the end of file graph
 If you have Intro and Outro music, please ensure to set Exit Cue on these categories as well.
 
 # Multiple Loop Alternatives ( not required)
+-------------------
 
 Click on 'LoopMusicInside' parent object and press CTRL+C and Ctrl+V to make a copy. You can delete the copied music file and import new one
 
@@ -76,6 +77,7 @@ Select 'Intro' and drag and drop the loop variations into menu tab visible below
 Ensure you will set Exit Cue on each copied loop track.
 
 # Sound Bank Rename
+---------------
 
 Move to SoundBank tab, select CustomMusicSB sound bank, right click on it and rename to give it unique name. Unique name is very important to ensure your sounbank file won't collide with other custom music soundbanks.
 
@@ -84,6 +86,7 @@ Move to SoundBank tab, select CustomMusicSB sound bank, right click on it and re
 ![image](https://github.com/user-attachments/assets/56a86790-1c39-46d2-a2a3-e219cd4fbe94)
 
 # SoundBank Generate 
+------------
 
 Please right click on soundbank and chose Generate SoundBank for Current Platform
 
@@ -99,4 +102,31 @@ Right Click on soundbank and choose open containing folder -> soundbank .bnk to 
 
 ![image](https://github.com/user-attachments/assets/4af1f212-a662-489b-9f4e-82c869ecee81)
 
+# Adding SoundBank to Unity Project Custom Track
+----------------------
+
+Open Package Exporter Tool
+
+![image](https://github.com/user-attachments/assets/1ad72da7-7d2b-49dc-a15b-6f4b30d5b183)
+
+Navigate to VO & Music and click on Show In Explorer to see the directory where you should place generated sound bank
+
+![image](https://github.com/user-attachments/assets/986a0a53-569d-4b94-bed9-d2c1250291b5)
+
+Copy and paste generated soundbank files (ensure you copied 3 files .bnk, .json, .txt)
+
+![image](https://github.com/user-attachments/assets/5b6eb2e6-5596-4ed2-9337-e396edb416d4)
+
+Now we need to set this soundbank file name to ModTrackData object in our custom track scene.
+Please open your custom track scene and select ModTrackData. You can write the soundbank file name by hand or press the button to assign it automatically.
+
+![image](https://github.com/user-attachments/assets/8d33510c-3dc0-4afd-914d-481b665e584e)
+
+After assigning the correct name it should look like below:
+
+![image](https://github.com/user-attachments/assets/df394acb-0ed6-46ae-88b8-251605549a84)
+
+And That is all! Please export and generate mod package and you should see your soundbank files inside your mode. Everything should work now automatically.
+
+![image](https://github.com/user-attachments/assets/588ccb8a-152b-499f-a0d0-f4d89995f208)
 
