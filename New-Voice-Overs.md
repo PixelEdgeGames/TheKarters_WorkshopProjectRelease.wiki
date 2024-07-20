@@ -246,7 +246,7 @@ Now you need to paste soundbank file name to CharacterInfo file. The tool can as
 
 After this step you should see the soundbank name (with extension) assigned
 
-![image](https://github.com/user-attachments/assets/719234f9-3dac-4ccf-b6f8-2204ff0ccdf7)
+![image](https://github.com/user-attachments/assets/19d4ca6a-b340-4592-bf88-105e3c9a9a90)
 
 And that is all! You can Generate character mod. The soundbank files should be exported with your mod. You can publish the mod. Everything should work automatically.
 
