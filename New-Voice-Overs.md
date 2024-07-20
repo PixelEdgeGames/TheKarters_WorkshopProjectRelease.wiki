@@ -225,10 +225,27 @@ Copy all files that contain your VO Package name.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
 
-Create a directory inside `WorkshopProject/Mods_VO` with your VO package name '**VO_MyCustomVO_Char_2345**'.
+# Adding Custom Voice Over SoundBank to Custom Character
+-------------------------------
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/cebef143-9a18-4592-9324-0f1e1e3d469e)
+Open Package Exporter Tool
 
-And that is all - your VO mod package will be recognized by the [Package Generation Tool](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate) allowing you to publish your VO package as a mod :)
+![image](https://github.com/user-attachments/assets/1ad72da7-7d2b-49dc-a15b-6f4b30d5b183)
 
-If the character configuration has your VO Package name set as the default VO, then your Voice Overs from the package will be used. You also have the option to select the VO package for the character inside the Game Menu as well.
+Navigate to VO & Music and click on Show In Explorer to see the directory where you should place generated sound bank
+
+![image](https://github.com/user-attachments/assets/5befdb21-a7a5-468b-9926-5b0f9e91ceb0)
+
+Now you need to paste soundbank file name to CharacterInfo file. The tool can assign the soundbank name automatically - just press (3) to do that
+
+![image](https://github.com/user-attachments/assets/bb1071ec-c0cc-4530-893b-78124feb9847)
+
+After this step you should see the soundbank name (with extension) assigned
+
+![image](https://github.com/user-attachments/assets/719234f9-3dac-4ccf-b6f8-2204ff0ccdf7)
+
+And that is all! You can Generate character mod. The soundbank files should be exported with your mod. You can publish the mod. Everything should work automatically.
+
+![image](https://github.com/user-attachments/assets/1ff9c83f-22f8-43fc-8a91-92e086645959)
+
+
