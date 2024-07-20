@@ -236,6 +236,10 @@ Navigate to VO & Music and click on Show In Explorer to see the directory where 
 
 ![image](https://github.com/user-attachments/assets/5befdb21-a7a5-468b-9926-5b0f9e91ceb0)
 
+Ensure you copy-pasted all 3 soundbank files (.bnk, .json, .txt)
+
+![image](https://github.com/user-attachments/assets/b734bd8a-3de6-4c09-a31e-bd14ce896eef)
+
 Now you need to paste soundbank file name to CharacterInfo file. The tool can assign the soundbank name automatically - just press (3) to do that
 
 ![image](https://github.com/user-attachments/assets/bb1071ec-c0cc-4530-893b-78124feb9847)
