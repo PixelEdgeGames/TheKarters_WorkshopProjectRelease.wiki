@@ -225,7 +225,7 @@ Copy all files that contain your VO Package name.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/698560a9-efb5-4975-aee2-38ba6da0bd6c)
 
-# Adding Custom Voice Over SoundBank to Custom Character
+# Adding SoundBank to Unity Project Custom Character
 -------------------------------
 
 Open Package Exporter Tool
