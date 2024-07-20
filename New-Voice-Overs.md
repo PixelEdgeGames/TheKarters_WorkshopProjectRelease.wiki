@@ -194,6 +194,12 @@ In terms of items, we have common SFX for catching items, but there are also cus
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/3bdb67fd-3d5a-4779-9b0c-af6b416f82e3)
 
+# Voice Over Volume
+
+You can change VO volume globally or per category/sfx using Volume Slider. In the screen below double click on VO and you will have an option to change global VO volume for your character. You can do the same for sub-categories or sfx
+
+![image](https://github.com/user-attachments/assets/2933bc86-a0c5-4fea-b34d-2054681134ff)
+
 # Generating SoundBank Package for the game
 -------------------------------
 
