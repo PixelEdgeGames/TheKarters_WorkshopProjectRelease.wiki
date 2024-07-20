@@ -10,12 +10,10 @@ The game utilizes an external software known as WWise for audio implementation. 
   * 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4960123-5eb3-43ab-a4b7-82265bf05efd)
 
-# WWise Project
+# WWise Project - Custom Music
 -------------------------------
 
 The WWise Project is located in Releases: https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases 
-
-(**Inside zip you can also find a "Mia VO Example Project**." Please do not use this project; the directory is only for previewing Mia Character Voice Overs.)
 
 Double-click on `TheKarters_WwiseProject`, and the WWise project should launch.
 
