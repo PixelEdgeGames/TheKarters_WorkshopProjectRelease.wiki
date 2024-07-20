@@ -10,7 +10,7 @@ The game utilizes an external software known as WWise for audio implementation. 
   * 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4960123-5eb3-43ab-a4b7-82265bf05efd)
 
-# WWise Project
+# WWise Project - Custom Voice Over
 -------------------------------
 
 The WWise Project is located in Releases: https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/releases 
