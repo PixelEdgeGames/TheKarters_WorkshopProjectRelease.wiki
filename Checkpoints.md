@@ -27,3 +27,10 @@ Ensure checkpoint is oriented toward driving direction (you can see arrow pointi
 ---
 
 And that is all. Debug meshes will hide by default.
+
+# Time Difference Triggers
+
+This feature was requested by the community. Checkpoints in 4th object will not work - they are used only to show time difference in Time Trials like checkpoints.
+
+![image](https://github.com/user-attachments/assets/7a33cb0f-1238-44be-8f9e-936a6261365e)
+
