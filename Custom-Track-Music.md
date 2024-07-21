@@ -52,6 +52,7 @@ You should see your music like below.
 -------------------------------
 
 After importing the music file, we need to set the Exit Cue marker. This will determine when the music should loop/end or move to the next one. Click on the category and look for the red line that we will drag to the end of our music file.
+(you can find the window inside  Views/Editors/Music Editor )
 
 ![image](https://github.com/user-attachments/assets/3db67653-4319-46e3-be4b-e64b6a0da367)
 
