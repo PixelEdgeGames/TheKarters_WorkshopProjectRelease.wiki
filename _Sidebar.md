@@ -30,6 +30,7 @@
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 - [✅ Checkpoints & Time Diff Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
 - [🔊 Custom Music](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Track-Music)
+- [🔥 Optimization](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Optimizations)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
