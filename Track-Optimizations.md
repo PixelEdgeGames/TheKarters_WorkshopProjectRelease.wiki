@@ -8,7 +8,7 @@ A new window will appear where you can see all textures used in the scene. You c
 
 ![image](https://github.com/user-attachments/assets/0301ffac-5c90-4a02-85ae-b19ad1d4d575)
 
-In the inspector, you can see all selected textures and you can change the max size to a lower value.
+In the inspector, you can see all selected textures and you can change the max size to a lower value. 1024 is good for most cases but you can go even lower for small elements in the scene. It is also good idea to keep albedo(diffuse) textures higher resolution and scale down other textures like Normal/Specular and especially Emission textures.
 
 ![image](https://github.com/user-attachments/assets/bca88a16-e901-4478-b988-de0f23da2e38)
 ![image](https://github.com/user-attachments/assets/bf232a2a-3c33-4746-92fb-882bf90f29ac)
