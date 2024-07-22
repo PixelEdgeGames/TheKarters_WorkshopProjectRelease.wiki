@@ -71,15 +71,13 @@ Music Range should not include parts you don't want to hear (the entire music fi
 
 ![image](https://github.com/user-attachments/assets/e90af60f-a184-41af-a2a2-83200c6094ac)
 
-2. Exit Cue
+2. Smooth transition for not perfectly aligned intro-loop music
 
-Exit Cue can be used to make the intro music (before the loop) and the loop music slightly overlap. Just move the Exit Cue a little before the end of the intro.
+Exit Cue on Intro Music can be used to make the intro music and the loop music slightly overlap. Just move the Intro Music Exit Cue a little before the end.
 
 ![image](https://github.com/user-attachments/assets/a7d0ffcc-df0f-467e-94e8-fcac0feb554b)
 
-3. Set Volume Curve
-
-Set Volume Curve to smoothly silence the intro, making the transition even smoother. (drag the small dot on the top right corner)
+Set Intro Music Volume Curve Ending to smoothly silence the intro, making the transition even smoother. (drag the small dot on the top right corner)
 
 ![image](https://github.com/user-attachments/assets/f775b1ed-9929-42b7-b49b-08a264160dce)
 
