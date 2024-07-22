@@ -31,6 +31,8 @@ Navigate to `Window -> Rendering -> Light Explorer` to see all lights in the sce
 
 Ensure only one light has shadows enabled. This has a huge impact on performance, so it is very important.
 
+![image](https://github.com/user-attachments/assets/bf961bf1-fe9e-49fd-94b5-40d0314a2c55)
+
 # Performance FPS - Static Batching
 
 All non-moving objects should be marked as Static to enable batched rendering for objects that use the same meshes. Select the object and press `Static` in the top right corner of the inspector. You can choose the option to make all child objects static as well.
