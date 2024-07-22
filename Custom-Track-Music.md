@@ -62,6 +62,16 @@ Move the exit cue to the end of the file graph.
 
 If you have Intro and Outro music, please ensure to set Exit Cues on these categories as well.
 
+# Exit Cue, Music Range, Volume Ease Tips
+-----------------
+
+1. Music Range should not have parts that you don't want to hear (whole music file will be played). You can remove start/end of the music clip by dragging bottom right corner.
+![image](https://github.com/user-attachments/assets/e90af60f-a184-41af-a2a2-83200c6094ac)
+2. Exit Cue can be used to make intro music (before loop) and loop music slightly overlap. Just Move Exit Cue a little before end of intro.
+![image](https://github.com/user-attachments/assets/a7d0ffcc-df0f-467e-94e8-fcac0feb554b)
+3. Set Volume Curve to make intro smoothly silent to make transition even more smooth. (drag small dot on top right corner)
+![image](https://github.com/user-attachments/assets/f775b1ed-9929-42b7-b49b-08a264160dce)
+
 # Multiple Loop Alternatives (not required)
 -------------------
 
