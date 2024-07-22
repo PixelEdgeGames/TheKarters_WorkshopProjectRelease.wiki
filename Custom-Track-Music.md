@@ -71,7 +71,7 @@ Music Range should not include parts you don't want to hear (the entire music fi
 
 ![image](https://github.com/user-attachments/assets/e90af60f-a184-41af-a2a2-83200c6094ac)
 
-2. Smooth transition for not perfectly aligned intro-loop music
+2. Smooth transition **for not perfectly aligned intro-loop music**
 
 Exit Cue on Intro Music can be used to make the intro music and the loop music slightly overlap. Just move the Intro Music Exit Cue a little before the end.
 
