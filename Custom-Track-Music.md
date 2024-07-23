@@ -20,9 +20,9 @@ Double-click on `TheKarters_WwiseProject`, and the WWise project should launch.
 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/c72b3caa-e8b8-4fdc-829a-a644c9bf4d88)
 
-Make sure you have selected Layouts->Designer.
+Make sure you have selected Layouts->Music Editor.
 
-![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/9c642d38-bfef-4ce6-8f55-763f7d7f30ef)
+![image](https://github.com/user-attachments/assets/bb57022d-5d71-4138-af2e-9fa228454ad8)
 
 # Music Import
 -------------------------------
