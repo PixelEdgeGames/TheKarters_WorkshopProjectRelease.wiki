@@ -53,13 +53,18 @@ You should see your music like below.
 
 You can change Music volume using Volume Slider. In the screen below double click on Music and you will have an option to change volume for your music. 
 
-![image](https://github.com/user-attachments/assets/2933bc86-a0c5-4fea-b34d-2054681134ff)
+![image](https://github.com/user-attachments/assets/83d13713-9e38-49d8-aa56-43bb0f8e8cff)
+
 
 # Set Music Exit Cue
 -------------------------------
 
-After importing the music file, we need to set the Exit Cue marker. This will determine when the music should loop/end or move to the next one. Click on the category and look for the red line that we will drag to the end of our music file.
-(you can find the window inside  Views/Editors/Music Editor )
+After importing the music file, we need to set the Exit Cue marker. This will determine when the music should loop/end or move to the next one. 
+Open the window inside  Views/Editors/Music Editor
+
+![image](https://github.com/user-attachments/assets/a44fb6c6-099e-4cef-af42-a6221d2cd9b8)
+
+Click on the category and look for the red line that we will drag to the end of our music file.
 
 ![image](https://github.com/user-attachments/assets/3db67653-4319-46e3-be4b-e64b6a0da367)
 
