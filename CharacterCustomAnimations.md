@@ -54,6 +54,131 @@ Next, make sure the "Puppet Mode" switch is off. This will disable all dependenc
 
 To be sure, after switching the above switch to "OFF" press "I" to save its state in the current animation. From this point on you can animate your character using the "Puppet Rig" in exactly the same way you would do it with the "Animation Rig".
 
+# Rules and requirements for specific types of animations
+-----------------
+
+In The Karters, animations are divided into several categories. Each of these categories has different, specific requirements for the construction of animations, but also limitations that must be kept in mind. Below you will find step-by-step instructions that will explain the rules behind each of the animations available in the game.
+
+## 1. Regular animations
+
+The first type of animation is the basic animation. They don't have any specific, difficult requirements, and are the easiest to explain. The best example of this category is the Driving_idle animation - probably the most cliched action of all available in the game.
+All animations of this type are looped, so the first and last frames must always be exactly the same. Since The Karters is a racing game, the default pose of the character is a seated pose in the kart. This pose should be at the beginning and end of every animation of this category. In the rest of this document, this pose will be called `Default_driving_pose`.
+
+![obraz](https://github.com/user-attachments/assets/df3fe45d-23e0-4a2c-af44-2f968078dc7c)
+
+There are no strict, technical requirements for the length of animations in this category. However, it is worth considering the context of each action being created. For example, although an overtaking animation can theoretically last 5 seconds, in practice maybe it will be better to make it shorter so as not to disrupt the pace of the game's action ;)
+
+## 2. Steering animations
+
+The next type of action is steering animations. Unlike regular animations, these are governed by strictly defined rules. First of all - you can't change their length, because the frame number is strictly related to the reaction of the character in the game. Let's take the `Turning_left_right` animation as an example.
+
+![obraz](https://github.com/user-attachments/assets/37c71472-47c7-4fd5-ba92-482696e73598)
+
+The name itself indicates a certain structure of this animation, suggesting that the first frames are responsible for the character's pose during a maximum turn to the left, and the last ones - for the pose of a maximum turn to the right. And that's exactly what it is. Middle frame no. 5 is the default pose of the character sitting in the kart – `Default_driving_pose`, mentioned earlier. From this point, going towards frame 0 defines the pose of the character when turning left, where frame 0 is the extreme pose during the maximum left turn. Similarly, going the other way, frame 10 defines the maximum lean of the character when turning right.
+
+![obraz](https://github.com/user-attachments/assets/08b1d85f-e574-4df5-8d34-9830a886169d)
+![obraz](https://github.com/user-attachments/assets/1a9cee9e-9364-468e-8315-6612c4577c8b)
+
+Exactly the same rules apply to the `Drift_left_right` and `Reverse_turning_left_right` animations.
+
+A slightly different animation from the rest in this category is called `Transition_to_reverse`. As the name suggests, it acts as a transition between the `Driving_idle` and `Reverse_idle` animations. In this case, the first frame of the animation is the `Default_driving_pose`. The last frame is the character's default pose when reversing. The same pose should be the first and last frame of the `Reverse_idle` animation.
+
+![obraz](https://github.com/user-attachments/assets/3fde98b1-e64f-49df-888e-a7a4da389d42)
+
+## 3. Items-related animations
+
+Items animations are probably the most complicated category of all of the groups. Almost every animation for a given weapon follows slightly different rules and guidelines. In addition, this group of animations is divided into separate animations for the character and separate animations for the item.
+If a given animation has a counterpart for both a character and an item, both animations must have exactly the same number of frames.
+
+### Items-related animations – Character
+
+Almost every weapon has 4 character animations assigned to it - catch, idle, shot and ThrowAway. Their names speak for themselves in terms of function, but technically they are different from each other. Therefore, when creating each of them, different principles must be kept in mind.
+
+**Held weapons**
+
+The following instructions apply to items: Hammer, Bazooka, Shotgun, PoisonGun, MiniGun, SpawnButton, PortalGun, TeslaGun.
+The bazooka animation set will be used as an example in this case.
+
+* Bazooka_catch - all item catching animations start with `Default_driving_pose`. The last frame of this animation is the pose of holding the item. From now on we will call it `Item_holding_pose`. In this animation the character and the item are not connected in any way.
+* Bazooka_idle - similar to regular Idle, this animation should start and end in exactly the same pose. In this case, however, the starting and ending frames of the animation are `Item_holding_pose`. In this animation, the weapon should be parented to the character whole time.
+* Bazooka_shot - starts and ends with the `Item_holding_pose` frame. The weapon should be parented to the character's hand throughout the whole animation.
+* Bazooka_ThrowAway - in a way it's a reverse version of the Bazooka_catch animation. It starts with the `Item_holding_pose` and ends with the `Default_driving_pose`. Similar to `Bazooka_catch`, the item and character should not be connected to each other in any way throughout the animation.
+
+**Mounted weapons**
+
+The following instructions apply to items: Boost, Shield, TeslaShield, HomingMissile.
+The boost animation set will be used as an example in this case.
+
+* Boost_catch – starts and ends in `Default_driving_pose`. In this animation item should not be parented to the character model.
+* Boost_ThrowAway – the same as catching animation. Starts and ends in `Default_driving_pose`. Character and item models are not parented to each other.
+
+### Items-related animations – Items
+
+Most (but not all) character animations have a corresponding weapon/item animation. Animations for item objects are marked with the prefix `Item_` at the beginning of the name. This way they can be distinguished from animations intended for characters.
+
+**Held weapons**
+
+The following instructions apply to items: Hammer, Bazooka, Shotgun, PoisonGun, MiniGun, SpawnButton, PortalGun, TeslaGun.
+The bazooka animation set will be used as an example in this case.
+
+* Item_Bazooka_catch - there is no rule as to how this animation should start, so it is completely up to you. In the example animations, objects "appear" next to the character, but they can also fall from the sky, be pulled out of a hat, etc. So the beginning of this animation depends entirely on your idea. The end of the animation is important though - in the last frame the item must be in the `Item_holding_pose` position. In this animation the character and weapon model are not parented to each other in any way.
+* Item_bazooka_default - this action is only one frame long, so it's more a pose more than an animation, but finding that pose can be quite tricky. Basically `Item_Bazooka_default` is the default, global position of the weapon model, relative to the character, when it is in `Default_driving_pose`. First, set your character's active animation to `Bazooka_catch`. On the weapon model, set the active animation to `Item_Bazooka_catch`. Both animations should be exactly the same length. Set the active frame to the last frame of the previously selected animations. In the case of the sample animations, this is frame 40. Now your character and weapon should be in the weapon holding pose, which we called `Item_holding_pose` earlier. With this pose active, select the weapon model skeleton, then parent it to the character's hand. With the default skeleton, weapons are parented to the Hand R bone. On the weapon model skeleton, set (or create) the active animation to `Item_Bazooka_default`. Then set the active animation frame to 0. This will cause your character to position itself in the `Default_driving_pose`. Now, select your weapon skeleton again, press alt+P, and select "Clear and Keep Transformation". This will make the weapon model separate from the character, but still remain in the position it was in before. With your weapon skeleton selected, press "I" to save the active weapon pose to the Item_Bazooka_default animation. Congratulations, you have found the global weapon position relative to the default character pose!
+* Item_Bazooka_idle - if you want to edit or create this animation keep in mind that when it plays in game, the weapon is parented to the character at all times. Therefore, when creating it, it is best if you first parent your weapon model to your character's hand. In the case of the example character, all weapons are parented to the Hand R bone. The idle animation, similarly to the character animation, is looped, so it should start and end in `Item_holding_pose`.
+* Item_Bazooka_shot - as with idle, the weapon is constantly paired to the character's hand while this animation is playing. It should also start and end in `Item_holding_pose`.
+* Item_Bazooka_ThrowAway - an inverted version of the catch animation, following similar principles. The weapon and character are not parented to each other. The beginning of the animation is `Item_holding_pose`, and the end - in the case of weapons -  is completely up to you. In the case of the example animations, the thrown item simply disappears. Just remember that the character and item animations should be the same length.
+
+**Mounted weapons**
+
+The following instructions apply to items: Boost, Shield, TeslaShield, HomingMissile.
+The boost animation set will be used as an example in this case.
+
+* Item_Boost_catch - this animation, like all other catch animations for items, has no rule as to how it should start. Regardless of what the animation will look like, it is important that it must end with a pose, which from now on we will call `Mounted_item_pose`. In short, this means that the item is placed on the back platform of the kart. In this animation, the character and the weapon are not parented to each other.
+* Item_Boost_default - as with held weapons, it's basically a pose, not an animation. It only has one frame. The item should be in the `Mounted_item_pose` position mentioned earlier.
+* Item_Boost_idle - this animation can be as long as you want. Please note that it will play in place, however, and the item should be placed on the rear platform of the vehicle at all times.
+* Item_Boost_ThrowAway - the first frame of this action is `Mounted_item_pose`. However, there is no rule as to how this animation should end. In the example animations, the character turns and throws the mounted item from the platform, which disappears as it flies away. It is important that the animation of the character and item have the same length, the rest is up to you.
+
+## 4. Weapons targeting
+
+The last category is weapons targeting. It is divided into 2 groups, each with 6 animations. This category, however, is very technical and follows very strict rules, so there is quite little margin of freedom in these animations. The groups mentioned are **WeaponSmall** and **WeaponBig**. They both follow exactly the same set of rules, but they differ in their application. For clarity, below are lists of weapons belonging to each group.
+
+WeaponBig: Bazooka, Minigun
+WeaponSmall: Shotgun, PoisonGun, PortalGun, TeslaGun
+
+Each weapon in a given group should have exactly the same `Item_holding_pose`, otherwise targeting system won’t work properly. In the example set of animations, weapons from the **WeaponBig** group are held on the shoulder, and weapons from the **WeaponSmall** group are held in the arm stretched forward in front of the character.
+
+Shotgun from the **WeaponSmall** group will be used as an example.
+
+We'll start with the `WeaponSmall_pose_(0)` animation. First, let's discuss the names of the animations in this category. As I already mentioned, the animations are divided into 2 groups depending on the weapons they should fit. This is what the first part of the name indicates. However, at the end there is a number entered in brackets. It represents the angle at which the character is aiming up or down in each of these animations. For example, `WeaponSmall_pose_(20up)` is responsible for aiming at an angle of 20 degrees up, and `WeaponSmall_pose_(50down)` - at an angle of 50 degrees down.
+
+[screenshot/s]
+
+Each of these shots has exactly 5 frames, from 0 to 4. In the case of the `WeaponSmall_pose_(0)` animation, the middle frame number 2 is the Item_holding_pose discussed earlier. This means that in the middle frame the character should aim directly ahead, without any upward or sideward offset. Perfectly ahead.
+
+![obraz](https://github.com/user-attachments/assets/408f686c-6b7b-450b-90d7-1e531c1bb4b0)
+
+Similar to the turning animation, the leftmost frame (0 in this case) represents a character aiming a perfect 90 degrees to the left, and the far right (4 in this case) a character aiming a perfect 90 degrees to the right. Similarly, the frames between these extreme poses and frame number 2 should represent aiming at a perfect 45-degree angle. So frame number 1 - aiming at 45 degrees to the left, and frame number 3 - aiming at 45 degrees to the right. Remember that there cannot be any upward or downward offset in any of these poses. The weapon should stay on the same plane in all frames.
+
+![obraz](https://github.com/user-attachments/assets/85def157-37ab-46f9-a364-282401827aec)
+
+Once you have successfully defined all 5 poses, the last thing left to do is to change the form of frame interpolation. With the `WeaponSmall_pose_(0)` animation active, go to the Graph Editor. Select all your frames and then press "T".
+
+![obraz](https://github.com/user-attachments/assets/59cb6dd5-d355-4125-9f9e-21e51875c475)
+![obraz](https://github.com/user-attachments/assets/26e6c646-94ef-4f10-8b22-74c4ae012a38)
+
+A window for selecting the frame interpolation method will appear. Select "Linear". Thanks to this, all intermediate forms of defined poses will be exactly what we need in aiming animations.
+
+Congratulations, you've created your first set of weapons aiming poses!
+
+All the rest of aiming/targeting poses are created in exactly the same way, but as an example I will briefly discuss `WeaponsSmall_pose_(20up)`. Similarly to the previous example, we will start from frame number 2. The character should aim perfectly forward, with the difference that this time with an offset of 20 degrees up.
+
+The same applies to extreme frames 0 and 4, but also to the poses between them. At frame 0 the character should aim perfectly at 90 degrees to the left, but in the case of the `WeaponSmall_pose_(20up)` animation we add an offset of 20 degrees up. Similarly, frame 4 is aimed at 90 degrees to the right, with an additional offset of 20 degrees up.
+
+![obraz](https://github.com/user-attachments/assets/05eef789-b5c0-4ecc-9fb4-97ef0ea44f9a)
+
+The same rules apply to all other animations. For example, in the `WeaponSmall_pose_(50down)` animation, the character in frame 2 is aiming perfectly forward, but 50 degrees down. In frame 0 at a perfect 90 degree angle to the left, but with an additional offset of 50 degrees down. And so on.
+
+![obraz](https://github.com/user-attachments/assets/2cba280e-9d3e-4245-98ae-96fd409e9ce6)
+
 # Custom Animations - Unity
 -----------------
 
