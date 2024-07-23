@@ -51,9 +51,9 @@ You should see your music like below.
 # Music Volume
 ------------
 
-You can change Music volume using Volume Slider. In the screen below double click on Music and you will have an option to change volume for your music. 
+You can change lower Music volume using Volume Slider or increase the volume using Gain slider. In the screen below double click on Music and you will have an option to change volume & gain for your music. 
 
-![image](https://github.com/user-attachments/assets/83d13713-9e38-49d8-aa56-43bb0f8e8cff)
+![image](https://github.com/user-attachments/assets/65cfb5f9-93d4-4ca9-a61b-76c9a27fe9d8)
 
 
 # Set Music Exit Cue
