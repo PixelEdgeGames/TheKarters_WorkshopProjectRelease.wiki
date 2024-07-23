@@ -48,6 +48,13 @@ You should see your music like below.
 
 ![image](https://github.com/user-attachments/assets/0bcee9f7-d001-45d8-a14b-c99334810a73)
 
+# Music Volume
+------------
+
+You can change Music volume using Volume Slider. In the screen below double click on Music and you will have an option to change volume for your music. 
+
+![image](https://github.com/user-attachments/assets/2933bc86-a0c5-4fea-b34d-2054681134ff)
+
 # Set Music Exit Cue
 -------------------------------
 
