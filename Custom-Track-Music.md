@@ -62,7 +62,7 @@ You can change Music volume using Volume Slider. In the screen below double clic
 After importing the music file, we need to set the Exit Cue marker. This will determine when the music should loop/end or move to the next one. 
 Open the window inside  Views/Editors/Music Editor
 
-![image](https://github.com/user-attachments/assets/a44fb6c6-099e-4cef-af42-a6221d2cd9b8)
+![image](https://github.com/user-attachments/assets/f4e36ed0-1fdf-4a8d-bd9d-4feb5990c5f9)
 
 Click on the category and look for the red line that we will drag to the end of our music file.
 
