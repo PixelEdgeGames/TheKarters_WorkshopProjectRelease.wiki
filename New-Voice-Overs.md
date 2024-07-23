@@ -196,9 +196,9 @@ In terms of items, we have common SFX for catching items, but there are also cus
 
 # Voice Over Volume
 
-You can change VO volume globally or per category/sfx using Volume Slider. In the screen below double click on VO and you will have an option to change global VO volume for your character. You can do the same for sub-categories or sfx
+You can DECREASEVO volume globally or per category/sfx using Volume Slider or you can increase Volume using Gain Slider. In the screen below double click on VO and you will have an option to decrease global VO volume for your character or increase using Gain slider. You can do the same for sub-categories or sfx
 
-![image](https://github.com/user-attachments/assets/2933bc86-a0c5-4fea-b34d-2054681134ff)
+![image](https://github.com/user-attachments/assets/0fde6666-44ce-438c-b398-bdb934fd2af6)
 
 # Generating SoundBank Package for the game
 -------------------------------
