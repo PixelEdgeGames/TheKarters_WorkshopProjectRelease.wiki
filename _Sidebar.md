@@ -29,6 +29,7 @@
 - [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 - [✅ Checkpoints & Time Diff Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
+- [🌫️ Offroad Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types)
 - [🔊 Custom Music](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Track-Music)
 - [🔥 Optimization](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Optimizations)
 
