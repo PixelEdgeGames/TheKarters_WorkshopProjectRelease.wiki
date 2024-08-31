@@ -4,7 +4,7 @@ This documentation will be updated in the next few days. The information below p
 
 ## Table of Contents
 - [Example Scene - Mod & Playground](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/example-scene---mod--playground)
-- [Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/_edit#ground-types)
+- [Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/ground-types)
 - [Hazards - Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/_edit#hazards---triggers)
   - [Trigger Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#trigger-types)
   - [Trigger Settings](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#trigger-settings-per-type)
