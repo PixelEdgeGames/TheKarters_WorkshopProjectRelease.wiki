@@ -1,4 +1,4 @@
-# WIP - Documentation not final
+# Documentation Work in Progress
 
 This documentation will be updated in the next few days. The information below provides core details to help you use new tools before the complete documentation on Ground Types and hazards is available.
 
