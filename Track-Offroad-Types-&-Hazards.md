@@ -3,9 +3,9 @@
 This documentation will be updated in the next few days. The information below provides core details to help you use new tools before the complete documentation on Ground Types and hazards is available.
 
 ## Table of Contents
-- [Example Scene - Mod & Playground](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#example-scene---mod--playground)
-- [Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#ground-types)
-- [Hazards - Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#hazards---triggers)
+- [Example Scene - Mod & Playground](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/_edit#example-scene---mod--playground)
+- [Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/_edit#ground-types)
+- [Hazards - Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards/_edit#hazards---triggers)
   - [Trigger Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#trigger-types)
   - [Trigger Settings](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#trigger-settings-per-type)
   - [Trigger Command Behavior](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-Hazards/_edit#trigger-command-behavior)
