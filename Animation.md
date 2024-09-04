@@ -10,7 +10,7 @@ To start creating animations, open the Animation Window:
 
 For a step-by-step guide on making animations, check out the YouTube tutorial below. This video also explains how to create animations that move at a constant speed while looping by setting the animation curve to linear.
 
-[Watch the YouTube Video Tutorial](https://www.youtube.com/watch?v=JVFg9g4f-ME)  
+[Watch the YouTube Video Tutorial by KetraGames](https://www.youtube.com/watch?v=JVFg9g4f-ME)  
 [![image](https://github.com/user-attachments/assets/4bdf9519-ce9b-42c4-8760-6b45e9aa528a)](https://www.youtube.com/watch?v=JVFg9g4f-ME)
 
 **Tip:** You can create multiple animations for a single object and switch between them using the Trigger Command system. This allows you to have various animations play under different conditions.
