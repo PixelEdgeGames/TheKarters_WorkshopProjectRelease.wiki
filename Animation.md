@@ -56,7 +56,7 @@ Click on the event in the Inspector and choose the 'TK2_RunAnimationEventID' fun
 ![Select Event Function](https://github.com/user-attachments/assets/b954424e-4861-492d-8c78-795f5b118cab)
 (feel free to move this event on timeline for best position).
 
-### Trigger - Animator Command
+# Trigger - Animator Command
 
 You can control and trigger different animations using the Trigger Command Behavior. The trigger has a special command designed for playing animations. 
 
