@@ -118,9 +118,9 @@ This way, switching (playing) between open and closed animations will be seamles
 
 You can control how fast the animation transitions from one state to another by adjusting the animation clip length:
 
-- **Instant Transition:** A transition length of 0.005 means the object will switch states almost instantly.
+- **Instant Transition:** A transition length of 0.1 means the object will switch states almost instantly.
 
-- **Short Transition:** If you set the transition length to 0.3 , it will take 0.5 seconds for the animation to switch states, creating a smooth transition.
+- **Short Transition:** If you set the transition length to 1.0 , it will take 0.5 seconds for the animation to switch states, creating a smooth transition.
   
 - **Slow Transition:** Setting the transition to 5 seconds will cause the platform to open very slowly, creating a different effect.
 
