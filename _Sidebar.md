@@ -34,10 +34,10 @@
 
 **⭐ Tracks Modding - Hazards**
 - [🌫️ Hazards Intro & Examples](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/hazards-intro)
-- [🌫️ Offroad](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
-- [🌫️ Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
+- [🌫️ Offroad & Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
+- [🌫️ Triggers & Actions](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
 - [🌫️ Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
-- [🌫️ Extra](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Hazard-Extra)
+- [🌫️ Extra Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Hazard-Extra)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
