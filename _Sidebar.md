@@ -29,13 +29,15 @@
 - [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 - [✅ Checkpoints & Time Diff Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
-- [🌫️ Offroad & Triggers & Hazards](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Offroad-Types-&-Hazards)
-- [🌫️ Offroad & Examples (Hazards) ](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
-- [🌫️ Triggers(Hazards)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
-- [🌫️ Animations (Hazards)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
-- [🌫️ Extra (Hazards)](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Hazard-Extra)
 - [🔊 Custom Music](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Track-Music)
 - [🔥 Optimization](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Optimizations)
+
+**⭐ Tracks Modding - Hazards**
+- [🌫️ Intro & Examples](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/hazards-intro)
+- [🌫️ Offroad](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
+- [🌫️ Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
+- [🌫️ Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
+- [🌫️ Extra](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Hazard-Extra)
 
 **🔨 Publishing**
 - [📦 Package Generation](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Generate)
