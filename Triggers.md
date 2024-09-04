@@ -75,9 +75,13 @@ There are multiple types of commands. One of the most powerful is the PlayerLogi
 
 ![image](https://github.com/user-attachments/assets/660e0ac0-4635-4593-85db-a7c7252f480a)
 
-Another one is Command dedicated to managing Animations
+Animations Command - dedicated to managing Animations
 
 ![image](https://github.com/user-attachments/assets/67cdd9a3-dbfc-4d48-b002-cf581c2298e5)
+
+Custom Commands - You can use UnityEvents to perform any action not currently supported by the tools (for example, calling function from Timeline object). To add an event, click the '+' button and assign a game object to see the available actions.
+
+![image](https://github.com/user-attachments/assets/891db3fc-e955-4f6b-8d36-2e856e33f25e)
 
 ## Configure Trigger & Command Settings
 
