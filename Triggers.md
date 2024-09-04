@@ -81,7 +81,7 @@ Animations Command - dedicated to managing Animations
 
 Custom Commands - You can use UnityEvents to perform any action not currently supported by the tools (for example, calling function from Timeline object). To add an event, click the '+' button and assign a game object to see the available actions.
 
-![image](https://github.com/user-attachments/assets/891db3fc-e955-4f6b-8d36-2e856e33f25e)
+![image](https://github.com/user-attachments/assets/661fbb6a-665d-43af-8c85-719321435986)
 
 ## Configure Trigger & Command Settings
 
