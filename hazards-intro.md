@@ -15,7 +15,7 @@ Read more in the following sections
 
 [🌫️ Offroad & Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
 
-[🌫️ Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
+[🌫️ Triggers & Actions](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
 
 [🌫️ Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
 
