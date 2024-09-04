@@ -33,7 +33,7 @@
 - [🔥 Optimization](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Optimizations)
 
 **⭐ Tracks Modding - Hazards**
-- [🌫️ Intro & Examples](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/hazards-intro)
+- [🌫️ Hazards Intro & Examples](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/hazards-intro)
 - [🌫️ Offroad](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
 - [🌫️ Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
 - [🌫️ Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
