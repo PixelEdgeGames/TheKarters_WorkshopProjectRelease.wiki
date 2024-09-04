@@ -13,7 +13,7 @@ Adding hazards to custom tracks is extremely simple and fun! No coding required.
 
 Read more in the following sections
 
-[🌫️ Offroad](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
+[🌫️ Offroad & Ground Types](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Offroad)
 
 [🌫️ Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Triggers)
 
