@@ -134,10 +134,6 @@ In the project, you can find several helper classes to assist you in creating in
 
 ### Animation Support
 
-**IMPORTANT**: Add the Animation to the parent object that you want to animate.
-
-![image](https://github.com/user-attachments/assets/41f96aec-9d20-4f39-93bf-6674a9542a05)
-
 Open the Animation Window.
 
 ![image](https://github.com/user-attachments/assets/e4c371a4-8fe1-41d9-a591-cb10e6fdfee7)
@@ -147,25 +143,39 @@ Use "Create Clip" and save the clip file in one of the directories.
 
 ![image](https://github.com/user-attachments/assets/cb78682e-443e-4563-9766-7e325f941a51)
 
-You can press record to create an animation clip. Please refer to YouTube Animation Clip tutorials to learn how to make animations.
+Please refer to YouTube Animation Clip tutorials to learn how to make animations. You can create multiple animations for single object and play different animations using Trigger Command system.
 
-![image](https://github.com/user-attachments/assets/47a64234-6a5c-4e82-8183-cb9fd898c3f7)
+[Youtube Video](https://www.youtube.com/watch?v=JVFg9g4f-ME)
+[![image](https://github.com/user-attachments/assets/1122fa40-8373-4476-aef0-3b9177003822)](https://www.youtube.com/watch?v=JVFg9g4f-ME)
 
 ### Sync Animation to Race Restart
 
-Add the `PTK_RaceRestart_AutoPlayAnimationAndSync` script if you want to play a specific animation on race restart.
+Add the `PTK_RaceRestart_AnimationSync.cs` script. You can choose to play specific Animation Clip on RaceRestart event or play specific BlendTree (use blend tree name)
 
-![image](https://github.com/user-attachments/assets/519ecea0-f32e-43ab-a78e-f3480bb4b12e)
+![image](https://github.com/user-attachments/assets/985d220c-e80a-4b84-b7cd-4370b90ba5d4)
 
-Or add the `PTK_RaceRestart_AnimationResetUsingSingleFrameData` script if you don't want to play an animation, but just want to use data from the first/last frame to reset states.
+### Wrap Mode - Once / Looped
 
-![image](https://github.com/user-attachments/assets/766bb73e-ba04-426e-b478-c59d92804aa6)
+You can set if the animation should be looped or not via AnimationClip Settings. 
+Select Clip and check/uncheck Loop Time to change wrap mode
 
-### Animation Clip - Events at Specific Frame Number (`PTK_AnimationEventsHelper.cs`)
+![image](https://github.com/user-attachments/assets/fe499acb-e252-43dd-b8ef-9309406aabd2)
+ 
+### Trigger - Animator Command
 
-This script allows you to trigger specific logic/events at a target animation frame. It's useful if you want to play a particle effect or disable an object at a specific animation time. Just add this script to the object with the animation.
+Trigger has aspecial command dedicated to playing animation. Add Animator Command and add new Animator. 
+Each command can manage multiple objects with Animator.
 
-![image](https://github.com/user-attachments/assets/dd53d63d-15ae-42bc-90d2-933038147a51)
+![image](https://github.com/user-attachments/assets/c86df550-a5a1-4740-b208-9d247c47d12d)
+Assign Animator Object
+
+![image](https://github.com/user-attachments/assets/d8deda29-7dde-49ee-8861-47746a28f07f)
+
+Now you can add action that you want to trigger on that animator.
+
+![image](https://github.com/user-attachments/assets/289a02ff-da17-4f59-af01-1cec1395ec47)
+![image](https://github.com/user-attachments/assets/129b323f-c732-44e2-8ce3-8aba0c1be6f7)
+
 
 ### Procedural Animation 
 (`PTK_ProceduralAnimSynced.cs`) - Local Position & Local Rotation
