@@ -1,13 +1,6 @@
 # Intro
 Adding hazards to custom tracks is extremely simple and fun! No coding required. :)
 
-# Example Scene - Mod & Playground
-
-Check out the example scene to get an idea of some of the supported logic.  
-This scene will be updated regularly with new effects and examples.
-
-![image](https://github.com/user-attachments/assets/a764065b-fe4e-442e-8f9e-7516f54b80cb)
-
 # Supported Features
 * **Different Offroad Types & Effects**: Includes dirt, ice, boost ground, damage ground, heal ground, and more.
 * **Triggers**: These objects allow different commands to run based on conditions such as player/bullet collisions, game events, player events, or game conditions like race time.
@@ -27,3 +20,11 @@ Read more in the following sections
 [🌫️ Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation)
 
 [🌫️ Extra](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Hazard-Extra)
+
+# Example Scene - Mod & Playground
+
+Check out the example scene to get an idea of some of the supported logic.  
+This scene will be updated regularly with new effects and examples.
+
+![image](https://github.com/user-attachments/assets/a764065b-fe4e-442e-8f9e-7516f54b80cb)
+
