@@ -65,9 +65,13 @@ Select the CommandsBehavior object to add/edit commands.
 
 ![image](https://github.com/user-attachments/assets/5575fd14-30e8-471c-9bc7-8e4a6ba37568)
 
-There are multiple types of commands. One of the most powerful is the PlayerLogicEffects command. More effects for this category are coming next week.
+There are multiple types of commands. One of the most powerful is the PlayerLogicEffects command.
 
 ![image](https://github.com/user-attachments/assets/660e0ac0-4635-4593-85db-a7c7252f480a)
+
+Another one is Command dedicated to managing Animations
+
+![image](https://github.com/user-attachments/assets/67cdd9a3-dbfc-4d48-b002-cf581c2298e5)
 
 ## Configure Trigger & Command Settings
 
