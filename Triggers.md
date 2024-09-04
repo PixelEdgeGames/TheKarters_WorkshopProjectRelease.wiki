@@ -5,11 +5,14 @@ ModTriggers are the core of the hazards system functionality. They are designed 
 Creating a hazard is straightforward—you just need to drag the ModTrigger prefab into the scene.
 
 ModTrigger Contains:
-### 1. Trigger - Set the trigger settings for when it should be activated
-### 2. Command Behaviour - Choose which command/action ModTrigger should execute upon activation.  
-### 3. Settings when the trigger should invoke commands and in which order
 
-Of course, you can use multiple triggers and command behaviours to create more complex scenarios and configurations:)
+**1. Trigger** - Set the trigger settings for when it should be activated
+
+**2. Command Behaviour** - Choose which command/action ModTrigger should execute upon activation.  
+
+**3. Settings** - when the trigger should invoke commands and in which order
+
+Of course, you can use multiple triggers and command behaviors to create more complex scenarios and configurations:)
 
 ![image](https://github.com/user-attachments/assets/08a4e58f-e974-4241-9ae2-0f8970a8a4f6)
 
