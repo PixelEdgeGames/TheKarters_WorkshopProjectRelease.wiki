@@ -17,6 +17,8 @@ For a step-by-step guide on making animations, check out the YouTube tutorial be
 
 ![Trigger Command System](https://github.com/user-attachments/assets/7d671535-b58c-4fb8-ad31-3c342ccc2807)
 
+Also Read More about Normal (looped animations) and [State-Animations](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Animation#state-animations---example-door-openclosed-jumpplatform-updown)
+
 # Sync Animation to Race Restart
 
 To sync an animation with the Race Restart event, add the `PTK_RaceRestart_AnimationSync.cs` script to the game object that has the Animator component. The Animator component is automatically created when you make your first animation clip.
