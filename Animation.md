@@ -79,7 +79,8 @@ Most of the time, you will use `PlayAnimClip` to play a different animation or `
 ![Animator Action](https://github.com/user-attachments/assets/129b323f-c732-44e2-8ce3-8aba0c1be6f7)
 
 
-# State Animations - Example: Door Open/Closed, JumpPlatform Up/Down
+# State Animations
+### State Anim Example: Door Open/Closed, JumpPlatform Up/Down
 
 State animations are crucial for elements like gates, jump pads, and similar objects that don't have animations, they just need to move between different states, like "open" and "closed". 
 
