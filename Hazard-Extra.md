@@ -44,7 +44,7 @@ Events can be activated when any follower moves through the point, or you can sp
 
 ### Unity Events
 
-Trigger Commands, `PTK_AnimationEventsHelper`, and `SplineEvents` all support UnityEvents. You can use UnityEvents to perform any action not currently supported by the tools (for example, calling `.SetTrigger()` on an Animator object). To add an event, click the '+' button and assign a game object to see the available actions.
+Trigger Commands, `PTK_AnimationEventsHelper`, `SplineEvents` and 'Trigger Animator Commands (inside trigger)' all support UnityEvents. You can use UnityEvents to perform any action not currently supported by the tools (for example, calling `.SetTrigger()` on an Animator object). To add an event, click the '+' button and assign a game object to see the available actions.
 
 ![image](https://github.com/user-attachments/assets/b6b44570-5c38-4207-990f-91e2c274027d)
 
