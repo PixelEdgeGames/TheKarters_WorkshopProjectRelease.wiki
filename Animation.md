@@ -2,12 +2,7 @@
 
 Open the Animation Window.
 
-![image](https://github.com/user-attachments/assets/e4c371a4-8fe1-41d9-a591-cb10e6fdfee7)
 ![image](https://github.com/user-attachments/assets/c059b10f-0459-4a83-a95b-70917f438c7e)
-
-Use "Create Clip" and save the clip file in one of the directories.
-
-![image](https://github.com/user-attachments/assets/cb78682e-443e-4563-9766-7e325f941a51)
 
 Please refer to YouTube Animation Clip tutorials to learn how to make animations. You can create multiple animations for single object and play different animations using Trigger Command system.
 
