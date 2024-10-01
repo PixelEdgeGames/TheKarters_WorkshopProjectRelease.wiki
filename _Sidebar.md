@@ -24,13 +24,13 @@
 - [🛤️ New Map](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Tracks)
 - [🌄 Environment Setup](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track%E2%80%90Setup)
 - [🚧 Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersSetup)
-- [🔍 Debugging Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
 - [🕹️ Gameplay Setup - Core](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackGameplaySetup)
 - [🔀 Gameplay Setup - Navigation Paths](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackNavigationPaths)
 - [🎉 Gameplay Setup - Final Elements](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackFinalGameplayElements)
 - [✅ Checkpoints & Time Diff Triggers](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Checkpoints)
 - [🔊 Custom Music](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Custom-Track-Music)
 - [🔥 Optimization](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Track-Optimizations)
+- [🔍 Debugging Colliders](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/TrackCollidersDebug)
 
 **⭐ Tracks Modding - Hazards**
 - [🌫️ Hazards Intro & Examples](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/hazards-intro)
