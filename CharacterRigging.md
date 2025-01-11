@@ -4,6 +4,14 @@
 Each character possesses unique proportions and sizes. 
 Using this tool, you will align the default game skeleton with your custom characters by positioning the bones for the head, body, arms, and legs correctly.
 
+Before you start, please make sure that your character is the right size by comparing it to the `ExampleCharacter` model and `ExampleKart` model.
+
+![obraz](https://github.com/user-attachments/assets/b6d0f6a6-5144-48c6-a310-c822a08e157a)
+
+By default, the tool also contains reference sizes of official character from The Karters. You can use them to see what size your character is compared to these characters.
+
+![obraz](https://github.com/user-attachments/assets/f53548e9-5821-474a-aa57-0a2f7ae8ed84)
+
 ------------
 ### 1. Edit Rig
 
