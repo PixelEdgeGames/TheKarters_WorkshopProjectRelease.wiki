@@ -6,7 +6,8 @@
 - [⚙️ Unity SDK Project & Tools](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/Project-Structure)
 
 **😀 Characters**
-- [👤 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
+- [🦸 New Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Characters-Character-Skins)
+- [👨‍👨 DUO Characters / Skins](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/DUO-Character)
 - [🔊 Custom Voice Overs](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/wiki/New-Voice-Overs)
 
 **🚲 Wheels**
