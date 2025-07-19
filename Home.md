@@ -48,5 +48,5 @@ Please Note: Please note, modifications and enhancements are to be expected. The
 
 **Report Copyright Issues**
 ---------------
-   🔗 Steam Workshop: Use "Report" on mod pages  
+   🔗 Steam Workshop: Use "Report" on Steam target mod page
    📧 Direct Contact: sboczek@pixeledgegames.com
