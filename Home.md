@@ -45,3 +45,8 @@ Modding - Project Structure, Tools & Publishing
 1.0 BETA, allows you to work on your creations without requiring future updates (though they are highly recommended).
 
 Please Note: Please note, modifications and enhancements are to be expected. Therefore, we strongly advise maintaining a backup of your project before implementing any updates.
+
+**Report Copyright Issues**
+---------------
+   🔗 Steam Workshop: Use "Report" on mod pages  
+   📧 Direct Contact: sboczek@pixeledgegames.com
