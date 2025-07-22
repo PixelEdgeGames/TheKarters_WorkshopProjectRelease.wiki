@@ -7,8 +7,7 @@ We want to celebrate **EVERYONE** creating content for *The Karters 2* community
 Whether you're just starting out or already have an audience, there's a place for you here.  
 Our program recognizes both **quick wins** and **long-term dedication**.
 
-📢 **You do NOT need to be on our Discord to participate in the standard program.**  
-But if you want to aim for the highest tier... keep reading!
+📢 **You do NOT need to be on our Discord to participate.**  
 
 ---
 
