@@ -16,11 +16,16 @@ But if you want to aim for the highest tier... keep reading!
 
 We’ve built two tiers of content recognition:
 
-- **Standard Insider Access** – Open to all creators who meet basic milestones  
-  └─ *Create great content, get rewarded – no Discord required!*
+- **Standard Insider Access** – Open to all creators who meet basic milestones 
 
-- **Holographic Content Mastermind Role** – 💎 *Exclusive Discord-only tier*  
-  └─ *For top-tier creators with consistent, high-effort content & long-term impact*
+  └─ *Create great content, get rewarded – no Discord required!* 
+
+
+- 🏆 **EXCLUSIVE INSIDER ACCESS** 💎*(Top Tier)*  
+
+  └─ *For top-tier creators with consistent, high-effort content & long-term impact* 
+
+
 
 ---
 
