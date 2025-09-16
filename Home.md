@@ -16,7 +16,7 @@ To report modded content, please refer to our [Reporting Guidelines](https://git
 * **Unity 2020.3.48f1 LTS**: Essential for mod development.
   * Download [Unity Engine Installer](https://download.unity3d.com/download_unity/b805b124c6b7/UnityDownloadAssistant-2020.3.48f1.exe) for a direct setup.
   * Alternatively, install [Unity Hub](https://public-cdn.cloud.unity3d.com/hub/prod/UnityHubSetup.exe) for easier project management. 
-After installation, download the specific Unity version by pasting this link into your web browser: unityhub://2020.3.47f1/5ef4f5b5e2d4
+After installation, download the specific Unity version by pasting this link into your web browser: unityhub://2020.3.48f1/5ef4f5b5e2d4
 * **Blender 3.5.1**: Essential for Characters & Vehicles Animation.
   * Open [Blender Download Site](https://download.blender.org/release/Blender3.5/) and select blender-3.5.1-windows-x64.msi
   * Alternatively, Download Installer Directly [Blender 3.5.1 Installer](https://download.blender.org/release/Blender3.5/blender-3.5.1-windows-x64.msi)
