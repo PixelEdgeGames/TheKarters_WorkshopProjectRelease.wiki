@@ -10,6 +10,11 @@ The game utilizes an external software known as WWise for audio implementation. 
   * 
 ![image](https://github.com/PixelEdgeGames/TheKarters_WorkshopProjectRelease/assets/48760094/b4960123-5eb3-43ab-a4b7-82265bf05efd)
 
+# ❗ *WWISE License to remove 200 files limit*
+-------------------------
+Visit this page here: https://www.audiokinetic.com/en/profile/school/6808/ and click 'Request Access' under the The Karters 2 Modding 'course' entry.
+This course will provide you with a license key to use on your mod, and if you continue to need access past the 3 month mark, you'd simply re-request access again (quick and painless). 
+
 # WWise Project - Custom Voice Over
 -------------------------------
 
